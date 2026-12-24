@@ -1,0 +1,15 @@
+# ASSUMPTION project. It tests the software on a second part, so most of its limits have no source.
+sources:
+  ms50_unit: {title: Bosch MS 50.4 control unit data sheet, kind: producer_data, read: full, link: "https://www.bosch-motorsport.com/content/downloads/Raceparts/Resources/pdf/Data%20Sheet_245099915_Vehicle_Control_Unit_MS_50.4.pdf"}
+  iso7089: {title: "ISO 7089, M8 washer sizes, from a supplier", kind: standard, read: extract, link: "https://www.westfieldfasteners.co.uk/Standards/Washer-ISO7089-M.html"}
+
+items:
+  limit.thickness: {gap: "Assumption. The range is the pack's range."}
+  limit.envelope: {gap: "Assumption with no source."}
+  limit.mass: {gap: "Assumption with no source."}
+  limit.stress: {fit: direct, sources: [ssab_355mc], says: "355 MPa is the least yield strength the steel maker guarantees.", gap: "The shock standards judge the device, not the bracket stress."}
+  load.SHOCK_Z: {fit: direct, sources: [vw80000, iso16750_3, ms50_unit], says: "500 m/s2 for 6 ms on a 0.66 kg unit, times 1.77 for resonance, gives 584 N."}
+  load.SHOCK_X: {fit: direct, sources: [vw80000, iso16750_3, ms50_unit], says: "The same shock across the loaded face."}
+  load.MODAL: {gap: "No published limit was found, so the result is only reported."}
+  plan.EQB-DVP-01-REVIEW: {gap: "Every limit it reviews is an assumption."}
+  cae.bolt_clamp: {fit: direct, sources: [engine_bolts, jtam_bolts, enterfea_bolts, iso7089], says: "The 8 mm clamp radius is the size of an M8 washer.", gap: "Stress at the clamp edge is not reliable. Preload and slip are not modelled."}

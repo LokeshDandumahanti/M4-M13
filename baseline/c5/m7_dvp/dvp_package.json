@@ -1,0 +1,2450 @@
+{
+  "schema_name": "vaiper.dvp_package",
+  "schema_version": "1.0.0",
+  "document_id": "SRB-REQ-001",
+  "source_revision": "B",
+  "cae_load_cases": [
+    {
+      "dvp_id": "DVP-04-WORK",
+      "load_case_id": "PER_WORK",
+      "name": "Working load and unloading (SRB-PER-001)",
+      "verification_type": "CAE",
+      "analysis_type": "linear_static",
+      "req_ids": [
+        "SRB-PER-001"
+      ],
+      "fixture_tags": [
+        "floor_mount_hole",
+        "floor_pad_bottom"
+      ],
+      "load_target_tag": "track_mount_hole",
+      "force_vector_N": [
+        0.0,
+        0.0,
+        -250.0
+      ],
+      "moment_vector_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unload_after_load": true,
+      "acceptance_criterion": "Max von Mises < 355 MPa (no yield); residual set <= 0.1 mm",
+      "acceptance_checks": [
+        {
+          "metric": "max_von_mises_MPa",
+          "operator": "<",
+          "limit": 355.0,
+          "unit": "MPa"
+        },
+        {
+          "metric": "residual_displacement_mm",
+          "operator": "<=",
+          "limit": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "report_criteria": [],
+      "acceptance_status": "DEFINED",
+      "modeling_limitations": [
+        "Residual set is measured at the track reference after removing the working load. An elastic-only material model cannot predict permanent set."
+      ],
+      "sample_size": 0,
+      "instrumentation": []
+    },
+    {
+      "dvp_id": "DVP-04-STIFF-Z",
+      "load_case_id": "PER_STIFF_Z",
+      "name": "Vertical stiffness check (SRB-PER-005)",
+      "verification_type": "CAE",
+      "analysis_type": "linear_static",
+      "req_ids": [
+        "SRB-PER-005"
+      ],
+      "fixture_tags": [
+        "floor_mount_hole",
+        "floor_pad_bottom"
+      ],
+      "load_target_tag": "track_mount_hole",
+      "force_vector_N": [
+        0.0,
+        0.0,
+        1000.0
+      ],
+      "moment_vector_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unload_after_load": false,
+      "acceptance_criterion": "Vertical stiffness Fz / dz >= 5.0 kN/mm",
+      "acceptance_checks": [
+        {
+          "metric": "vertical_stiffness_kN_mm",
+          "operator": ">=",
+          "limit": 5.0,
+          "unit": "kN/mm"
+        }
+      ],
+      "report_criteria": [],
+      "acceptance_status": "DEFINED",
+      "modeling_limitations": [],
+      "sample_size": 0,
+      "instrumentation": []
+    },
+    {
+      "dvp_id": "DVP-04-STIFF-X",
+      "load_case_id": "PER_STIFF_X",
+      "name": "Fore-aft stiffness check (SRB-PER-005)",
+      "verification_type": "CAE",
+      "analysis_type": "linear_static",
+      "req_ids": [
+        "SRB-PER-005"
+      ],
+      "fixture_tags": [
+        "floor_mount_hole",
+        "floor_pad_bottom"
+      ],
+      "load_target_tag": "track_mount_hole",
+      "force_vector_N": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "moment_vector_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unload_after_load": false,
+      "acceptance_criterion": "Fore-aft stiffness Fx / dx >= 2.0 kN/mm",
+      "acceptance_checks": [
+        {
+          "metric": "fore_aft_stiffness_kN_mm",
+          "operator": ">=",
+          "limit": 2.0,
+          "unit": "kN/mm"
+        }
+      ],
+      "report_criteria": [],
+      "acceptance_status": "DEFINED",
+      "modeling_limitations": [],
+      "sample_size": 0,
+      "instrumentation": []
+    },
+    {
+      "dvp_id": "DVP-05-LC1",
+      "load_case_id": "LC1",
+      "name": "LC1 frontal pulse equivalent — single-foot static sizing",
+      "verification_type": "CAE",
+      "analysis_type": "nonlinear_static",
+      "req_ids": [
+        "SRB-REG-001",
+        "SRB-SAF-001",
+        "SRB-SAF-002",
+        "SRB-SAF-008",
+        "SRB-SAF-009"
+      ],
+      "fixture_tags": [
+        "floor_mount_hole",
+        "floor_pad_bottom"
+      ],
+      "load_target_tag": "track_mount_hole",
+      "force_vector_N": [
+        735.7500000000001,
+        0.0,
+        1103.6250000000002
+      ],
+      "moment_vector_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unload_after_load": false,
+      "acceptance_criterion": "No fracture; permanent track-face displacement <= 5.0 mm",
+      "acceptance_checks": [],
+      "report_criteria": [],
+      "acceptance_status": "INCOMPLETE",
+      "modeling_limitations": [
+        "Rev B section 5 / A5 rigid-body foot reaction. No pulse, seat travel, track lock, unloading or fracture in this model."
+      ],
+      "sample_size": 0,
+      "instrumentation": []
+    },
+    {
+      "dvp_id": "DVP-05-LC2",
+      "load_case_id": "LC2",
+      "name": "LC2 rear pulse equivalent — single-foot static sizing",
+      "verification_type": "CAE",
+      "analysis_type": "nonlinear_static",
+      "req_ids": [
+        "SRB-REG-001",
+        "SRB-SAF-001",
+        "SRB-SAF-002",
+        "SRB-SAF-008"
+      ],
+      "fixture_tags": [
+        "floor_mount_hole",
+        "floor_pad_bottom"
+      ],
+      "load_target_tag": "track_mount_hole",
+      "force_vector_N": [
+        -735.7500000000001,
+        0.0,
+        -1103.6250000000002
+      ],
+      "moment_vector_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unload_after_load": false,
+      "acceptance_criterion": "No fracture; no anchorage separation",
+      "acceptance_checks": [],
+      "report_criteria": [],
+      "acceptance_status": "INCOMPLETE",
+      "modeling_limitations": [
+        "Reverse of the A5 rear-foot reaction. No pulse, front-foot response, seat travel, track lock or fracture in this model."
+      ],
+      "sample_size": 0,
+      "instrumentation": []
+    },
+    {
+      "dvp_id": "DVP-05-LC4",
+      "load_case_id": "LC4",
+      "name": "LC4 belt share — single-foot static sizing",
+      "verification_type": "CAE",
+      "analysis_type": "nonlinear_static",
+      "req_ids": [
+        "SRB-REG-002",
+        "SRB-SAF-001",
+        "SRB-SAF-002",
+        "SRB-SAF-003",
+        "SRB-SAF-005",
+        "SRB-SAF-007"
+      ],
+      "fixture_tags": [
+        "floor_mount_hole",
+        "floor_pad_bottom"
+      ],
+      "load_target_tag": "track_mount_hole",
+      "force_vector_N": [
+        9192.39,
+        0.0,
+        9192.39
+      ],
+      "moment_vector_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unload_after_load": false,
+      "acceptance_criterion": "Bracket capacity >= 1.2x specified load; no fracture or joint failure (requires validated nonlinear material and joint model).",
+      "acceptance_checks": [],
+      "report_criteria": [],
+      "acceptance_status": "INCOMPLETE",
+      "modeling_limitations": [
+        "Rev B section 5 / A4 estimates 13 kN. Equal X/Z split is a demo assumption. Seat inertia and belt-line angle still need seat-system data.",
+        "Rigid coupling idealization does not assess bolt preload, weld failure, contact, or separation."
+      ],
+      "sample_size": 0,
+      "instrumentation": []
+    },
+    {
+      "dvp_id": "DVP-05-LC7",
+      "load_case_id": "LC7",
+      "name": "RFQ 30 g dynamic envelope (1.5x LC1 proxy)",
+      "verification_type": "CAE",
+      "analysis_type": "nonlinear_static",
+      "req_ids": [
+        "SRB-SAF-001",
+        "SRB-SAF-002",
+        "SRB-SAF-006"
+      ],
+      "fixture_tags": [
+        "floor_mount_hole",
+        "floor_pad_bottom"
+      ],
+      "load_target_tag": "track_mount_hole",
+      "force_vector_N": [
+        1103.625,
+        0.0,
+        1655.4375
+      ],
+      "moment_vector_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unload_after_load": false,
+      "acceptance_criterion": "Zero structural fracture",
+      "acceptance_checks": [],
+      "report_criteria": [],
+      "acceptance_status": "INCOMPLETE",
+      "modeling_limitations": [
+        "Dynamic pulse and fracture response are outside the current static deck checks."
+      ],
+      "sample_size": 0,
+      "instrumentation": []
+    },
+    {
+      "dvp_id": "DVP-06-MODAL",
+      "load_case_id": "PER_MODAL",
+      "name": "Single-foot lumped-mass modal screen (SRB-PER-006)",
+      "verification_type": "CAE",
+      "analysis_type": "modal",
+      "req_ids": [
+        "SRB-PER-006"
+      ],
+      "fixture_tags": [
+        "floor_mount_hole",
+        "floor_pad_bottom"
+      ],
+      "load_target_tag": "track_mount_hole",
+      "force_vector_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moment_vector_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unload_after_load": false,
+      "acceptance_criterion": "Screen the first single-foot mode against 20.0 Hz. Verify both installed seat-system directional modes separately in DVP-06-SEAT.",
+      "acceptance_checks": [
+        {
+          "metric": "first_frequency_Hz",
+          "operator": ">=",
+          "limit": 20.0,
+          "unit": "Hz"
+        }
+      ],
+      "report_criteria": [],
+      "acceptance_status": "PARTIAL",
+      "modeling_limitations": [
+        "Single-foot model with one-quarter of A5 seat mass. Both directional modes require the complete installed seat."
+      ],
+      "sample_size": 0,
+      "instrumentation": []
+    }
+  ],
+  "physical_tests": [
+    {
+      "dvp_id": "DVP-05-LC3",
+      "load_case_id": "LC3",
+      "name": "Seat-back moment (IS 15546 cl. 5.2) (physical/system-level verification)",
+      "verification_type": "PHYSICAL_TEST",
+      "analysis_type": "rig_test",
+      "req_ids": [
+        "SRB-SAF-001",
+        "SRB-SAF-002",
+        "SRB-SAF-006"
+      ],
+      "fixture_tags": [
+        "floor_mount_hole"
+      ],
+      "load_target_tag": "seat_back_R_point",
+      "force_vector_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moment_vector_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unload_after_load": false,
+      "acceptance_criterion": "Apply 530.0 N·m rearward_about_R_point at the seat R-point with no failure. Confirm fixture, positions and procedure with the test agency.",
+      "acceptance_checks": [],
+      "report_criteria": [],
+      "acceptance_status": "INCOMPLETE",
+      "modeling_limitations": [],
+      "sample_size": 0,
+      "instrumentation": [
+        "Calibrated moment actuator",
+        "Load cell",
+        "Displacement measurement"
+      ]
+    },
+    {
+      "dvp_id": "DVP-09-WELDNUT",
+      "load_case_id": "PHYS_WELDNUT",
+      "name": "Weld-nut push-out and torque-out destructive test",
+      "verification_type": "PHYSICAL_TEST",
+      "analysis_type": "rig_test",
+      "req_ids": [
+        "SRB-INT-004",
+        "SRB-INT-005",
+        "SRB-MFG-006"
+      ],
+      "fixture_tags": [
+        "track_face_datum_A"
+      ],
+      "load_target_tag": "track_mount_hole",
+      "force_vector_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moment_vector_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unload_after_load": false,
+      "acceptance_criterion": "Nut proof load >= bolt minimum ultimate tensile load or bolt breaks before nut thread strip. All projections fused and push-out/torque-out meet OEM limits, pending OEM specification.",
+      "acceptance_checks": [],
+      "report_criteria": [],
+      "acceptance_status": "INCOMPLETE",
+      "modeling_limitations": [],
+      "sample_size": 5,
+      "instrumentation": [
+        "UTM push-out fixture",
+        "Digital torque wrench"
+      ]
+    },
+    {
+      "dvp_id": "DVP-10-CMM",
+      "load_case_id": "PHYS_DIM",
+      "name": "First-article dimensional inspection (CMM / 3D scan)",
+      "verification_type": "PHYSICAL_TEST",
+      "analysis_type": "rig_test",
+      "req_ids": [
+        "SRB-INT-008",
+        "SRB-INT-009",
+        "SRB-INT-010",
+        "SRB-INT-011",
+        "SRB-QUA-009"
+      ],
+      "fixture_tags": [
+        "track_face_datum_A",
+        "locating_hole_B",
+        "locating_slot_C"
+      ],
+      "load_target_tag": "floor_mount_hole",
+      "force_vector_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moment_vector_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unload_after_load": false,
+      "acceptance_criterion": "Datum A flatness <= 0.3 mm, weld-nut axis within 1 degree, hole position within diameter 0.5 mm, and coplanarity <= 1.0 mm on four mounted feet. Verify locator sizes and drawing tolerances.",
+      "acceptance_checks": [],
+      "report_criteria": [],
+      "acceptance_status": "INCOMPLETE",
+      "modeling_limitations": [],
+      "sample_size": 5,
+      "instrumentation": [
+        "CMM or structured-light 3D scanner"
+      ]
+    },
+    {
+      "dvp_id": "DVP-11-UTM-RIG",
+      "load_case_id": "PHYS_STATIC_RIG",
+      "name": "Static working-load, misuse and stiffness rig test",
+      "verification_type": "PHYSICAL_TEST",
+      "analysis_type": "rig_test",
+      "req_ids": [
+        "SRB-PER-001",
+        "SRB-PER-004",
+        "SRB-PER-005"
+      ],
+      "fixture_tags": [
+        "floor_mount_hole",
+        "floor_pad_bottom"
+      ],
+      "load_target_tag": "track_mount_hole",
+      "force_vector_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moment_vector_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unload_after_load": false,
+      "acceptance_criterion": "Apply 250 N down per foot and verify residual set <= 0.1 mm after unloading. Apply 1500 N down at cushion front and 600 N rearward at seat-back top with a representative seat setup and verify residual set <= 1 mm. Verify vertical/fore-aft stiffness >= 5/2 kN/mm.",
+      "acceptance_checks": [],
+      "report_criteria": [
+        {
+          "id": "working_residual",
+          "requirement_id": "SRB-PER-001",
+          "text": "Physical residual set <= 0.1 mm after unloading 250 N."
+        },
+        {
+          "id": "misuse_residual",
+          "requirement_id": "SRB-PER-004",
+          "text": "Physical residual set <= 1 mm after the specified misuse loads."
+        },
+        {
+          "id": "rig_vertical_stiffness",
+          "requirement_id": "SRB-PER-005",
+          "text": "Physical vertical stiffness >= 5 kN/mm."
+        },
+        {
+          "id": "rig_fore_aft_stiffness",
+          "requirement_id": "SRB-PER-005",
+          "text": "Physical fore-aft stiffness >= 2 kN/mm."
+        }
+      ],
+      "acceptance_status": "INCOMPLETE",
+      "modeling_limitations": [],
+      "sample_size": 3,
+      "instrumentation": [
+        "UTM load cell",
+        "LVDT / DIC",
+        "Strain gauges at bend hot spots"
+      ]
+    },
+    {
+      "dvp_id": "DVP-12-FATIGUE",
+      "load_case_id": "PHYS_FATIGUE",
+      "name": "100,000-cycle fatigue rig test + NDT crack check",
+      "verification_type": "PHYSICAL_TEST",
+      "analysis_type": "rig_test",
+      "req_ids": [
+        "SRB-PER-002",
+        "SRB-PER-003"
+      ],
+      "fixture_tags": [
+        "floor_mount_hole",
+        "floor_pad_bottom"
+      ],
+      "load_target_tag": "track_mount_hole",
+      "force_vector_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moment_vector_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unload_after_load": false,
+      "acceptance_criterion": "Apply vertical [0.0, 500.0] N and fore-aft [-250.0, 250.0] N in phase for 100000 cycles. No detected crack with NDT capable of detecting a 0.5 mm surface crack. Retain >= 80% installation torque.",
+      "acceptance_checks": [],
+      "report_criteria": [
+        {
+          "id": "fatigue_crack_inspection",
+          "requirement_id": "SRB-PER-002",
+          "text": "No crack detected after 100,000 specified cycles with 0.5 mm inspection sensitivity."
+        },
+        {
+          "id": "fatigue_retained_torque",
+          "requirement_id": "SRB-PER-003",
+          "text": "Retain at least 80% of installation torque after cycling."
+        }
+      ],
+      "acceptance_status": "INCOMPLETE",
+      "modeling_limitations": [],
+      "sample_size": 3,
+      "instrumentation": [
+        "Servo-hydraulic actuator",
+        "Dye penetrant / MPI",
+        "Torque audit"
+      ]
+    },
+    {
+      "dvp_id": "DVP-M18-CORRELATION",
+      "load_case_id": "PHYS_LC4_CORRELATION",
+      "name": "Prototype bracket static strength and CAE correlation",
+      "verification_type": "PHYSICAL_TEST",
+      "analysis_type": "rig_test",
+      "req_ids": [
+        "SRB-SAF-003",
+        "SRB-SAF-007"
+      ],
+      "fixture_tags": [
+        "floor_mount_hole",
+        "floor_pad_bottom"
+      ],
+      "load_target_tag": "track_mount_hole",
+      "force_vector_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moment_vector_Nm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unload_after_load": false,
+      "acceptance_criterion": "Agree rig load vector, sample count and correlation tolerances with the lab before testing. Record load–displacement, strain and observed failure mode against the matching fixture CAE model.",
+      "acceptance_checks": [],
+      "report_criteria": [],
+      "acceptance_status": "INCOMPLETE",
+      "modeling_limitations": [],
+      "sample_size": 0,
+      "instrumentation": [
+        "Calibrated UTM",
+        "Displacement measurement",
+        "Strain gauges or DIC"
+      ]
+    }
+  ],
+  "planned_verification": [
+    {
+      "dvp_id": "DVP-01-DFM",
+      "name": "Sheet metal and strip layout review",
+      "scope": "DESIGN_REVIEW",
+      "acceptance_criterion": "Check every sheet metal rule including bend relief and prototype bend tolerance, or record toolmaker deviations. Review draw direction, strip feasibility, grain and springback. Confirm nesting utilisation >= 65%.",
+      "req_ids": [
+        "SRB-MFG-003",
+        "SRB-MFG-004",
+        "SRB-MFG-005",
+        "SRB-CST-004"
+      ],
+      "load_case_ids": [],
+      "sample_plan": "To be confirmed if applicable",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-02-DMU",
+      "name": "Vehicle packaging and datum review",
+      "scope": "SYSTEM_ANALYSIS",
+      "acceptance_criterion": "Verify front and rear envelope, KOZ-01 to KOZ-10 across full travel, trim clearance >= 6 mm, SgRP within +/-2 mm in X and Z and cushion pitch within +/-0.5 degrees. Confirm OEM coordinates, datum scheme, and floor contact pads.",
+      "req_ids": [
+        "SRB-PKG-001",
+        "SRB-PKG-002",
+        "SRB-PKG-003",
+        "SRB-PKG-004",
+        "SRB-PKG-005",
+        "SRB-PKG-008",
+        "SRB-INT-012"
+      ],
+      "load_case_ids": [],
+      "sample_plan": "To be confirmed if applicable",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-03-SPLIT",
+      "name": "Seat system load split and applicability",
+      "scope": "SYSTEM_ANALYSIS",
+      "acceptance_criterion": "Record four-foot forces and moments at both critical fore-aft positions for LC1-LC7 using seat-system evidence. Confirm LC4 belt geometry, buckle load share and applicable seat inertia. Resolve standard-specific setup with the OEM/test agency.",
+      "req_ids": [
+        "SRB-SAF-001",
+        "SRB-SAF-003",
+        "SRB-REG-007"
+      ],
+      "load_case_ids": [],
+      "sample_plan": "To be confirmed if applicable",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-04-SYSTEM",
+      "name": "Seat system strength and misuse analysis",
+      "scope": "SYSTEM_ANALYSIS",
+      "acceptance_criterion": "Resolve seat-back LC3 and both A14 misuse actuator loads to the track and floor. Misuse residual set <= 1 mm after unloading. For strength use minimum tolerance thickness, minimum yield and adverse position, and demonstrate capacity >= 1.2 times governing load.",
+      "req_ids": [
+        "SRB-PER-004",
+        "SRB-SAF-002",
+        "SRB-SAF-007"
+      ],
+      "load_case_ids": [],
+      "sample_plan": "To be confirmed if applicable",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-05-SYSTEM",
+      "name": "Crash failure and joint capacity analysis",
+      "scope": "SYSTEM_ANALYSIS",
+      "acceptance_criterion": "With validated coupon, fracture, joint and fixture data, verify no fracture or detachment in LC1-LC4 and LC7. Demonstrate bracket-first yield and joint capacity >= 1.3 times bracket collapse. Record LC7 pulse, crack and fragment evidence.",
+      "req_ids": [
+        "SRB-SAF-002",
+        "SRB-SAF-005",
+        "SRB-SAF-006",
+        "SRB-SAF-007"
+      ],
+      "load_case_ids": [
+        "LC1",
+        "LC2",
+        "LC3",
+        "LC4",
+        "LC7"
+      ],
+      "sample_plan": "To be confirmed if applicable",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-06-SEAT",
+      "name": "Installed-seat modes",
+      "scope": "SYSTEM_TEST",
+      "acceptance_criterion": "Identify the first lateral and fore-aft seat-system modes separately, each >= 20 Hz, using seat-on-brackets analysis and impact-hammer correlation.",
+      "req_ids": [
+        "SRB-PER-006"
+      ],
+      "load_case_ids": [],
+      "sample_plan": "1 seat",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-07-FATIGUE-ANALYSIS",
+      "name": "Fatigue life analysis",
+      "scope": "SYSTEM_ANALYSIS",
+      "acceptance_criterion": "Use the in-phase A13 spectrum and approved fatigue data and margin. Show predicted life >= 100,000 cycles with the agreed margin.",
+      "req_ids": [
+        "SRB-PER-002"
+      ],
+      "load_case_ids": [],
+      "sample_plan": "To be confirmed if applicable",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-08-COUPONS",
+      "name": "Material and weldability coupons",
+      "scope": "EXTERNAL_TEST",
+      "acceptance_criterion": "Confirm >= 355 MPa yield, obtain true stress-strain to failure, check 1t bendability in both rolling directions and pierced-edge integrity, and qualify chemistry against the projection weld process.",
+      "req_ids": [
+        "SRB-MAT-002",
+        "SRB-MAT-003",
+        "SRB-MAT-004",
+        "SRB-MAT-005"
+      ],
+      "load_case_ids": [],
+      "sample_plan": "3 per rolling direction",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-10-DRAWING",
+      "name": "Interface and first-article inspection",
+      "scope": "INSPECTION",
+      "acceptance_criterion": "Verify four mount points and fastener drawing, floor holes Ø11 mm, Ø8 mm locator and 8 x 10 mm slot, drawing GD&T, edge burr <= 0.1t and corner radius >= 0.5 mm. Check material grade and thickness, special characteristics, and mass <= 300 g per foot and <= 1.2 kg per set.",
+      "req_ids": [
+        "SRB-INT-001",
+        "SRB-INT-002",
+        "SRB-INT-003",
+        "SRB-INT-007",
+        "SRB-INT-008",
+        "SRB-INT-009",
+        "SRB-INT-010",
+        "SRB-INT-011",
+        "SRB-MAT-001",
+        "SRB-MAT-008",
+        "SRB-CST-001",
+        "SRB-PKG-006",
+        "SRB-PKG-007",
+        "SRB-QUA-003",
+        "SRB-QUA-009"
+      ],
+      "load_case_ids": [],
+      "sample_plan": "5 per part number for dimensional layout",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-11-JOINT",
+      "name": "Installed fastener joint verification",
+      "scope": "SYSTEM_TEST",
+      "acceptance_criterion": "Confirm 50 +/-5 N m via joint calculation and test. Verify no slip under working or misuse loads and engagement at least the nut height.",
+      "req_ids": [
+        "SRB-INT-006"
+      ],
+      "load_case_ids": [],
+      "sample_plan": "To be confirmed if applicable",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-13-SLED",
+      "name": "IS 15546 seat anchorage sled tests",
+      "scope": "SYSTEM_TEST",
+      "acceptance_criterion": "Forward and rearward 20 g / 30 ms at both critical positions. No fracture, anchorage failure, lock release or occupant-space fragments; LC1 permanent track-face displacement <= 5 mm.",
+      "req_ids": [
+        "SRB-REG-001",
+        "SRB-REG-005",
+        "SRB-SAF-001",
+        "SRB-SAF-002",
+        "SRB-SAF-006",
+        "SRB-SAF-008",
+        "SRB-SAF-009"
+      ],
+      "load_case_ids": [
+        "LC1",
+        "LC2"
+      ],
+      "sample_plan": "Per notified agency",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-14-PULL",
+      "name": "IS 15139 simultaneous belt pull",
+      "scope": "SYSTEM_TEST",
+      "acceptance_criterion": "Simultaneous 13.5 kN torso and 13.5 kN lap inputs plus applicable seat inertia. Hold for agency-confirmed duration with no anchorage failure or fracture. Confirm current amendment and seat positions.",
+      "req_ids": [
+        "SRB-REG-002",
+        "SRB-REG-005",
+        "SRB-REG-007",
+        "SRB-SAF-001",
+        "SRB-SAF-002",
+        "SRB-SAF-003",
+        "SRB-SAF-006"
+      ],
+      "load_case_ids": [
+        "LC4"
+      ],
+      "sample_plan": "Per notified agency",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-15-TYPE",
+      "name": "Vehicle crash type approval",
+      "scope": "SYSTEM_TEST",
+      "acceptance_criterion": "Verify no floor or track separation or occupant-space fragments in the applicable offset frontal and lateral vehicle tests.",
+      "req_ids": [
+        "SRB-REG-003",
+        "SRB-REG-005",
+        "SRB-REG-007",
+        "SRB-SAF-001",
+        "SRB-SAF-006"
+      ],
+      "load_case_ids": [
+        "LC5"
+      ],
+      "sample_plan": "Per OEM and notified agency",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-15-ROBUST",
+      "name": "Bharat NCAP severity retention",
+      "scope": "SYSTEM_ANALYSIS",
+      "acceptance_criterion": "Check retention in vehicle CAE at the specified offset frontal and lateral robustness severity; record no foot separation and review occupant-space fragment risk.",
+      "req_ids": [
+        "SRB-SAF-001",
+        "SRB-SAF-004",
+        "SRB-SAF-006"
+      ],
+      "load_case_ids": [
+        "LC6"
+      ],
+      "sample_plan": "To be confirmed if applicable",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-16-CORROSION",
+      "name": "Salt spray and cyclic corrosion",
+      "scope": "EXTERNAL_TEST",
+      "acceptance_criterion": "After 480 h salt spray, no red rust on significant surfaces and scribe creep <= 2 mm. Agree cyclic procedure and cycle count with OEM.",
+      "req_ids": [
+        "SRB-ENV-002",
+        "SRB-ENV-003"
+      ],
+      "load_case_ids": [],
+      "sample_plan": "3",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-17-COATING",
+      "name": "Coating, climate and thread verification",
+      "scope": "EXTERNAL_TEST",
+      "acceptance_criterion": "Verify >= 15 µm e-coat coverage over phosphate, adhesion ISO 2409 class 0 or 1 before and after humidity, and at least three hand turns after thread masking or chasing and gauging. Check strength and adhesion across -30 to +85 °C and after 240 h at 40 °C and 95% RH.",
+      "req_ids": [
+        "SRB-ENV-001",
+        "SRB-ENV-004",
+        "SRB-ENV-005",
+        "SRB-ENV-006",
+        "SRB-QUA-003"
+      ],
+      "load_case_ids": [],
+      "sample_plan": "Per lot for coating/thread checks",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-18-FITUP",
+      "name": "Vehicle fit-up, service and track operation",
+      "scope": "SYSTEM_TEST",
+      "acceptance_criterion": "Verify correct orientation only; clear straight nutrunner approach with Ø32 x 100 mm envelope and torque access. Check trim, harness, reachable edges, seat service, one-hand handling, squeak/rattle and track effort within 10% of free-track effort.",
+      "req_ids": [
+        "SRB-ASM-001",
+        "SRB-ASM-002",
+        "SRB-ASM-003",
+        "SRB-ASM-004",
+        "SRB-ASM-005",
+        "SRB-PKG-004",
+        "SRB-PKG-005",
+        "SRB-PKG-006",
+        "SRB-PKG-007",
+        "SRB-PER-007",
+        "SRB-PER-008"
+      ],
+      "load_case_ids": [],
+      "sample_plan": "1 vehicle set",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-19-REG",
+      "name": "Regulatory applicability review",
+      "scope": "DOCUMENT_REVIEW",
+      "acceptance_criterion": "Record the controlled editions, confirmed applicability and agency route for each cited standard, AIS-201 timing, COP applicability and exclusion of FIA requirements.",
+      "req_ids": [
+        "SRB-REG-004",
+        "SRB-REG-005",
+        "SRB-REG-006",
+        "SRB-REG-007",
+        "SRB-REG-008"
+      ],
+      "load_case_ids": [],
+      "sample_plan": "To be confirmed if applicable",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-19-SUPPLY",
+      "name": "Material and substance release records",
+      "scope": "DOCUMENT_REVIEW",
+      "acceptance_criterion": "Review 3.1 mill certificate, BIS evidence where applicable, grade/change approvals, fastener coating evidence and substance declarations. Review IMDS and recyclability.",
+      "req_ids": [
+        "SRB-MAT-006",
+        "SRB-MAT-007",
+        "SRB-MAT-009",
+        "SRB-ENV-007",
+        "SRB-ENV-008",
+        "SRB-SUS-001",
+        "SRB-SUS-002",
+        "SRB-SUS-003"
+      ],
+      "load_case_ids": [],
+      "sample_plan": "To be confirmed if applicable",
+      "evidence_status": "PLANNED"
+    },
+    {
+      "dvp_id": "DVP-19-PROCESS",
+      "name": "Process and quality release evidence",
+      "scope": "DOCUMENT_REVIEW",
+      "acceptance_criterion": "Review production and prototype routes, weld schedules and sampling, cleanliness, marking, burr orientation and transport packaging. Review APQP/PPAP, MSA, capability results (Ppk >= 1.67, Cpk >= 1.33 unless OEM directs), process controls, lot records, requalification, change approval, drawing and STEP AP242 with PMI. Review DVP evidence by requirement.",
+      "req_ids": [
+        "SRB-MFG-001",
+        "SRB-MFG-002",
+        "SRB-MFG-006",
+        "SRB-MFG-007",
+        "SRB-MFG-008",
+        "SRB-MFG-009",
+        "SRB-QUA-001",
+        "SRB-QUA-002",
+        "SRB-QUA-003",
+        "SRB-QUA-004",
+        "SRB-QUA-005",
+        "SRB-QUA-006",
+        "SRB-QUA-007",
+        "SRB-QUA-008",
+        "SRB-QUA-009",
+        "SRB-QUA-010",
+        "SRB-QUA-011",
+        "SRB-QUA-012",
+        "SRB-ASM-006",
+        "SRB-REG-006"
+      ],
+      "load_case_ids": [],
+      "sample_plan": "To be confirmed if applicable",
+      "evidence_status": "PLANNED"
+    }
+  ],
+  "requirements": {
+    "SRB-REG-001": {
+      "section": 4,
+      "source_tags": [
+        "REG"
+      ],
+      "methods": [
+        "T",
+        "A"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-REG-002": {
+      "section": 4,
+      "source_tags": [
+        "REG"
+      ],
+      "methods": [
+        "T",
+        "A"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A4"
+      ]
+    },
+    "SRB-REG-003": {
+      "section": 4,
+      "source_tags": [
+        "REG",
+        "DER"
+      ],
+      "methods": [
+        "T"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A8"
+      ]
+    },
+    "SRB-REG-004": {
+      "section": 4,
+      "source_tags": [
+        "REG"
+      ],
+      "methods": [
+        "A"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-REG-005": {
+      "section": 4,
+      "source_tags": [
+        "REG"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-REG-006": {
+      "section": 4,
+      "source_tags": [
+        "REG"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-REG-007": {
+      "section": 4,
+      "source_tags": [
+        "REG"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-REG-008": {
+      "section": 4,
+      "source_tags": [
+        "DER"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-SAF-001": {
+      "section": 5,
+      "source_tags": [
+        "REG",
+        "DER"
+      ],
+      "methods": [
+        "A"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A3"
+      ]
+    },
+    "SRB-SAF-002": {
+      "section": 5,
+      "source_tags": [
+        "REG",
+        "RFQ"
+      ],
+      "methods": [
+        "T",
+        "A"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-SAF-003": {
+      "section": 5,
+      "source_tags": [
+        "DER"
+      ],
+      "methods": [
+        "A"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-SAF-004": {
+      "section": 5,
+      "source_tags": [
+        "STD"
+      ],
+      "methods": [
+        "A",
+        "T"
+      ],
+      "priority": "S",
+      "assumption_ids": [
+        "A10"
+      ]
+    },
+    "SRB-SAF-005": {
+      "section": 5,
+      "source_tags": [
+        "DER"
+      ],
+      "methods": [
+        "A",
+        "T"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-SAF-006": {
+      "section": 5,
+      "source_tags": [
+        "RFQ"
+      ],
+      "methods": [
+        "I",
+        "T"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-SAF-007": {
+      "section": 5,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "A"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-SAF-008": {
+      "section": 5,
+      "source_tags": [
+        "REG"
+      ],
+      "methods": [
+        "T"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-SAF-009": {
+      "section": 5,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "T"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-PER-001": {
+      "section": 6,
+      "source_tags": [
+        "RFQ"
+      ],
+      "methods": [
+        "T",
+        "A"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A12"
+      ]
+    },
+    "SRB-PER-002": {
+      "section": 6,
+      "source_tags": [
+        "RFQ",
+        "OEM"
+      ],
+      "methods": [
+        "T"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A13"
+      ]
+    },
+    "SRB-PER-003": {
+      "section": 6,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "T"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-PER-004": {
+      "section": 6,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "T",
+        "A"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A14"
+      ]
+    },
+    "SRB-PER-005": {
+      "section": 6,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "A",
+        "T"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-PER-006": {
+      "section": 6,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "A",
+        "T"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A15"
+      ]
+    },
+    "SRB-PER-007": {
+      "section": 6,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "D",
+        "T"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-PER-008": {
+      "section": 6,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "T"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-MAT-001": {
+      "section": 7,
+      "source_tags": [
+        "RFQ"
+      ],
+      "methods": [
+        "R",
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A19"
+      ]
+    },
+    "SRB-MAT-002": {
+      "section": 7,
+      "source_tags": [
+        "RFQ",
+        "DER"
+      ],
+      "methods": [
+        "T",
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A19"
+      ]
+    },
+    "SRB-MAT-003": {
+      "section": 7,
+      "source_tags": [
+        "RFQ",
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-MAT-004": {
+      "section": 7,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "T"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-MAT-005": {
+      "section": 7,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R",
+        "T"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-MAT-006": {
+      "section": 7,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-MAT-007": {
+      "section": 7,
+      "source_tags": [
+        "REG"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-MAT-008": {
+      "section": 7,
+      "source_tags": [
+        "DER"
+      ],
+      "methods": [
+        "A",
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A19"
+      ]
+    },
+    "SRB-MAT-009": {
+      "section": 7,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-ENV-001": {
+      "section": 8,
+      "source_tags": [
+        "RFQ",
+        "OEM"
+      ],
+      "methods": [
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A20"
+      ]
+    },
+    "SRB-ENV-002": {
+      "section": 8,
+      "source_tags": [
+        "RFQ"
+      ],
+      "methods": [
+        "T"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A20"
+      ]
+    },
+    "SRB-ENV-003": {
+      "section": 8,
+      "source_tags": [
+        "STD"
+      ],
+      "methods": [
+        "T"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-ENV-004": {
+      "section": 8,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "T"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-ENV-005": {
+      "section": 8,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-ENV-006": {
+      "section": 8,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "T",
+        "A"
+      ],
+      "priority": "S",
+      "assumption_ids": [
+        "A21"
+      ]
+    },
+    "SRB-ENV-007": {
+      "section": 8,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A18"
+      ]
+    },
+    "SRB-ENV-008": {
+      "section": 8,
+      "source_tags": [
+        "STD"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-PKG-001": {
+      "section": 9,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "A",
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A17"
+      ]
+    },
+    "SRB-PKG-002": {
+      "section": 9,
+      "source_tags": [
+        "RFQ",
+        "OEM"
+      ],
+      "methods": [
+        "A",
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A3",
+        "A16"
+      ]
+    },
+    "SRB-PKG-003": {
+      "section": 9,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A16"
+      ]
+    },
+    "SRB-PKG-004": {
+      "section": 9,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "A"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-PKG-005": {
+      "section": 9,
+      "source_tags": [
+        "RFQ"
+      ],
+      "methods": [
+        "A",
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-PKG-006": {
+      "section": 9,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-PKG-007": {
+      "section": 9,
+      "source_tags": [
+        "DER"
+      ],
+      "methods": [
+        "I"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-PKG-008": {
+      "section": 9,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-INT-001": {
+      "section": 10,
+      "source_tags": [
+        "RFQ"
+      ],
+      "methods": [
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A18"
+      ]
+    },
+    "SRB-INT-002": {
+      "section": 10,
+      "source_tags": [
+        "RFQ"
+      ],
+      "methods": [
+        "R",
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A18"
+      ]
+    },
+    "SRB-INT-003": {
+      "section": 10,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R",
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-INT-004": {
+      "section": 10,
+      "source_tags": [
+        "DER"
+      ],
+      "methods": [
+        "T"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-INT-005": {
+      "section": 10,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "T"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-INT-006": {
+      "section": 10,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "A",
+        "T"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A18"
+      ]
+    },
+    "SRB-INT-007": {
+      "section": 10,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-INT-008": {
+      "section": 10,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-INT-009": {
+      "section": 10,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-INT-010": {
+      "section": 10,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-INT-011": {
+      "section": 10,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "I",
+        "D"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-INT-012": {
+      "section": 10,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-MFG-001": {
+      "section": 11,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R",
+        "D"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-MFG-002": {
+      "section": 11,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-MFG-003": {
+      "section": 11,
+      "source_tags": [
+        "DER"
+      ],
+      "methods": [
+        "A"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-MFG-004": {
+      "section": 11,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "A"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-MFG-005": {
+      "section": 11,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "A",
+        "I"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-MFG-006": {
+      "section": 11,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "T",
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-MFG-007": {
+      "section": 11,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-MFG-008": {
+      "section": 11,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-MFG-009": {
+      "section": 11,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-QUA-001": {
+      "section": 12,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-QUA-002": {
+      "section": 12,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-QUA-003": {
+      "section": 12,
+      "source_tags": [
+        "OEM",
+        "DER"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A3"
+      ]
+    },
+    "SRB-QUA-004": {
+      "section": 12,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "T"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-QUA-005": {
+      "section": 12,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "T"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-QUA-006": {
+      "section": 12,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-QUA-007": {
+      "section": 12,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-QUA-008": {
+      "section": 12,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A25"
+      ]
+    },
+    "SRB-QUA-009": {
+      "section": 12,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-QUA-010": {
+      "section": 12,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-QUA-011": {
+      "section": 12,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "T",
+        "I"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-QUA-012": {
+      "section": 12,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-ASM-001": {
+      "section": 13,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-ASM-002": {
+      "section": 13,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "D"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-ASM-003": {
+      "section": 13,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "D"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-ASM-004": {
+      "section": 13,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "D"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-ASM-005": {
+      "section": 13,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "D"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-ASM-006": {
+      "section": 13,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "I"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-CST-001": {
+      "section": 14,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "A",
+        "I"
+      ],
+      "priority": "M",
+      "assumption_ids": [
+        "A23"
+      ]
+    },
+    "SRB-CST-004": {
+      "section": 14,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "A"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    },
+    "SRB-SUS-001": {
+      "section": 14,
+      "source_tags": [
+        "STD"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-SUS-002": {
+      "section": 14,
+      "source_tags": [
+        "OEM"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "M",
+      "assumption_ids": []
+    },
+    "SRB-SUS-003": {
+      "section": 14,
+      "source_tags": [
+        "DER"
+      ],
+      "methods": [
+        "R"
+      ],
+      "priority": "S",
+      "assumption_ids": []
+    }
+  },
+  "dfmea_links": {
+    "DFMEA-01": [
+      "DVP-14-PULL"
+    ],
+    "DFMEA-02": [
+      "DVP-09-WELDNUT"
+    ],
+    "DFMEA-03": [
+      "DVP-13-SLED"
+    ],
+    "DFMEA-04": [
+      "DVP-06-SEAT"
+    ],
+    "DFMEA-05": [
+      "DVP-12-FATIGUE"
+    ],
+    "DFMEA-06": [
+      "DVP-17-COATING"
+    ],
+    "DFMEA-07": [
+      "DVP-10-CMM"
+    ],
+    "DFMEA-08": [
+      "DVP-18-FITUP"
+    ],
+    "DFMEA-09": [
+      "DVP-11-JOINT"
+    ],
+    "DFMEA-10": [
+      "DVP-16-CORROSION"
+    ]
+  },
+  "rtm_links": {
+    "SRB-ASM-001": [
+      "DVP-18-FITUP"
+    ],
+    "SRB-ASM-002": [
+      "DVP-18-FITUP"
+    ],
+    "SRB-ASM-003": [
+      "DVP-18-FITUP"
+    ],
+    "SRB-ASM-004": [
+      "DVP-18-FITUP"
+    ],
+    "SRB-ASM-005": [
+      "DVP-18-FITUP"
+    ],
+    "SRB-ASM-006": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-CST-001": [
+      "DVP-10-DRAWING"
+    ],
+    "SRB-CST-004": [
+      "DVP-01-DFM"
+    ],
+    "SRB-ENV-001": [
+      "DVP-17-COATING"
+    ],
+    "SRB-ENV-002": [
+      "DVP-16-CORROSION"
+    ],
+    "SRB-ENV-003": [
+      "DVP-16-CORROSION"
+    ],
+    "SRB-ENV-004": [
+      "DVP-17-COATING"
+    ],
+    "SRB-ENV-005": [
+      "DVP-17-COATING"
+    ],
+    "SRB-ENV-006": [
+      "DVP-17-COATING"
+    ],
+    "SRB-ENV-007": [
+      "DVP-19-SUPPLY"
+    ],
+    "SRB-ENV-008": [
+      "DVP-19-SUPPLY"
+    ],
+    "SRB-INT-001": [
+      "DVP-10-DRAWING"
+    ],
+    "SRB-INT-002": [
+      "DVP-10-DRAWING"
+    ],
+    "SRB-INT-003": [
+      "DVP-10-DRAWING"
+    ],
+    "SRB-INT-004": [
+      "DVP-09-WELDNUT"
+    ],
+    "SRB-INT-005": [
+      "DVP-09-WELDNUT"
+    ],
+    "SRB-INT-006": [
+      "DVP-11-JOINT"
+    ],
+    "SRB-INT-007": [
+      "DVP-10-DRAWING"
+    ],
+    "SRB-INT-008": [
+      "DVP-10-CMM",
+      "DVP-10-DRAWING"
+    ],
+    "SRB-INT-009": [
+      "DVP-10-CMM",
+      "DVP-10-DRAWING"
+    ],
+    "SRB-INT-010": [
+      "DVP-10-CMM",
+      "DVP-10-DRAWING"
+    ],
+    "SRB-INT-011": [
+      "DVP-10-CMM",
+      "DVP-10-DRAWING"
+    ],
+    "SRB-INT-012": [
+      "DVP-02-DMU"
+    ],
+    "SRB-MAT-001": [
+      "DVP-10-DRAWING"
+    ],
+    "SRB-MAT-002": [
+      "DVP-08-COUPONS"
+    ],
+    "SRB-MAT-003": [
+      "DVP-08-COUPONS"
+    ],
+    "SRB-MAT-004": [
+      "DVP-08-COUPONS"
+    ],
+    "SRB-MAT-005": [
+      "DVP-08-COUPONS"
+    ],
+    "SRB-MAT-006": [
+      "DVP-19-SUPPLY"
+    ],
+    "SRB-MAT-007": [
+      "DVP-19-SUPPLY"
+    ],
+    "SRB-MAT-008": [
+      "DVP-10-DRAWING"
+    ],
+    "SRB-MAT-009": [
+      "DVP-19-SUPPLY"
+    ],
+    "SRB-MFG-001": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-MFG-002": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-MFG-003": [
+      "DVP-01-DFM"
+    ],
+    "SRB-MFG-004": [
+      "DVP-01-DFM"
+    ],
+    "SRB-MFG-005": [
+      "DVP-01-DFM"
+    ],
+    "SRB-MFG-006": [
+      "DVP-09-WELDNUT",
+      "DVP-19-PROCESS"
+    ],
+    "SRB-MFG-007": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-MFG-008": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-MFG-009": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-PER-001": [
+      "DVP-04-WORK",
+      "DVP-11-UTM-RIG"
+    ],
+    "SRB-PER-002": [
+      "DVP-12-FATIGUE",
+      "DVP-07-FATIGUE-ANALYSIS"
+    ],
+    "SRB-PER-003": [
+      "DVP-12-FATIGUE"
+    ],
+    "SRB-PER-004": [
+      "DVP-11-UTM-RIG",
+      "DVP-04-SYSTEM"
+    ],
+    "SRB-PER-005": [
+      "DVP-04-STIFF-Z",
+      "DVP-04-STIFF-X",
+      "DVP-11-UTM-RIG"
+    ],
+    "SRB-PER-006": [
+      "DVP-06-MODAL",
+      "DVP-06-SEAT"
+    ],
+    "SRB-PER-007": [
+      "DVP-18-FITUP"
+    ],
+    "SRB-PER-008": [
+      "DVP-18-FITUP"
+    ],
+    "SRB-PKG-001": [
+      "DVP-02-DMU"
+    ],
+    "SRB-PKG-002": [
+      "DVP-02-DMU"
+    ],
+    "SRB-PKG-003": [
+      "DVP-02-DMU"
+    ],
+    "SRB-PKG-004": [
+      "DVP-02-DMU",
+      "DVP-18-FITUP"
+    ],
+    "SRB-PKG-005": [
+      "DVP-02-DMU",
+      "DVP-18-FITUP"
+    ],
+    "SRB-PKG-006": [
+      "DVP-10-DRAWING",
+      "DVP-18-FITUP"
+    ],
+    "SRB-PKG-007": [
+      "DVP-10-DRAWING",
+      "DVP-18-FITUP"
+    ],
+    "SRB-PKG-008": [
+      "DVP-02-DMU"
+    ],
+    "SRB-QUA-001": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-QUA-002": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-QUA-003": [
+      "DVP-10-DRAWING",
+      "DVP-17-COATING",
+      "DVP-19-PROCESS"
+    ],
+    "SRB-QUA-004": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-QUA-005": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-QUA-006": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-QUA-007": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-QUA-008": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-QUA-009": [
+      "DVP-10-CMM",
+      "DVP-10-DRAWING",
+      "DVP-19-PROCESS"
+    ],
+    "SRB-QUA-010": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-QUA-011": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-QUA-012": [
+      "DVP-19-PROCESS"
+    ],
+    "SRB-REG-001": [
+      "DVP-05-LC1",
+      "DVP-05-LC2",
+      "DVP-13-SLED"
+    ],
+    "SRB-REG-002": [
+      "DVP-05-LC4",
+      "DVP-14-PULL"
+    ],
+    "SRB-REG-003": [
+      "DVP-15-TYPE"
+    ],
+    "SRB-REG-004": [
+      "DVP-19-REG"
+    ],
+    "SRB-REG-005": [
+      "DVP-13-SLED",
+      "DVP-14-PULL",
+      "DVP-15-TYPE",
+      "DVP-19-REG"
+    ],
+    "SRB-REG-006": [
+      "DVP-19-REG",
+      "DVP-19-PROCESS"
+    ],
+    "SRB-REG-007": [
+      "DVP-03-SPLIT",
+      "DVP-14-PULL",
+      "DVP-15-TYPE",
+      "DVP-19-REG"
+    ],
+    "SRB-REG-008": [
+      "DVP-19-REG"
+    ],
+    "SRB-SAF-001": [
+      "DVP-05-LC1",
+      "DVP-05-LC2",
+      "DVP-05-LC4",
+      "DVP-05-LC7",
+      "DVP-05-LC3",
+      "DVP-03-SPLIT",
+      "DVP-13-SLED",
+      "DVP-14-PULL",
+      "DVP-15-TYPE",
+      "DVP-15-ROBUST"
+    ],
+    "SRB-SAF-002": [
+      "DVP-05-LC1",
+      "DVP-05-LC2",
+      "DVP-05-LC4",
+      "DVP-05-LC7",
+      "DVP-05-LC3",
+      "DVP-04-SYSTEM",
+      "DVP-05-SYSTEM",
+      "DVP-13-SLED",
+      "DVP-14-PULL"
+    ],
+    "SRB-SAF-003": [
+      "DVP-05-LC4",
+      "DVP-M18-CORRELATION",
+      "DVP-03-SPLIT",
+      "DVP-14-PULL"
+    ],
+    "SRB-SAF-004": [
+      "DVP-15-ROBUST"
+    ],
+    "SRB-SAF-005": [
+      "DVP-05-LC4",
+      "DVP-05-SYSTEM"
+    ],
+    "SRB-SAF-006": [
+      "DVP-05-LC7",
+      "DVP-05-LC3",
+      "DVP-05-SYSTEM",
+      "DVP-13-SLED",
+      "DVP-14-PULL",
+      "DVP-15-TYPE",
+      "DVP-15-ROBUST"
+    ],
+    "SRB-SAF-007": [
+      "DVP-05-LC4",
+      "DVP-M18-CORRELATION",
+      "DVP-04-SYSTEM",
+      "DVP-05-SYSTEM"
+    ],
+    "SRB-SAF-008": [
+      "DVP-05-LC1",
+      "DVP-05-LC2",
+      "DVP-13-SLED"
+    ],
+    "SRB-SAF-009": [
+      "DVP-05-LC1",
+      "DVP-13-SLED"
+    ],
+    "SRB-SUS-001": [
+      "DVP-19-SUPPLY"
+    ],
+    "SRB-SUS-002": [
+      "DVP-19-SUPPLY"
+    ],
+    "SRB-SUS-003": [
+      "DVP-19-SUPPLY"
+    ]
+  }
+}

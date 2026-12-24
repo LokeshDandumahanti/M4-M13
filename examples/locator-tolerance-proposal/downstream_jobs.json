@@ -1,0 +1,38 @@
+{
+  "M11": {
+    "status": "DONE",
+    "started_at": "2026-12-24T09:26:59.839481+00:00",
+    "finished_at": "2026-12-24T09:27:00.427081+00:00",
+    "error": null,
+    "summary": "0 rule failures, flat pattern NOT_EVALUATED",
+    "input_record": ".reported-inputs/b06b5fc012da405a9f308674477103f2.json",
+    "source_changed": false
+  },
+  "M12": {
+    "status": "DONE",
+    "started_at": "2026-12-24T09:27:00.896225+00:00",
+    "finished_at": "2026-12-24T09:27:01.072544+00:00",
+    "error": null,
+    "summary": "mistake-proofing PASS",
+    "input_record": ".reported-inputs/aa02c3f07b774538a594a7b1fc0109d6.json",
+    "source_changed": false
+  },
+  "M13": {
+    "status": "DONE",
+    "started_at": "2026-12-24T09:27:01.668962+00:00",
+    "finished_at": "2026-12-24T09:27:08.591616+00:00",
+    "error": null,
+    "summary": "floor_mount_hole PASS, track_mount_hole FAIL",
+    "input_record": ".reported-inputs/98f6dbd8101b421b9e8389492acf4c81.json",
+    "source_changed": false
+  },
+  "M10": {
+    "status": "DONE",
+    "started_at": "2026-12-24T09:29:54.591023+00:00",
+    "finished_at": "2026-12-24T09:44:20.004989+00:00",
+    "error": "The server restarted before this thread wrote a completion record.",
+    "summary": "optimum 248.58 g",
+    "input_record": ".reported-inputs/33a1ce4495ff48f4862296a2db44bcaf.json",
+    "source_changed": false
+  }
+}

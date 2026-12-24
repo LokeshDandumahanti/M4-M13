@@ -1,0 +1,22 @@
+{
+  "drawing": {
+    "bend_model": {
+      "samples": 200000,
+      "bend_angle_half_tolerance_deg": 1.0,
+      "enabled": true,
+      "seed": 11,
+      "post_forming_holes": [
+        {
+          "operation": "drill_from_solid_after_forming",
+          "machining_sigma_mm": 0.04,
+          "tag": "track_mount_hole",
+          "process_reference": "Proposed datum-located drilling requirement; no measured capability evidence",
+          "fixture_sigma_mm": 0.04
+        }
+      ],
+      "position_diameter_mm": 0.5,
+      "minimum_fit_probability": 0.99966,
+      "method": "report_c7b"
+    }
+  }
+}

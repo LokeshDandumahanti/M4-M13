@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VAIPER research library</title>
+<style>
+:root { color-scheme: light dark; --bg:#f6f7f8; --card:#fff; --ink:#1b2126; --soft:#5a656f; --line:#d9dee3; --mark:#0b5cad; --tag:#e9eef3; }
+@media (prefers-color-scheme: dark) { :root { --bg:#14181c; --card:#1c2126; --ink:#e7ebee; --soft:#9aa6b0; --line:#323a42; --mark:#7db7f2; --tag:#2a3138; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 "Segoe UI", system-ui, sans-serif; }
+main { max-width:1120px; margin:0 auto; padding:28px 20px 60px; }
+h1 { font-size:1.7rem; margin:0 0 4px; } p { margin:.4em 0; max-width:75ch; }
+.soft { color:var(--soft); } a { color:var(--mark); }
+nav { display:flex; gap:8px; margin:20px 0 14px; flex-wrap:wrap; }
+button { font:inherit; color:inherit; background:var(--card); border:1px solid var(--line); border-radius:8px; padding:7px 14px; cursor:pointer; }
+button[aria-pressed=true] { background:var(--mark); border-color:var(--mark); color:var(--card); }
+.filters { display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:10px; } .filters label:first-child { grid-column:1/-1; }
+label { display:grid; gap:3px; font-size:.86rem; color:var(--soft); min-width:0; }
+input, select { font:inherit; color:var(--ink); background:var(--card); border:1px solid var(--line); border-radius:8px; padding:8px 10px; width:100%; }
+:focus-visible { outline:2px solid var(--mark); outline-offset:2px; }
+#count { margin:16px 0 8px; font-weight:600; }
+article { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:0 0 10px; overflow-wrap:anywhere; }
+article h2 { font-size:1.04rem; margin:0 0 4px; } article p { margin:.35em 0; }
+.tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; font-size:.84rem; } .tags span { background:var(--tag); border-radius:6px; padding:2px 8px; }
+#more { margin-top:8px; } [hidden] { display:none !important; }
+
+</style>
+</head>
+<body>
+<main>
+<h1>VAIPER research library</h1>
+<p class="soft" id="intro"></p>
+<nav id="tabs" aria-label="Lists"></nav>
+<p class="soft" id="about"></p>
+<div class="filters" id="filters"></div>
+<p id="count" role="status"></p>
+<div id="list"></div>
+<button id="more" type="button">Show more</button>
+</main>
+<script>
+const DATA = /*DATA*/null;
+const esc = text => String(text ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+const web = url => /^https?:/i.test(url) ? url : "#";
+const link = (url, text) => '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(text) + "</a>";
+const local = path => path.split("/").map(encodeURIComponent).join("/");
+const tags = list => '<div class="tags">' + list.filter(Boolean).map(t => "<span>" + esc(t) + "</span>").join("") + "</div>";
+const line = (name, text) => text ? "<p><b>" + name + ":</b> " + esc(text) + "</p>" : "";
+const TABS = {
+  sources: { name: "Sources", about: "Papers, standards, guides, patents and datasets. Only those marked “Opened and read” were read. The rest are leads, so open one before you use it. Nothing here is an approved limit.",
+    filters: { parts: "Vehicle part", topic: "Topic", type: "Type", read: "How far it was read", training_use: "Use for training" },
+    extra: { file: "Only with a saved file", used_for: "Only used in the project" },
+    card: r => "<h2>" + link(web(r.link), r.title) + "</h2>" + line("What we took from it", r.says) +
+      (r.file ? "<p>" + link(local(r.file), "Open the saved file") + (r.pages ? ' <span class="soft">' + r.pages + " pages" + (r.text ? "" : ", scanned, so its words cannot be searched") + "</span>" : "") + "</p>" : "") +
+      (r.fmea_table_pages?.length ? line("Pages that seem to hold an FMEA table", r.fmea_table_pages.join(", ")) : "") +
+      (r.notes?.length ? "<p>" + r.notes.map((n, i) => link(local(n), "Reading notes " + (i + 1))).join(", ") + "</p>" : "") +
+      (r.used_for?.length ? line("Used in the project for", r.used_for.join(", ")) : "") +
+      (!r.says && r.found_by?.length ? '<p class="soft">Found by searching: ' + esc(r.found_by[0]) + "</p>" : "") +
+      tags([r.type, r.topic, ...r.parts, r.modules, r.read, "Licence: " + r.licence, "Training: " + r.training_use]) },
+  recalls: { name: "Real recalls", about: "US safety recalls since 2010 that name a bracket, mount, weld, hinge or similar. The text is from the US road safety agency. The part and failure type were sorted by keywords, so check one before you quote it.",
+    filters: { part_group: "Vehicle part", failure_kinds: "What went wrong", road_vehicle_part: "Kind" }, extra: { mentions_bracket: "Only that name a bracket or mount" },
+    card: r => "<h2>" + link(web(r.link), r.campaign + ", " + r.maker) + "</h2><p>" + esc(r.defect) + "</p>" + line("Effect", r.effect) + line("Remedy", r.remedy) +
+      tags([r.part_group, ...r.failure_kinds, r.component, r.vehicles ? Number(r.vehicles).toLocaleString("en") + " vehicles" : "", r.date.slice(0, 4), r.road_vehicle_part]) },
+  fmea_rows: { name: "FMEA rows", about: "Rows from published FMEAs of vehicle parts, with the numbers as printed. Many are teaching examples. Use them to find failure modes. Never copy their ratings to another part.",
+    filters: { part: "Vehicle part", fmea_type: "FMEA type", nature: "Kind of source" }, extra: {},
+    card: r => "<h2>" + esc(r.failure_mode) + "</h2>" + line("Step or function", r.step_or_function) + line("Effect", r.effect) + line("Cause", r.cause) + line("Control", r.control) +
+      "<p>" + link(web(r.link), r.source) + "</p>" + tags([r.part, r.fmea_type, r.nature, "S " + (r.severity || "?") + " / O " + (r.occurrence || "?") + " / D " + (r.detection || "?"), r.rpn && "RPN " + r.rpn, r.priority && "Priority " + r.priority]) },
+};
+const $ = id => document.getElementById(id);
+let tab = "sources", shown = 60, found = [];
+for (const [name, t] of Object.entries(TABS)) {
+  t.rows = DATA[name].map(r => ({ r, text: JSON.stringify(r).toLowerCase() }));
+  const b = document.createElement("button"); b.type = "button"; b.dataset.tab = name; b.textContent = t.name + " (" + t.rows.length.toLocaleString("en") + ")"; $("tabs").append(b);
+}
+$("intro").textContent = DATA.sources.length.toLocaleString("en") + " sources, " + DATA.sources.filter(r => r.file).length + " with a saved file. The same lists are in the data folder as CSV for Excel and JSONL for programs.";
+function open(name) {
+  tab = name; shown = 60; const t = TABS[name];
+  document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.tab === name));
+  $("about").textContent = t.about;
+  $("filters").innerHTML = '<label>Search<input id="q" type="search" placeholder="for example weld nut crack"></label>' + Object.entries(t.filters).map(([key, label]) => {
+    const values = {}; t.rows.forEach(({ r }) => [r[key]].flat().filter(Boolean).forEach(v => values[v] = (values[v] || 0) + 1));
+    return "<label>" + label + '<select data-key="' + key + '"><option value="">All</option>' + Object.entries(values).sort((a, b) => b[1] - a[1]).map(([v, n]) => '<option value="' + esc(v) + '">' + esc(v) + " (" + n + ")</option>").join("") + "</select></label>";
+  }).join("") + (Object.keys(t.extra).length ? "<label>Show<select data-extra><option value=''>Everything</option>" + Object.entries(t.extra).map(([k, l]) => '<option value="' + k + '">' + l + "</option>").join("") + "</select></label>" : "");
+  draw();
+}
+function draw() {
+  const t = TABS[tab], words = $("q").value.toLowerCase().split(/\s+/).filter(Boolean), picks = [...document.querySelectorAll("[data-key]")].filter(s => s.value), extra = document.querySelector("[data-extra]")?.value;
+  found = t.rows.filter(({ r, text }) => words.every(w => text.includes(w)) && picks.every(s => [r[s.dataset.key]].flat().includes(s.value)) && (!extra || (Array.isArray(r[extra]) ? r[extra].length : r[extra])));
+  $("count").textContent = found.length.toLocaleString("en") + (found.length === 1 ? " result" : " results");
+  $("list").innerHTML = found.slice(0, shown).map(({ r }) => "<article>" + t.card(r) + "</article>").join("") || "<p>Nothing matches. Remove a filter or a word.</p>";
+  $("more").hidden = found.length <= shown;
+}
+$("tabs").addEventListener("click", e => e.target.dataset.tab && open(e.target.dataset.tab));
+$("filters").addEventListener("input", () => { shown = 60; draw(); });
+$("more").addEventListener("click", () => { shown += 60; draw(); });
+open("sources");
+</script>
+</body>
+</html>

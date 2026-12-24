@@ -1,0 +1,2326 @@
+[
+  {
+    "name": "C7b_sloped_L_3p2_m10_00",
+    "values": {
+      "thickness_mm": 3.073,
+      "side_flange_height_mm": 45.914,
+      "side_flange_end_height_mm": 18.867,
+      "bolt_from_web_mm": 22.737
+    },
+    "built": true,
+    "mass_g": 265.22,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "ELIGIBLE",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 265.22,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 24.9248980682587,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 7.7885906000616085,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 5.755837554526506,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 21.966333206997902,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_01",
+    "values": {
+      "thickness_mm": 2.889,
+      "side_flange_height_mm": 41.422,
+      "side_flange_end_height_mm": 17.898,
+      "bolt_from_web_mm": 19.52
+    },
+    "built": true,
+    "mass_g": 239.66,
+    "dfm_pass": false,
+    "dfm_violations": [
+      "SRB-MFG-003: Hole-to-bend 9.38 mm < 2.5*t+R (10.42 mm)"
+    ],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "FAIL"
+      },
+      "CAD mass": {
+        "value": 239.66,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": null,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "NOT_EVALUATED"
+      },
+      "Vertical stiffness": {
+        "value": null,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "NOT_EVALUATED"
+      },
+      "Fore-aft stiffness": {
+        "value": null,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "NOT_EVALUATED"
+      },
+      "Single-foot first mode": {
+        "value": null,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "NOT_EVALUATED"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_02",
+    "values": {
+      "thickness_mm": 2.518,
+      "side_flange_height_mm": 45.7,
+      "side_flange_end_height_mm": 8.209,
+      "bolt_from_web_mm": 21.831
+    },
+    "built": true,
+    "mass_g": 200.61,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 200.61,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 35.362981600305815,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 4.884705006907165,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "FAIL"
+      },
+      "Fore-aft stiffness": {
+        "value": 3.24958087054861,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 17.209466098541128,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_03",
+    "values": {
+      "thickness_mm": 2.505,
+      "side_flange_height_mm": 47.958,
+      "side_flange_end_height_mm": 18.049,
+      "bolt_from_web_mm": 20.113
+    },
+    "built": true,
+    "mass_g": 221.66,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 221.66,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 27.54549132784231,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 6.654307626050818,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 3.763269881812217,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 18.109202904185704,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_04",
+    "values": {
+      "thickness_mm": 2.32,
+      "side_flange_height_mm": 48.578,
+      "side_flange_end_height_mm": 10.213,
+      "bolt_from_web_mm": 23.776
+    },
+    "built": true,
+    "mass_g": 193.98,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 193.98,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 39.38516720808875,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 3.3086845582512554,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "FAIL"
+      },
+      "Fore-aft stiffness": {
+        "value": 2.6422553640677298,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 14.52385026734403,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_05",
+    "values": {
+      "thickness_mm": 2.672,
+      "side_flange_height_mm": 46.94,
+      "side_flange_end_height_mm": 18.316,
+      "bolt_from_web_mm": 20.395
+    },
+    "built": true,
+    "mass_g": 233.99,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 233.99,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 24.54169025975283,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 7.5195294310584115,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 4.391633573709903,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 19.563239938743195,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_06",
+    "values": {
+      "thickness_mm": 2.457,
+      "side_flange_height_mm": 37.057,
+      "side_flange_end_height_mm": 13.86,
+      "bolt_from_web_mm": 19.847
+    },
+    "built": true,
+    "mass_g": 191.5,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 191.5,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 28.304988546701612,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 5.904635765034939,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 3.242351731588896,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 17.026728245695107,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_07",
+    "values": {
+      "thickness_mm": 2.138,
+      "side_flange_height_mm": 39.682,
+      "side_flange_end_height_mm": 12.051,
+      "bolt_from_web_mm": 23.297
+    },
+    "built": true,
+    "mass_g": 169.21,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 169.21,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 45.91222320596038,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 2.8038194293695557,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "FAIL"
+      },
+      "Fore-aft stiffness": {
+        "value": 2.1056771641489047,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 12.821804391953856,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_08",
+    "values": {
+      "thickness_mm": 2.622,
+      "side_flange_height_mm": 36.053,
+      "side_flange_end_height_mm": 15.892,
+      "bolt_from_web_mm": 23.077
+    },
+    "built": true,
+    "mass_g": 205.51,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 205.51,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 32.38244275000409,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 4.757303389448929,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "FAIL"
+      },
+      "Fore-aft stiffness": {
+        "value": 3.5885522925169537,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 16.970549486285968,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_09",
+    "values": {
+      "thickness_mm": 2.942,
+      "side_flange_height_mm": 42.874,
+      "side_flange_end_height_mm": 11.651,
+      "bolt_from_web_mm": 22.52
+    },
+    "built": true,
+    "mass_g": 233.22,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "ELIGIBLE",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 233.22,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 26.243098744011725,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 7.143436356617987,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 5.098700433868317,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 20.639942497805926,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_10",
+    "values": {
+      "thickness_mm": 2.753,
+      "side_flange_height_mm": 48.92,
+      "side_flange_end_height_mm": 18.647,
+      "bolt_from_web_mm": 20.192
+    },
+    "built": true,
+    "mass_g": 244.97,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "ELIGIBLE",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 244.97,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 23.32076676815193,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 8.579092687476853,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 4.938657878064493,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 20.77334057201807,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_11",
+    "values": {
+      "thickness_mm": 2.302,
+      "side_flange_height_mm": 48.222,
+      "side_flange_end_height_mm": 14.573,
+      "bolt_from_web_mm": 21.239
+    },
+    "built": true,
+    "mass_g": 199.38,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 199.38,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 35.03569261458348,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 4.591569585035593,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "FAIL"
+      },
+      "Fore-aft stiffness": {
+        "value": 2.8318876455184143,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 15.42924466150772,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_12",
+    "values": {
+      "thickness_mm": 2.581,
+      "side_flange_height_mm": 38.423,
+      "side_flange_end_height_mm": 8.492,
+      "bolt_from_web_mm": 22.133
+    },
+    "built": true,
+    "mass_g": 192.76,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 192.76,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 31.122979381516522,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 5.157159515921975,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 3.4962725116150226,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 17.24361309998293,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_13",
+    "values": {
+      "thickness_mm": 2.786,
+      "side_flange_height_mm": 49.855,
+      "side_flange_end_height_mm": 19.603,
+      "bolt_from_web_mm": 22.633
+    },
+    "built": true,
+    "mass_g": 250.6,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 250.6,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 27.804391441363414,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 6.327604066103072,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 4.561233639583049,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 19.725406813677882,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_14",
+    "values": {
+      "thickness_mm": 2.628,
+      "side_flange_height_mm": 39.358,
+      "side_flange_end_height_mm": 12.206,
+      "bolt_from_web_mm": 23.934
+    },
+    "built": true,
+    "mass_g": 204.86,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 204.86,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 32.161331037489525,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 4.596720793440324,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "FAIL"
+      },
+      "Fore-aft stiffness": {
+        "value": 3.6680865587475036,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 16.972140984763765,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_15",
+    "values": {
+      "thickness_mm": 2.166,
+      "side_flange_height_mm": 45.261,
+      "side_flange_end_height_mm": 15.597,
+      "bolt_from_web_mm": 20.833
+    },
+    "built": true,
+    "mass_g": 185.44,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 185.44,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 39.62740220000486,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 3.890280401752773,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "FAIL"
+      },
+      "Fore-aft stiffness": {
+        "value": 2.2718894660524276,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 14.268740488198354,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_16",
+    "values": {
+      "thickness_mm": 3.188,
+      "side_flange_height_mm": 40.535,
+      "side_flange_end_height_mm": 11.479,
+      "bolt_from_web_mm": 19.827
+    },
+    "built": true,
+    "mass_g": 245.49,
+    "dfm_pass": false,
+    "dfm_violations": [
+      "SRB-MFG-003: Hole-to-bend 9.53 mm < 2.5*t+R (11.17 mm)"
+    ],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "FAIL"
+      },
+      "CAD mass": {
+        "value": 245.49,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": null,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "NOT_EVALUATED"
+      },
+      "Vertical stiffness": {
+        "value": null,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "NOT_EVALUATED"
+      },
+      "Fore-aft stiffness": {
+        "value": null,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "NOT_EVALUATED"
+      },
+      "Single-foot first mode": {
+        "value": null,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "NOT_EVALUATED"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_17",
+    "values": {
+      "thickness_mm": 2.376,
+      "side_flange_height_mm": 41.294,
+      "side_flange_end_height_mm": 8.698,
+      "bolt_from_web_mm": 19.691
+    },
+    "built": true,
+    "mass_g": 183.62,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 183.62,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 32.11262468582352,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 5.529274308708024,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 2.946998955055284,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 16.69372934286716,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_18",
+    "values": {
+      "thickness_mm": 2.103,
+      "side_flange_height_mm": 44.877,
+      "side_flange_end_height_mm": 16.361,
+      "bolt_from_web_mm": 21.88
+    },
+    "built": true,
+    "mass_g": 180.98,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 180.98,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 43.42917003873454,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 3.1517923459386346,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "FAIL"
+      },
+      "Fore-aft stiffness": {
+        "value": 2.060222670804577,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 13.543452669133753,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_19",
+    "values": {
+      "thickness_mm": 2.844,
+      "side_flange_height_mm": 37.661,
+      "side_flange_end_height_mm": 11.129,
+      "bolt_from_web_mm": 21.621
+    },
+    "built": true,
+    "mass_g": 214.8,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 214.8,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 25.593244106127905,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 7.157864942733565,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 4.6920004530780375,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 19.67385352963211,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_20",
+    "values": {
+      "thickness_mm": 3.03,
+      "side_flange_height_mm": 36.152,
+      "side_flange_end_height_mm": 10.834,
+      "bolt_from_web_mm": 21.505
+    },
+    "built": true,
+    "mass_g": 223.87,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "ELIGIBLE",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 223.87,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 24.16457710950207,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 8.003582320964915,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 5.202293948177019,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 21.39849963218767,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_21",
+    "values": {
+      "thickness_mm": 3.121,
+      "side_flange_height_mm": 46.384,
+      "side_flange_end_height_mm": 12.929,
+      "bolt_from_web_mm": 23.17
+    },
+    "built": true,
+    "mass_g": 256.51,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "ELIGIBLE",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 256.51,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 24.620831357562455,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 7.814113336466592,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 6.074130653444131,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 22.43427368246479,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_22",
+    "values": {
+      "thickness_mm": 3.051,
+      "side_flange_height_mm": 43.91,
+      "side_flange_end_height_mm": 10.689,
+      "bolt_from_web_mm": 22.776
+    },
+    "built": true,
+    "mass_g": 241.13,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "ELIGIBLE",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 241.13,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 25.006117543841512,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 7.760660175888358,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 5.766658161816151,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 21.666415505877342,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_23",
+    "values": {
+      "thickness_mm": 2.472,
+      "side_flange_height_mm": 35.545,
+      "side_flange_end_height_mm": 15.403,
+      "bolt_from_web_mm": 20.878
+    },
+    "built": true,
+    "mass_g": 192.78,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 192.78,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 33.702050682273146,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 5.006512930036154,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 2.9745942662174523,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 16.48215314451876,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_24",
+    "values": {
+      "thickness_mm": 2.209,
+      "side_flange_height_mm": 44.235,
+      "side_flange_end_height_mm": 9.191,
+      "bolt_from_web_mm": 22.074
+    },
+    "built": true,
+    "mass_g": 176.9,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 176.9,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 38.88581075754763,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 3.6460617843393712,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "FAIL"
+      },
+      "Fore-aft stiffness": {
+        "value": 2.424266796372646,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 14.215942036645114,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_25",
+    "values": {
+      "thickness_mm": 2.678,
+      "side_flange_height_mm": 44.503,
+      "side_flange_end_height_mm": 9.672,
+      "bolt_from_web_mm": 20.679
+    },
+    "built": true,
+    "mass_g": 213.02,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 213.02,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 26.50204924857797,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 7.195754333590244,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 4.222543226578876,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 19.54026351289415,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_26",
+    "values": {
+      "thickness_mm": 2.983,
+      "side_flange_height_mm": 47.246,
+      "side_flange_end_height_mm": 14.123,
+      "bolt_from_web_mm": 23.361
+    },
+    "built": true,
+    "mass_g": 250.49,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "ELIGIBLE",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 250.49,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 26.558882994577406,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 6.783979584410624,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 5.3293731446190185,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 21.018052751492206,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_27",
+    "values": {
+      "thickness_mm": 2.365,
+      "side_flange_height_mm": 38.18,
+      "side_flange_end_height_mm": 16.77,
+      "bolt_from_web_mm": 22.885
+    },
+    "built": true,
+    "mass_g": 191.71,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 191.71,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 38.584593173181474,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 3.6241826037070393,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "FAIL"
+      },
+      "Fore-aft stiffness": {
+        "value": 2.6770216571353624,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 14.864178545097245,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_28",
+    "values": {
+      "thickness_mm": 3.113,
+      "side_flange_height_mm": 42.15,
+      "side_flange_end_height_mm": 19.398,
+      "bolt_from_web_mm": 22.34
+    },
+    "built": true,
+    "mass_g": 261.6,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "ELIGIBLE",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 261.6,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 23.62684619880583,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 8.417469789158956,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 6.00876000556691,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 22.597799453031445,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_29",
+    "values": {
+      "thickness_mm": 2.408,
+      "side_flange_height_mm": 35.324,
+      "side_flange_end_height_mm": 9.974,
+      "bolt_from_web_mm": 23.458
+    },
+    "built": true,
+    "mass_g": 178.15,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 178.15,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 37.97492847477806,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 3.4581413720732654,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "FAIL"
+      },
+      "Fore-aft stiffness": {
+        "value": 2.670012035542265,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 14.605549903628457,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_30",
+    "values": {
+      "thickness_mm": 2.567,
+      "side_flange_height_mm": 47.514,
+      "side_flange_end_height_mm": 16.462,
+      "bolt_from_web_mm": 23.605
+    },
+    "built": true,
+    "mass_g": 222.98,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 222.98,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 33.795321824606404,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 4.592583346857952,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "FAIL"
+      },
+      "Fore-aft stiffness": {
+        "value": 3.644838101209547,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 16.896105152834934,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_31",
+    "values": {
+      "thickness_mm": 2.823,
+      "side_flange_height_mm": 42.04,
+      "side_flange_end_height_mm": 12.74,
+      "bolt_from_web_mm": 20.584
+    },
+    "built": true,
+    "mass_g": 225.17,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "ELIGIBLE",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 225.17,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 24.69666377878934,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 8.219490673527512,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 4.837115566090494,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 20.998794034848334,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_32",
+    "values": {
+      "thickness_mm": 3.168,
+      "side_flange_height_mm": 49.495,
+      "side_flange_end_height_mm": 13.416,
+      "bolt_from_web_mm": 23.711
+    },
+    "built": true,
+    "mass_g": 266.06,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "ELIGIBLE",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 266.06,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 24.2083851935102,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 7.985467431899698,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 6.51410106620398,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 22.667721554392564,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_33",
+    "values": {
+      "thickness_mm": 2.806,
+      "side_flange_height_mm": 37.523,
+      "side_flange_end_height_mm": 14.914,
+      "bolt_from_web_mm": 22.262
+    },
+    "built": true,
+    "mass_g": 219.65,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 219.65,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 27.564533446943248,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 6.364281827114507,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 4.393934802019872,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 19.435597705507405,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_34",
+    "values": {
+      "thickness_mm": 2.706,
+      "side_flange_height_mm": 40.057,
+      "side_flange_end_height_mm": 13.244,
+      "bolt_from_web_mm": 21.649
+    },
+    "built": true,
+    "mass_g": 213.84,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 213.84,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 27.848437828536454,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 6.372902236900555,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 4.154456214965372,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 18.661962555776423,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_35",
+    "values": {
+      "thickness_mm": 2.96,
+      "side_flange_height_mm": 38.907,
+      "side_flange_end_height_mm": 9.372,
+      "bolt_from_web_mm": 21.314
+    },
+    "built": true,
+    "mass_g": 221.56,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "ELIGIBLE",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 221.56,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 23.654700551131523,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 8.107623611313477,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 5.172522291562658,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 21.05399127994419,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_36",
+    "values": {
+      "thickness_mm": 2.226,
+      "side_flange_height_mm": 40.654,
+      "side_flange_end_height_mm": 14.879,
+      "bolt_from_web_mm": 20.014
+    },
+    "built": true,
+    "mass_g": 181.89,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 181.89,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 34.13014773617006,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 4.692146041090638,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "FAIL"
+      },
+      "Fore-aft stiffness": {
+        "value": 2.5913850367477025,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 14.99109151015216,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_37",
+    "values": {
+      "thickness_mm": 2.251,
+      "side_flange_height_mm": 42.893,
+      "side_flange_end_height_mm": 17.225,
+      "bolt_from_web_mm": 20.422
+    },
+    "built": true,
+    "mass_g": 191.23,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 191.23,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 34.53409870162313,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 4.694305822727192,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "FAIL"
+      },
+      "Fore-aft stiffness": {
+        "value": 2.6602975532922186,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 15.57301067601897,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_38",
+    "values": {
+      "thickness_mm": 2.274,
+      "side_flange_height_mm": 43.356,
+      "side_flange_end_height_mm": 17.411,
+      "bolt_from_web_mm": 21.078
+    },
+    "built": true,
+    "mass_g": 194.11,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "FLAGGED",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 194.11,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 36.78218401566054,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 4.32611328157189,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "FAIL"
+      },
+      "Fore-aft stiffness": {
+        "value": 2.5988123781888635,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 15.03777736965775,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "name": "C7b_sloped_L_3p2_m10_39",
+    "values": {
+      "thickness_mm": 2.916,
+      "side_flange_height_mm": 36.726,
+      "side_flange_end_height_mm": 19.939,
+      "bolt_from_web_mm": 21.069
+    },
+    "built": true,
+    "mass_g": 236.67,
+    "dfm_pass": true,
+    "dfm_violations": [],
+    "gate_status": "ELIGIBLE",
+    "gates": {
+      "DFM": {
+        "value": null,
+        "operator": null,
+        "limit": null,
+        "unit": "",
+        "status": "PASS"
+      },
+      "CAD mass": {
+        "value": 236.67,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "status": "PASS"
+      },
+      "Working stress": {
+        "value": 24.07554907552353,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "status": "PASS"
+      },
+      "Vertical stiffness": {
+        "value": 8.010362368335393,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Fore-aft stiffness": {
+        "value": 4.947874272482281,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "status": "PASS"
+      },
+      "Single-foot first mode": {
+        "value": 20.8398504036909,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "status": "PASS"
+      }
+    }
+  }
+]

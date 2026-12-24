@@ -1,0 +1,200 @@
+# Failure modes of the seat riser. A field in braces is filled from the concept or the requirements file.
+# starting_ratings are engineering judgment prompts, without measured failure rates or detection capability.
+# Only an engineer can finalize a rating.
+modes:
+- item_id: DFMEA-01
+  function_and_req_ids: [SRB-REG-002, SRB-SAF-002, SRB-SAF-003, SRB-SAF-007]
+  failure_mode: Bracket web or floor flange tears/fractures under 13 kN belt-anchorage load (LC4)
+  failure_effect: Loss of rear-inboard seat anchorage during frontal crash (Safety/Statutory)
+  severity: 10
+  failure_cause: Insufficient cross-section at t={concept.thickness_mm} mm or hole-to-bend < 2.5t+R stress concentration
+  prevention_control: SRB-MAT-002 (HSLA >= 355 MPa) + SRB-MFG-003 (2.5t+R & 2t edge rules)
+  detection_control: Seat-system strength analysis and simultaneous belt pull; LC4 single-foot model is a sizing
+    screen
+  special_characteristic: Safety
+  linked_dvp_id: DVP-14-PULL
+  starting_ratings:
+    occurrence: 4
+    detection: 7
+    occurrence_reason: Material and geometry rules reduce the tear risk. Installed load sharing and strength still
+      need confirmation.
+    detection_reason: The belt pull test checks the failure directly. The current single-foot model provides sizing
+      evidence.
+
+- item_id: DFMEA-02
+  function_and_req_ids: [SRB-SAF-005, SRB-INT-004, SRB-INT-005, SRB-MFG-006]
+  failure_mode: Projection weld nut strips or pushes out before bracket body yields
+  failure_effect: Track separates from bracket under belt load; violates SRB-SAF-005 failure order
+  severity: 10
+  failure_cause: Nut grade below class 10.9 bolt or incomplete projection fusion
+  prevention_control: SRB-INT-004 nut proof-load match + SRB-MFG-006 locked weld schedule
+  detection_control: Destructive push-out & torque-out test (5 samples/position) + shift audit
+  special_characteristic: Safety
+  linked_dvp_id: DVP-09-WELDNUT
+  starting_ratings:
+    occurrence: 4
+    detection: 6
+    occurrence_reason: The specified nut and weld schedule address the cause. Projection fusion can vary as the
+      weld process changes.
+    detection_reason: Push-out and torque-out tests directly challenge the joint. Destructive sampling checks a
+      subset of the welds.
+
+- item_id: DFMEA-03
+  function_and_req_ids: [SRB-REG-001, SRB-SAF-008, SRB-SAF-009]
+  failure_mode: Excessive twist/permanent set (> 5 mm) of track-mounting face under 20 g LC1
+  failure_effect: Seat-track rails bind or release lock mechanism during frontal impact
+  severity: 9
+  failure_cause: Insufficient torsional stiffness of {concept.concept_id} webs under eccentric track load
+  prevention_control: Symmetric {concept.template_name} geometry + stiffening gussets
+  detection_control: Sled tests in both directions at critical seat positions; measure LC1 residual displacement
+    and check lock retention
+  special_characteristic: Safety
+  linked_dvp_id: DVP-13-SLED
+  starting_ratings:
+    occurrence: 4
+    detection: 7
+    occurrence_reason: Stiffening features address twist. Eccentric loading and the critical seat positions still
+      need verification.
+    detection_reason: A representative sled test checks track deformation and lock retention. The static sizing
+      case covers limited behavior.
+
+- item_id: DFMEA-04
+  function_and_req_ids: [SRB-PER-005, SRB-PER-006]
+  failure_mode: Seat-on-brackets first lateral or fore-aft mode < 20 Hz
+  failure_effect: Increased risk of seat vibration in service
+  severity: 6
+  failure_cause: Low installed stiffness or compliance in the track, joints, bracket, or floor
+  prevention_control: Design sizing to SRB-PER-005 stiffness targets
+  detection_control: Modal FEA >= 20 Hz + impact-hammer test on seat assembly
+  special_characteristic: None
+  linked_dvp_id: DVP-06-SEAT
+  starting_ratings:
+    occurrence: 5
+    detection: 6
+    occurrence_reason: Installed track, floor and joint compliance can shift the frequency given by the single-foot
+      screen.
+    detection_reason: The planned impact-hammer test checks seat-system modes. The coarse single-foot model only
+      screens the bracket concept.
+
+- item_id: DFMEA-05
+  function_and_req_ids: [SRB-PER-002, SRB-PER-003]
+  failure_mode: Fatigue cracking or more than 20% loss of installation torque after cycling
+  failure_effect: Progressive structural crack or seat rattle/looseness in service
+  severity: 7
+  failure_cause: Sharp bend radius (< 1t), cut-edge burr on tension side, or joint embedment
+  prevention_control: R >= 1t rule + burr orientation control + VDI 2230 torque check (50 Nm)
+  detection_control: 100k-cycle fatigue rig + dye-penetrant inspection + residual torque check
+  special_characteristic: None
+  linked_dvp_id: DVP-12-FATIGUE
+  starting_ratings:
+    occurrence: 5
+    detection: 6
+    occurrence_reason: Bend radius and torque rules reduce risk. Edge condition and bolt settling can still vary
+      in production.
+    detection_reason: The fatigue rig and crack inspection check the failure after cycling. Sample coverage still
+      needs review.
+
+- item_id: DFMEA-06
+  function_and_req_ids: [SRB-ENV-005, SRB-QUA-003]
+  failure_mode: E-coat buildup fouls M10x1.25 weld-nut threads
+  failure_effect: Cross-threading or false torque shutoff on assembly line; reduced clamp load
+  severity: 8
+  failure_cause: Unmasked weld nut during cathodic e-coat dip
+  prevention_control: SRB-ENV-005 thread masking or post-coat chase + 100% go-gauge
+  detection_control: Post-coat 3-turn hand-run & thread gauge inspection per lot
+  special_characteristic: Safety
+  linked_dvp_id: DVP-17-COATING
+  starting_ratings:
+    occurrence: 4
+    detection: 4
+    occurrence_reason: The specified thread mask or chase addresses coating buildup. Its effectiveness depends on
+      process consistency.
+    detection_reason: The planned thread gauge directly detects interference. Confirm the inspection coverage and
+      gauge results.
+
+- item_id: DFMEA-07
+  function_and_req_ids: [SRB-PKG-002, SRB-PKG-003, SRB-INT-010, SRB-INT-011, SRB-QUA-003]
+  failure_mode: Foot height/angle springback shifts H-point > +-2 mm or coplanarity > 1.0 mm
+  failure_effect: Track preloaded/distorted (adjustment effort > +10%) or ergonomic SgRP miss
+  severity: 7
+  failure_cause: HSLA 355 springback variation in forming/bending
+  prevention_control: Springback compensation in die + Datum A/B/C tolerance stack (SRB-INT-009)
+  detection_control: CMM / 3D scan first-article inspection + track slide effort trial
+  special_characteristic: Fit_Function
+  linked_dvp_id: DVP-10-CMM
+  starting_ratings:
+    occurrence: 5
+    detection: 5
+    occurrence_reason: Springback depends on sheet and forming variation. Die compensation still needs first-article
+      measurements.
+    detection_reason: CMM or scan measurements can find dimensional errors in inspected parts. Check how the sampling
+      covers variation.
+
+- item_id: DFMEA-08
+  function_and_req_ids: [SRB-ASM-003, SRB-PKG-004, SRB-PKG-006]
+  failure_mode: Nutrunner socket clashes with web (KOZ-07) or under-seat harness chafes edge (KOZ-05)
+  failure_effect: Cannot torque bolt to 50 Nm in assembly or airbag/buckle wire fault
+  severity: 8
+  failure_cause: Bolt center < 16 mm from web or sharp burr near harness corridor
+  prevention_control: Automated KOZ-07 clearance check in dfm_check.py + edge radius >= 0.5 mm
+  detection_control: DMU clearance check + physical buck fit-up trial (DVP-18)
+  special_characteristic: None
+  linked_dvp_id: DVP-18-FITUP
+  starting_ratings:
+    occurrence: 4
+    detection: 5
+    occurrence_reason: Clearance and edge rules address known interference points. Final harness and tool envelopes
+      still need confirmation.
+    detection_reason: Fit-up can expose tool interference and nearby contact. Coverage depends on the installed
+      configuration.
+
+- item_id: DFMEA-09
+  function_and_req_ids: [SRB-INT-006, SRB-PER-001, SRB-PER-004]
+  failure_mode: Track-to-foot or floor-to-foot joint slips in service or misuse
+  failure_effect: Seat movement and loss of repeatable position
+  severity: 8
+  failure_cause: Insufficient clamp load, short engagement, or variation in mating surfaces
+  prevention_control: Confirm torque window, engagement and clamp load with the joint calculation
+  detection_control: Instrument representative joints and check for slip under working and misuse loads
+  special_characteristic: None
+  linked_dvp_id: DVP-11-JOINT
+  starting_ratings:
+    occurrence: 5
+    detection: 6
+    occurrence_reason: The torque window addresses clamp load. Grip, engagement, and surface variation still affect
+      slip.
+    detection_reason: A representative joint test measures slip directly. The current rigid-coupling simulation
+      gives no slip measurement.
+
+- item_id: DFMEA-10
+  function_and_req_ids: [SRB-ENV-001, SRB-ENV-002, SRB-ENV-003]
+  failure_mode: Corrosion starts at cut edges, formed returns, or weld-nut lands
+  failure_effect: Loss of local section or difficulty servicing the fastener
+  severity: 7
+  failure_cause: Thin coating, trapped process fluid, or damaged finish
+  prevention_control: Specify coating coverage and design for drain and process access
+  detection_control: Inspect critical coverage and run salt spray and cyclic corrosion validation
+  special_characteristic: None
+  linked_dvp_id: DVP-16-CORROSION
+  starting_ratings:
+    occurrence: 4
+    detection: 6
+    occurrence_reason: Coating and drainage rules reduce corrosion risk. Coverage at edges and formed returns can
+      vary.
+    detection_reason: Environmental testing and coating inspections check selected parts. Long-term and batch variation
+      still need review.
+
+# Added on 23 December 2026 from recalls 14V-804 and 12V-323. Only the engineer sets its ratings.
+- from: wrong_part
+  item_id: DFMEA-11
+  function_and_req_ids: [SRB-ASM-002, SRB-REG-001]
+  failure_mode: Wrong foot is fitted, or a foot is fitted in the wrong position
+  failure_effect: Seat sits at the wrong height or its anchorage is weaker than tested
+  prevention_control: Asymmetric locating features and visible handedness marking (SRB-ASM-002)
+  detection_control: Try every foot in every position during the fit-up trial (DVP-18)
+  linked_dvp_id: DVP-18-FITUP
+
+# Used only for a concept with structural welds. They have no ratings until the engineer sets them.
+- {from: weld_crack, item_id: DFMEA-12, function_and_req_ids: [SRB-SAF-002, SRB-PER-002], failure_effect: The side plate comes loose and the foot flexes until it cracks, linked_dvp_id: DVP-12-FATIGUE}
+- {from: weld_fusion, item_id: DFMEA-13, function_and_req_ids: [SRB-SAF-002], failure_effect: The foot is weaker and less stiff than the analysis shows, linked_dvp_id: DVP-20-WELD}
+- {from: weld_distortion, item_id: DFMEA-14, function_and_req_ids: [SRB-INT-010, SRB-INT-011], failure_effect: The track face is out of position and the track binds, linked_dvp_id: DVP-10-CMM}

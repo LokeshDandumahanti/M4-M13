@@ -1,0 +1,122 @@
+# Where this part's own loads, limits, failure modes and tests come from. Rules shared by similar brackets are in
+# families/formed_bolted_bracket/basis.yaml. A record here replaces the pack's record of the same name.
+# assumptions names the entries of the requirements document that call the value assumed.
+sources:
+  is15546: {title: "IS 15546:2005, seats and their anchorages, clauses 5.2 and 5.3.1", kind: regulation, read: part, link: "https://law.resource.org/pub/in/bis/S13/is.15546.2005.pdf"}
+  ais015: {title: "AIS-015, Indian safety-belt anchorages, clauses 5.3 and 5.4", kind: regulation, read: part, link: "https://law.resource.org/pub/in/bis/ais/arai.in.ais.015.2008.pdf"}
+  un_r14: {title: "UN R14, safety-belt anchorages, clause 6.4", kind: regulation, read: part, link: "https://www.mlit.go.jp/jidosha/un/UN_R014.pdf"}
+  fmvss_207: {title: "FMVSS 207, seating systems, S4.2", kind: regulation, read: full, link: "https://www.law.cornell.edu/cfr/text/49/571.207"}
+  fmvss_210: {title: "FMVSS 210, seat-belt anchorages, S4.2 and S5", kind: regulation, read: full, link: "https://www.law.cornell.edu/cfr/text/49/571.210"}
+  r14_report: {title: Seat test report to UN R14, kind: measured_study, read: part, link: "https://camperstore.es/img/cms/SAF07_R14-09_R145-00_TRID.pdf"}
+  ntc3638: {title: "NTC 3638, Colombian vehicle seat tests, as described by Paredes and others 2016", kind: regulation, read: part, link: "https://www.redalyc.org/pdf/6887/688773644011.pdf"}
+  qct740: {title: "QC/T 740-2017, Chinese passenger-car seat standard, from test-lab pages", kind: standard, read: extract, link: "https://www.antpedia.com/standard/7781403.html"}
+  seat_loads_thesis: {title: "Steinwall and Viippola 2014, Chalmers, with load cases from carmaker seat specifications", kind: oem_document, read: part, link: "https://publications.lib.chalmers.se/records/fulltext/202376/202376.pdf"}
+  m1_riser_paper: {title: "Muthe and Kamble 2014, seat riser design for M1 vehicles", kind: design_study, read: extract, link: "https://www.academia.edu/16292192/Study_and_Analysis_of_Automotive_Seating_System_Riser_Design_and_Development_for_M1_Category_Vehicle"}
+  silva_2019: {title: "Silva and others 2019, crash and fatigue of a real seat anchorage", kind: design_study, read: part, link: "https://pdfs.semanticscholar.org/6ed3/52a6d341ab8ef856cf4ac6bbf7b0196f33c8.pdf"}
+  seat_modes: {title: "Vibration study of four car seats, with a carmaker limit above 20 Hz", kind: measured_study, read: extract, link: "https://www.researchgate.net/publication/290795593"}
+  wheel_hop_patent: {title: "US 7,073,865, seat mode kept away from wheel hop", kind: oem_document, read: extract, link: "https://patents.google.com/patent/US7073865B2/en"}
+  recall_14v804: {title: "Recall 14V-804, seats built with the wrong bracket", kind: field_record, read: full, link: "https://static.nhtsa.gov/odi/rcl/2014/RCLRPT-14V804-8457.PDF"}
+  recall_23v469: {title: "Recall 23V-469, seat-belt bracket failed its strength test", kind: field_record, read: full, link: "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V469-4437.PDF"}
+  recall_12v323: {title: "Recall 12V-323, wrong driver seat riser and floor plate fitted", kind: field_record, read: extract, link: "https://www.nhtsa.gov/recalls?nhtsaId=12V323000"}
+  recall_16v172: {title: "Recall 16V-172, rear seat legs may leave the floor in a crash", kind: field_record, read: extract, link: "https://www.nhtsa.gov/recalls?nhtsaId=16V172000"}
+  recall_18v123: {title: "Recall 18V-123, seat leg bracket not tightened", kind: field_record, read: extract, link: "https://www.nhtsa.gov/recalls?nhtsaId=18V123000"}
+  recall_13v147: {title: "Recall 13V-147, seat wiring caught in the riser", kind: field_record, read: extract, link: "https://www.nhtsa.gov/recalls?nhtsaId=13V147000"}
+  weldnut_specs: {title: "Carmaker weld-nut limits (Toyota, Stellantis, Ford)", kind: oem_document, read: extract}
+  din25201: {title: "DIN 25201-4, retained preload after vibration", kind: standard, read: extract}
+  din6921: {title: "DIN 6921, M10 flange bolt sizes", kind: standard, read: extract, link: "https://fasten.it/norms/norm/din_6921"}
+  seat_example_fmea: {title: Seat-frame bracket FMEA example with an under-formed bend, kind: guide, read: full, link: "https://www.orbitaljump.com/fmea-analysis/blog/calculating-rpn-in-fmea"}
+
+# Values that SRB-REQ-001 Rev B, the received RFQ, does not give. Shown as "Not from the RFQ".
+not_from_document:
+  rule.weld_nut_to_edge: "The RFQ gives no distance from the weld nut to an edge, and no nut size. 3 mm and 17 mm across flats are ours."
+  rule.weld_length: "The RFQ allows welding only for the nuts (SRB-MFG-001). This rule applies only to C8."
+  screen.weights: "The RFQ sets no weights. They change the ranking, not a pass or fail."
+  screen.structural_weights: "The RFQ sets no weights. They change the ranking, not a pass or fail."
+  screen.mass_headroom: "The RFQ sets no scoring. It changes the ranking, not a pass or fail."
+  screen.stress_points: "The RFQ sets no scoring. It changes the ranking, not a pass or fail."
+  screen.mesh_sensitivity: "The RFQ sets no mesh."
+  screen.coarse_model: "The RFQ sets no screening method."
+  screen.ranking_check: "The RFQ sets no ranking. The 4% band is ours."
+  dfmea.failure_mode_search: "The RFQ lists no failure modes. Ours were written against its requirements."
+  dfmea.rating_scales: "The RFQ names the AIAG and VDA handbook (SRB-QUA-006) but gives no ratings. Every severity number and starting rating is ours."
+  load.LC4: "The RFQ gives 13 kN along the belt line plus the seat's share, without an angle. The 45 degree direction is ours."
+  load.PER_STIFF: "The RFQ gives the stiffness limits but no test force. The 1 kN force is ours."
+  test.DVP-M18-CORRELATION: "This test is not in the RFQ's list of 19 activities."
+  test.weld_inspection: "The RFQ has no structural welds, so no test for them. It applies only to C8."
+  cae.element: "The RFQ sets no element type."
+  cae.mesh_size: "The RFQ sets no mesh."
+  cae.hole_elements: "The RFQ sets no mesh."
+  cae.bend_elements: "The RFQ sets no mesh."
+  cae.thickness_elements: "The RFQ sets no mesh."
+  cae.quality: "The RFQ sets no mesh limits."
+  cae.bolt_clamp: "The RFQ names the M10 bolt but no head or washer. The 10 mm radius is ours."
+  cae.material: "The RFQ gives the yield strength, E and Poisson's ratio. The density, 7,850 kg/m3, is ours."
+  cae.thickness: "The RFQ asks for minimum thickness (SRB-MAT-008) but gives no number. 2.85 mm for 3.2 mm sheet comes from IS 1852."
+
+items:
+  # M4 and M5: limits
+  limit.thickness: {fit: similar, sources: [song_2021], says: "Real seat frame brackets were 2.3 to 3.0 mm thick. Our range is 2.0 to 3.2 mm.", assumptions: [A19]}
+  limit.envelope: {gap: "Taken from catalogue sizes of similar parts. The vehicle maker must confirm it.", assumptions: [A17]}
+  limit.mass: {gap: "Benchmark brackets were 220 g and 500 g. No target came from the customer.", assumptions: [A23]}
+  limit.stress: {fit: direct, sources: [ssab_355mc], says: "355 MPa is the least yield strength the steel maker guarantees.", assumptions: [A19]}
+  limit.stiffness_z: {gap: "No published stiffness limit for one foot was found. The customer must confirm 5 kN/mm."}
+  limit.stiffness_x: {gap: "No published stiffness limit for one foot was found. The customer must confirm 2 kN/mm."}
+  limit.first_mode: {fit: direct, sources: [seat_modes, wheel_hop_patent], says: "One study reports a carmaker limit above 20 Hz, and measured one seat at 18.99 Hz.", gap: "It applies to the whole seat, not to one foot.", assumptions: [A15]}
+  # M6: failure modes
+  mode.DFMEA-01: {fit: similar, sources: [recall_23v469, recall_16v172], says: "A belt bracket failed its strength test. Seat legs could leave the floor in a crash."}
+  mode.wrong_part: {fit: direct, sources: [recall_14v804, recall_12v323], says: "Seats were built with the wrong bracket, and a wrong driver seat riser was fitted.", gap: "No published ratings fit this part. The engineer sets them."}
+  mode.DFMEA-02: {fit: similar, sources: [recall_16v250, recall_17v599, dfmpro_weld], says: "A seat riser was badly welded to its rail in 39 cars. A buckle weld had too little penetration.", gap: "A welding guide asks for more than 3 mm from the nut to an edge. The weld-nut-to-edge rule now checks it."}
+  mode.DFMEA-03: {fit: similar, sources: [seat_frame_fmea, m1_riser_paper], says: "A seat frame FMEA lists bending. A riser study reports 32 to 36 mm of movement under belt load."}
+  mode.DFMEA-04: {fit: similar, sources: [seat_modes], says: "One of four measured seats was below a 20 Hz carmaker limit.", gap: "No FMEA or recall was found for this."}
+  mode.DFMEA-05: {fit: similar, sources: [recall_18v192, silva_2019], says: "Seat brackets cracked in service. A seat anchorage study found the shortest life at a floor bolt hole."}
+  mode.DFMEA-06: {gap: "No published case was found. It follows from our coating requirement."}
+  mode.DFMEA-07: {fit: similar, sources: [seat_example_fmea], says: "An example FMEA of a seat-frame bracket lists an under-formed bend."}
+  mode.DFMEA-08: {fit: similar, sources: [recall_13v147], says: "Seat wiring was caught in a riser and recalled.", gap: "Only the wiring half is covered. No case of a tool clash was found."}
+  mode.DFMEA-09: {fit: direct, sources: [recall_25v289, recall_18v123], says: "Seats were recalled for bolts that were not tight, once because damaged threads gave a false torque reading."}
+  mode.DFMEA-10: {fit: similar, sources: [seat_frame_fmea, jfe_corrosion], says: "A seat frame FMEA lists corrosion, and real vehicles show it where steel sheets overlap."}
+  # M7: load cases
+  load.LC1: {fit: direct, sources: [is15546, fmvss_207], says: "20 g for 30 ms is the Indian rule. The US rule uses 20 times the seat weight.", gap: "The load on one foot rests on an assumed seat mass and geometry.", assumptions: [A5]}
+  load.LC2: {fit: direct, sources: [is15546, fmvss_207], says: "The same 20 g applies rearward.", gap: "The load on one foot rests on an assumed seat mass and geometry.", assumptions: [A5]}
+  load.LC3: {fit: direct, sources: [is15546, fmvss_207, ntc3638], says: "530 N·m is the Indian rule. The US rule asks for 373 N·m and a Colombian one for about 412 N·m."}
+  load.LC4: {fit: direct, sources: [ais015, un_r14, r14_report], says: "13.5 kN on the shoulder belt and 13.5 kN on the lap belt, at the same time, plus 20 times the seat weight when the belt is fixed to the seat. The case adds one foot's share of that: 736 N forward and 1,104 N up for a 15 kg seat.", gap: "No standard gives the share of one foot. The 13 kN belt share, its equal split and the rigid-body share of the seat are assumptions until a seat analysis replaces them.", assumptions: [A4, A5]}
+  load.LC5: {gap: "The vehicle crash standards were not read. A vehicle test covers this case."}
+  load.LC6: {gap: "The crash-rating protocol was not read. A vehicle analysis covers this case.", assumptions: [A10]}
+  load.LC7: {gap: "30 g comes from the customer's request. No standard with 30 g was found."}
+  load.PER_WORK: {gap: "The seat and a 75 kg person on four feet give 221 N. The customer's request says 250 N.", assumptions: [A12]}
+  load.PER_MISUSE: {fit: similar, sources: [seat_loads_thesis, qct740], says: "Carmaker specifications ask for 1,600 N anywhere on the seat. Ours is 1,500 N at the front edge.", assumptions: [A14]}
+  load.PER_STIFF: {gap: "The test force is 1 kN. No published method for one foot was found."}
+  load.PER_MODAL: {fit: direct, sources: [seat_modes, wheel_hop_patent], says: "One study reports a carmaker limit above 20 Hz.", gap: "It applies to the whole seat, not to one foot.", assumptions: [A15]}
+  load.PER_FATIGUE: {fit: similar, sources: [ntc3638, qct740], says: "Seat tests run 140,000 cycles at the front edge and 100,000 on the cushion. Our 100,000 cycles is the same size.", gap: "The 500 N and 250 N forces have no source. A road-load measurement would give one.", assumptions: [A13]}
+  # M7: physical tests
+  test.DVP-05-LC3: {fit: direct, sources: [is15546], says: "The standard describes this test in clause 5.2."}
+  test.DVP-09-WELDNUT: {fit: direct, sources: [weldnut_procedure, weldnut_specs], says: "Published M10 limits run from 4 to 10 kN push-out and 55 to 90 N·m.", gap: "The values differ a lot, so the vehicle maker's standard must decide."}
+  test.DVP-10-CMM: {gap: "Common practice. The tolerances come from our own requirements."}
+  test.DVP-11-UTM-RIG: {fit: similar, sources: [seat_loads_thesis], says: "Seat specifications ask for the same kind of load and unload test on a whole seat."}
+  test.DVP-12-FATIGUE: {fit: similar, sources: [ntc3638, din25201], says: "The seat test asks for no cracks after cycling. The bolt standard asks for at least 80% of the preload to remain."}
+  test.DVP-M18-CORRELATION: {fit: direct, sources: [relyence_fmea], says: "An analysis earns a good detection rating only after it is compared with a real test."}
+  # M7: planned activities
+  plan.DVP-01-DFM: {fit: direct, sources: [ssab_355mc, fabricator], says: "Checks the bend, hole and flange rules listed under M4."}
+  plan.DVP-02-DMU: {gap: "The clearances come from our own requirements and vehicle data."}
+  plan.DVP-03-SPLIT: {fit: similar, sources: [ais015, un_r14], says: "The belt rules give the load on the whole seat.", gap: "No source gives the split between feet. It must be worked out for this seat."}
+  plan.DVP-04-SYSTEM: {fit: similar, sources: [seat_loads_thesis, song_2021], says: "Carmaker crash loads carried a 1.5 margin. A reliability study shows why the thinnest sheet must be used.", gap: "Our margin is 1.2."}
+  plan.DVP-05-SYSTEM: {fit: similar, sources: [m1_riser_paper, song_2021], says: "The riser study reports 21.5% plastic strain. The seat frame study set its limit at 20%.", gap: "Needs an approved stress-strain curve."}
+  plan.DVP-06-SEAT: {fit: direct, sources: [seat_modes], says: "Seats are measured whole, sideways and fore-aft."}
+  plan.DVP-07-FATIGUE-ANALYSIS: {fit: similar, sources: [kth_fatigue, silva_2019, s355mc_study], says: "The guideline gives cut-edge fatigue data. Cyclic data exists for 3.5 mm S355MC.", gap: "Neither is approved data for this steel."}
+  plan.DVP-08-COUPONS: {fit: direct, sources: [ssab_355mc, ssab_edges], says: "The steel maker gives the values to check and shows how edge quality affects bending."}
+  plan.DVP-10-DRAWING: {gap: "The drawing tolerances come from our own requirements. ISO 2768-2, half of the general tolerance they cite, is withdrawn."}
+  plan.DVP-11-JOINT: {fit: direct, sources: [recall_25v289, junker], says: "Loose seat bolts have caused recalls, and side slip is the usual cause of loosening.", gap: "50 N·m needs a joint calculation.", assumptions: [A18]}
+  plan.DVP-13-SLED: {fit: direct, sources: [is15546], says: "The standard describes the 20 g, 30 ms sled test."}
+  plan.DVP-14-PULL: {fit: direct, sources: [ais015, un_r14, fmvss_210], says: "The Indian rule holds the load at least 0.2 s and the US rule 10 s.", gap: "The Indian and US rules accept permanent bending if the load is held. Our no-fracture rule is stricter. IS 15139 was not read."}
+  plan.DVP-15-TYPE: {gap: "The vehicle crash standards were not read."}
+  plan.DVP-15-ROBUST: {gap: "The crash-rating protocol was not read.", assumptions: [A10]}
+  plan.DVP-16-CORROSION: {fit: direct, differs: "The pass limit rests on 480 h of salt spray. The steel maker's study says that test matches real vehicles poorly.", sources: [jfe_corrosion], says: "Cyclic tests that dry the part between wettings matched real vehicles better.", gap: "Choose the cyclic test and its length with the vehicle maker.", assumptions: [A20]}
+  plan.DVP-17-COATING: {gap: "The coating limits come from our own requirements.", assumptions: [A20, A21]}
+  plan.DVP-18-FITUP: {fit: direct, sources: [recall_14v804, recall_12v323, recall_13v147], says: "Seats were recalled for wrong brackets, a wrong riser and caught wiring."}
+  plan.DVP-19-REG: {fit: direct, sources: [ais015], says: "The Indian belt rule has a newer replacement, so the edition must be confirmed."}
+  plan.DVP-19-SUPPLY: {gap: "Common supplier paperwork. No source was looked up."}
+  plan.DVP-19-PROCESS: {gap: "The capability limits come from our own requirements. No source was looked up."}
+  # M8
+  cae.mesh_size: {fit: direct, sources: [comsol_mesh], says: "No fixed size is right for every part. The size must be proven with a finer mesh. On C7, 2.1, 1.6 and 1.35 mm meshes agree within about 1% on stiffness and first mode. C7b is recorded in HANDOFF section 16.", gap: "Peak stress still rises with a finer mesh."}
+  cae.bolt_clamp: {fit: similar, sources: [engine_bolts, jtam_bolts, rit_bolts, enterfea_bolts, din6921], says: "The clamp has the size of an M10 washer, 10 mm radius. Simple bolt models matched a tested full model below 2000 Hz. They are wrong near the hole.", gap: "The requirements do not name the bolt head or washer. A flange bolt seats on up to 10.9 mm and gives a higher first mode. Preload and slip are not modelled."}
+  cae.strength_margin: {fit: similar, sources: [seat_loads_thesis], says: "The carmaker crash loads in the thesis carry a 1.5 margin.", gap: "Our margin of 1.2 has no recorded source."}
+  cae.joint_factor: {gap: "No source was found for joints 1.3 times stronger than the bracket."}

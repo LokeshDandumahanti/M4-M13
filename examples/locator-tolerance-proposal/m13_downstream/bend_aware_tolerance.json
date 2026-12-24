@@ -1,0 +1,195 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "review_ready": false,
+  "method": "Author M13 study, preserved: fixed nominal B/C/A frame; bends selected by distance from B; independent centred errors. This is a screening approximation, not fixture re-registration.",
+  "source": "source-reference-omitted",
+  "study_file": "studies/seat_riser_tolerancing.yaml",
+  "study_sha256": "d9cef636f404abf1df4f14d852d39561a59f0e28ae72a6f632bad33c14ec1f2f",
+  "samples": 200000,
+  "seed": 11,
+  "capability": "tolerance band = ±4 standard deviations (SRB-QUA-004, Cpk 1.33)",
+  "holes": [
+    {
+      "tag": "floor_mount_hole",
+      "status": "PASS",
+      "pass_probability": 0.99968,
+      "position_diameter_mm": 0.5,
+      "p99_radial_error_mm": 0.189,
+      "bends": [],
+      "bend_tolerance_needed_deg": null
+    },
+    {
+      "tag": "track_mount_hole",
+      "status": "PROPOSED",
+      "pass_probability": 0.999935,
+      "position_diameter_mm": 0.5,
+      "p99_radial_error_mm": 0.17094832438186372,
+      "bends": [
+        "floor_bend",
+        "top_bend"
+      ],
+      "bend_tolerance_needed_deg": 0.033,
+      "before_post_forming": {
+        "tag": "track_mount_hole",
+        "status": "FAIL",
+        "pass_probability": 0.69724,
+        "position_diameter_mm": 0.5,
+        "p99_radial_error_mm": 0.606,
+        "bends": [
+          "floor_bend",
+          "top_bend"
+        ],
+        "bend_tolerance_needed_deg": 0.033
+      },
+      "confidence_95": [
+        0.9998887828981433,
+        0.9999620119677888
+      ],
+      "samples": 200000,
+      "limit_mm": 0.5,
+      "p95_mm": 0.27657884054109627,
+      "p9973_mm": 0.3875459067238451,
+      "maximum_sample_mm": 0.6336650131125089,
+      "required_probability": 0.99966,
+      "analytic_pass_probability": 0.9999426091112605,
+      "combined_transverse_sigma_mm": 0.0565685424949238,
+      "process_validated": false,
+      "process_reference": "Proposed datum-located drilling requirement; no measured capability evidence",
+      "operation": "drill_from_solid_after_forming",
+      "assumed_fixture_sigma_mm": 0.04,
+      "route": [
+        "form",
+        "locate final A/B/C datums",
+        "drill final hole from solid",
+        "deburr and inspect",
+        "nut welding",
+        "coating"
+      ],
+      "assumed_machining_sigma_mm": 0.04,
+      "method": "Final hole drilled from solid after forming in a fixture locating on final A/B/C datums. Independent centred normal fixture and machining errors in two transverse directions.",
+      "predicted_status": "PASS",
+      "limitations": [
+        "Proposed process capability, not measured capability.",
+        "Final hole position is generated after forming; original bend scatter is retained for part shape and coplanarity.",
+        "Actual A/B/C locating, access, hole-axis alignment, clamp distortion, size tolerance, burr control and capability trials require review.",
+        "Added fixture, drilling and inspection costs require a new costing review; prior optimization cost excludes this route change."
+      ]
+    }
+  ],
+  "four_foot_coplanarity": {
+    "feet": 4,
+    "limit_mm": 1.0,
+    "share_within": 1.0,
+    "spread_p99_mm": 0.585,
+    "status": "PASS",
+    "basis": "bend scatter only; floor pan and thickness variation not included"
+  },
+  "floor_bolt_fit": {
+    "status": "PASS",
+    "share_assembling": 1.0,
+    "worst_case_ok": true,
+    "floor_budget_dia_mm": 0.528,
+    "hole_dia_mm": [
+      11.0,
+      11.27
+    ],
+    "bolt_dia_mm": [
+      9.76,
+      9.972
+    ],
+    "note": "Mating nut position Ø0.528 mm is derived, not given. Agree it with the body engineer (SRB-INT-012)."
+  },
+  "gdt": [
+    {
+      "feature": "track_face_datum_A",
+      "control": "flatness",
+      "tolerance": "0.3",
+      "datums": "",
+      "source": "SRB-INT-010"
+    },
+    {
+      "feature": "locating_hole_B",
+      "control": "datum B",
+      "tolerance": "",
+      "datums": "",
+      "source": "SRB-INT-009"
+    },
+    {
+      "feature": "locating_slot_C",
+      "control": "datum C",
+      "tolerance": "",
+      "datums": "",
+      "source": "SRB-INT-009"
+    },
+    {
+      "feature": "floor_mount_hole",
+      "control": "position",
+      "tolerance": "Ø0.5",
+      "datums": "A|B|C",
+      "source": "SRB-INT-010"
+    },
+    {
+      "feature": "track_mount_hole",
+      "control": "position",
+      "tolerance": "Ø0.5",
+      "datums": "A|B|C",
+      "source": "SRB-INT-010"
+    },
+    {
+      "feature": "weld nut axis",
+      "control": "perpendicularity",
+      "tolerance": "1°",
+      "datums": "A",
+      "source": "SRB-INT-010"
+    },
+    {
+      "feature": "all untoleranced",
+      "control": "general",
+      "tolerance": "ISO 2768-mK",
+      "datums": "",
+      "source": "SRB-INT-009"
+    }
+  ],
+  "basic_dimensions": [
+    {
+      "feature": "locating_slot_C",
+      "size_mm": 8.0,
+      "from_B_along_BC_mm": 17.854,
+      "from_B_across_mm": 0.0,
+      "below_A_mm": 53.4
+    },
+    {
+      "feature": "floor_mount_hole",
+      "size_mm": 11.0,
+      "from_B_along_BC_mm": 3.886,
+      "from_B_across_mm": 21.928,
+      "below_A_mm": 53.4
+    },
+    {
+      "feature": "track_mount_hole",
+      "size_mm": 10.5,
+      "from_B_along_BC_mm": -5.748,
+      "from_B_across_mm": 63.835,
+      "below_A_mm": 1.6
+    }
+  ],
+  "open_items": [
+    "The reported-method bend propagation fails one or more hole-position checks.",
+    "Review the canonical study sources and record the review reference.",
+    "Engineer review of the reported-method assumptions is pending.",
+    "Post-forming final-hole capability is assumed. Validate datum fixture, drill access and measured process capability before accepting this route."
+  ],
+  "original_report": "m13_downstream/reported_method/m13_report.json",
+  "notes": [
+    "The canonical study uses ±4 sigma as a rounded interpretation of Cpk 1.33.",
+    "Coplanarity is a four-foot height range from bend scatter, excluding floor/thickness variation.",
+    "Floor-nut position budget is derived from fixed-fastener arithmetic and requires body-engineer agreement.",
+    "The study own sample count/seed supersede the generic bend-model fields."
+  ],
+  "post_forming_proposal": {
+    "status": "PROPOSED",
+    "process_validated": false,
+    "bend_scatter_unchanged": true,
+    "customer_position_tolerance_unchanged": true
+  }
+}

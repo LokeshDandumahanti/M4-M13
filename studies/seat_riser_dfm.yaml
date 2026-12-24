@@ -1,0 +1,7 @@
+# M11 inputs for the seat riser. Rule limits and their requirements come from the project and the family pack.
+project: seat_riser
+k_factor: null          # none is stated for this sheet and press, so both ends of the usual range are unfolded
+requirements:
+  flat_pattern: [SRB-MFG-004]     # one-blank stamping, strip layout
+  springback: [SRB-MFG-005]       # springback compensated in tooling, bends ±1°
+  blank_vs_stock: [SRB-MFG-002]   # prototype from stocked sheet

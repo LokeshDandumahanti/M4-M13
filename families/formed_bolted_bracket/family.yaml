@@ -1,0 +1,342 @@
+# Family pack: formed, bolted sheet brackets.
+id: formed_bolted_bracket
+name: Formed bolted bracket
+version: 0.2.0
+status: DRAFT
+approved_by: null   # An engineer approves the pack. Nothing in this repository can.
+scope: >-
+  Constant-thickness sheet with straight bends, fixed and loaded through bolted
+  or weld-nut joints or a clamped face. Deep-drawn parts, tubes and castings are out of scope.
+
+# min and max are inclusive. above is an exclusive lower limit. A project can narrow these.
+parameters:
+  thickness_mm: {label: Sheet thickness, unit: mm, min: 2.0, max: 3.2, control: {min: 2.0, max: 3.2, step: 0.05}}
+  height_mm: {label: Height, unit: mm, above: 0.0, control: {min: 15, max: 100, step: 0.5}}
+  base_length_mm: {label: Base length, unit: mm, above: 0.0, control: {min: 55, max: 140, step: 0.5}}
+  base_width_mm: {label: Base width, unit: mm, above: 0.0, control: {min: 25, max: 90, step: 0.5}}
+  top_flange_length_mm: {label: Top flange length, unit: mm, above: 0.0, control: {min: 10, max: 70, step: 0.5}}
+  inside_bend_radius_mm: {label: Inside bend radius, unit: mm, above: 0.0, control: {min: 1, max: 10, step: 0.1}}
+  side_flange_height_mm: {label: Side flange height, unit: mm, min: 0.0, control: {min: 0, max: 60, step: 0.5}}
+  side_flange_end_height_mm: {label: Side wall height at the free end, unit: mm, min: 5.0, max: 60.0, control: {min: 5, max: 60, step: 0.5}}
+  rib_depth_mm: {label: Rib depth, unit: mm, min: 0.0, default: 0.0, control: {min: 0, max: 15, step: 0.5}}
+  rib_width_mm: {label: Rib width, unit: mm, min: 0.0, default: 0.0, control: {min: 0, max: 25, step: 0.5}}
+  floor_hole_dia_mm: {label: Floor hole diameter, unit: mm, default: 11.0}
+  track_hole_dia_mm: {label: Track hole diameter, unit: mm, default: 10.5}
+  locating_hole_dia_mm: {label: Locating hole diameter, unit: mm, default: 8.0}
+  bolt_hole_dia_mm: {label: Bolt hole diameter, unit: mm, above: 0.0, control: {min: 4, max: 14, step: 0.1}}
+  bolt_spacing_mm: {label: Bolt spacing, unit: mm, above: 0.0, control: {min: 20, max: 100, step: 0.5}}
+  base_flat_mm: {label: Base flat length, unit: mm, above: 0.0, control: {min: 20, max: 140, step: 0.5}}
+  tab_flat_mm: {label: Tab flat length, unit: mm, above: 0.0, control: {min: 10, max: 100, step: 0.5}}
+  tab_width_mm: {label: Tab width, unit: mm, above: 0.0, control: {min: 10, max: 120, step: 0.5}}
+  bend_angle_deg: {label: Bend angle, unit: deg, min: 1.0, max: 150.0, control: {min: 10, max: 150, step: 1}}
+  relief_width_mm: {label: Bend relief width, unit: mm, above: 0.0, control: {min: 1, max: 10, step: 0.1}}
+  relief_depth_mm: {label: Bend relief depth, unit: mm, above: 0.0, control: {min: 1, max: 15, step: 0.1}}
+  bolt_from_bend_mm: {label: Bolt distance from bend, unit: mm, above: 0.0, control: {min: 5, max: 80, step: 0.5}}
+  slot_length_mm: {label: Slot length, unit: mm, above: 0.0, control: {min: 5, max: 30, step: 0.5}}
+  side_plate_setback_mm: {label: Side plate distance from the free ends, unit: mm, min: 0.0, control: {min: 0, max: 30, step: 0.5}}
+  gusset_length_mm: {label: Gusset length, unit: mm, above: 0.0, control: {min: 10, max: 80, step: 0.5}}
+  gusset_height_mm: {label: Gusset height, unit: mm, above: 0.0, control: {min: 10, max: 80, step: 0.5}}
+  gusset_tip_mm: {label: Gusset short side, unit: mm, above: 0.0, control: {min: 3, max: 30, step: 0.5}}
+  gusset_gap_mm: {label: Gap from gusset to upright bend, unit: mm, above: 0.0, control: {min: 3, max: 30, step: 0.5}}
+  rib_reach_mm: {label: Rib reach from the bend, unit: mm, above: 0.0, control: {min: 5, max: 40, step: 0.5}}
+  rib_length_mm: {label: Rib length, unit: mm, above: 0.0, control: {min: 10, max: 120, step: 0.5}}
+  bolt_from_web_mm: {label: Bolt distance from web centre, unit: mm, above: 0.0, control: {min: 15, max: 50, step: 0.5}}
+  locator_from_web_mm: {label: Locator distance from web centre, unit: mm, above: 0.0, control: {min: 15, max: 80, step: 0.5}}
+  locator_offset_mm: {label: Locator offset from centreline, unit: mm, above: 0.0, control: {min: 5, max: 40, step: 0.5}}
+  locator_slot_x_offset_mm: {label: Slot X offset from round locator, unit: mm, default: 0.0, min: -10.0, max: 10.0, control: {min: -10, max: 10, step: 0.5}}
+  locator_spacing_mm: {label: Distance between the two locators, unit: mm, above: 0.0, control: {min: 12, max: 60, step: 0.5}}
+  bolt_from_upright_mm: {label: Bolt distance from upright, unit: mm, above: 0.0, control: {min: 10, max: 80, step: 0.5}}
+
+templates:
+  hat_with_rib:
+    label: Ribbed hat
+    builder: build_hat_with_rib
+    parameters: &two_level [thickness_mm, height_mm, base_length_mm, base_width_mm, top_flange_length_mm,
+                            side_flange_height_mm, inside_bend_radius_mm, rib_depth_mm, rib_width_mm,
+                            floor_hole_dia_mm, track_hole_dia_mm, locating_hole_dia_mm]
+    editable: [thickness_mm, height_mm, base_length_mm, base_width_mm, top_flange_length_mm,
+               inside_bend_radius_mm, rib_depth_mm, rib_width_mm]
+  flanged_L:
+    label: Flanged L
+    builder: build_flanged_l
+    parameters: *two_level
+    editable: [thickness_mm, height_mm, base_length_mm, base_width_mm, top_flange_length_mm, inside_bend_radius_mm]
+  gusseted_L:
+    label: Gusseted L
+    builder: build_gusseted_l
+    options: [draft_locators]
+    parameters: *two_level
+    editable: [thickness_mm, height_mm, base_length_mm, base_width_mm, top_flange_length_mm,
+               inside_bend_radius_mm, side_flange_height_mm]
+  # As gusseted_L, with the locating hole and slot always cut and every hole measured to the true start of the bend.
+  gusseted_L_located:
+    label: Gusseted L with locators
+    builder: build_located_gusseted_l
+    draft_layout: true
+    parameters: [thickness_mm, height_mm, base_length_mm, base_width_mm, top_flange_length_mm,
+                 side_flange_height_mm, inside_bend_radius_mm, bolt_from_web_mm, locator_from_web_mm,
+                 locator_offset_mm, locator_slot_x_offset_mm, floor_hole_dia_mm, track_hole_dia_mm]
+    editable: [thickness_mm, height_mm, base_length_mm, base_width_mm, top_flange_length_mm, inside_bend_radius_mm,
+               side_flange_height_mm, bolt_from_web_mm, locator_from_web_mm, locator_offset_mm, locator_slot_x_offset_mm]
+  # As gusseted_L_located, with side walls that slope down to their free ends. The far corners carry little load.
+  gusseted_L_sloped:
+    label: Gusseted L with sloped side walls
+    builder: build_sloped_gusseted_l
+    draft_layout: true
+    parameters: [thickness_mm, height_mm, base_length_mm, base_width_mm, top_flange_length_mm,
+                 side_flange_height_mm, side_flange_end_height_mm, inside_bend_radius_mm, bolt_from_web_mm,
+                 locator_from_web_mm, locator_offset_mm, locator_slot_x_offset_mm, floor_hole_dia_mm, track_hole_dia_mm]
+    editable: [thickness_mm, height_mm, base_length_mm, base_width_mm, top_flange_length_mm, inside_bend_radius_mm,
+               side_flange_height_mm, side_flange_end_height_mm, bolt_from_web_mm, locator_from_web_mm, locator_offset_mm, locator_slot_x_offset_mm]
+  u_channel:
+    label: U-channel
+    builder: build_u_channel
+    parameters: *two_level
+    editable: [thickness_mm, height_mm, base_length_mm, base_width_mm, top_flange_length_mm, inside_bend_radius_mm]
+  # The shapes below are described as sheets, which is the standard way to add one. docs/general/ADD_A_BRACKET.md
+  # explains the fields. t is the sheet thickness and R the inside bend radius. Panel lengths are flat lengths.
+  plain_L:
+    label: Plain L
+    parameters: &plain [thickness_mm, height_mm, base_length_mm, base_width_mm, inside_bend_radius_mm,
+                        bolt_hole_dia_mm, bolt_spacing_mm, bolt_from_upright_mm]
+    editable: *plain
+    sheet:
+      thickness: thickness_mm
+      inside_radius: inside_bend_radius_mm
+      at: [t + R, 0, 0]
+      panels:
+        base: {length: base_length_mm - t - R, width: base_width_mm}
+        upright: {joins: base, edge: start, bend: up, bend_tag: base_bend, length: height_mm - t - R}
+      holes:
+        - {tag: bolt_hole_left, panel: base, at: [bolt_from_upright_mm - R, -bolt_spacing_mm / 2], diameter: bolt_hole_dia_mm}
+        - {tag: bolt_hole_right, panel: base, at: [bolt_from_upright_mm - R, bolt_spacing_mm / 2], diameter: bolt_hole_dia_mm}
+      faces:
+        base_bottom: {panel: base, side: bottom}
+        upright_outer_face: {panel: upright, side: bottom}
+  z_bracket:
+    label: Z bracket
+    parameters: &z [thickness_mm, height_mm, base_length_mm, base_width_mm, top_flange_length_mm,
+                    inside_bend_radius_mm, bolt_hole_dia_mm, bolt_spacing_mm]
+    editable: *z
+    sheet:
+      thickness: thickness_mm
+      inside_radius: inside_bend_radius_mm
+      panels:
+        base: {length: base_length_mm - t - R, width: base_width_mm}
+        web: {joins: base, edge: end, bend: up, length: height_mm - 2 * t - 2 * R}
+        top: {joins: web, edge: end, bend: down, length: top_flange_length_mm - t - R}
+      holes:
+        - {tag: base_hole_left, panel: base, at: [(base_length_mm - t - R) / 2, bolt_spacing_mm / 2], diameter: bolt_hole_dia_mm}
+        - {tag: base_hole_right, panel: base, at: [(base_length_mm - t - R) / 2, -bolt_spacing_mm / 2], diameter: bolt_hole_dia_mm}
+        - {tag: top_hole_left, panel: top, at: [(top_flange_length_mm - t - R) / 2, bolt_spacing_mm / 2], diameter: bolt_hole_dia_mm}
+        - {tag: top_hole_right, panel: top, at: [(top_flange_length_mm - t - R) / 2, -bolt_spacing_mm / 2], diameter: bolt_hole_dia_mm}
+      faces:
+        base_bottom: {panel: base, side: bottom}
+        top_face: {panel: top, side: top}
+  angled_tab:
+    label: Base with angled tab
+    parameters: &tab [thickness_mm, base_flat_mm, base_width_mm, tab_flat_mm, tab_width_mm, bend_angle_deg,
+                      inside_bend_radius_mm, relief_width_mm, relief_depth_mm, bolt_hole_dia_mm, bolt_spacing_mm,
+                      bolt_from_bend_mm, slot_length_mm]
+    editable: *tab
+    sheet:
+      thickness: thickness_mm
+      inside_radius: inside_bend_radius_mm
+      relief: {width: relief_width_mm, depth: relief_depth_mm}
+      panels:
+        base: {length: base_flat_mm, width: base_width_mm}
+        tab: {joins: base, edge: start, bend: up, angle: bend_angle_deg, length: tab_flat_mm, width: tab_width_mm}
+      holes:
+        - {tag: base_hole, panel: base, at: [bolt_from_bend_mm, -bolt_spacing_mm / 2], diameter: bolt_hole_dia_mm}
+        - {tag: base_slot, panel: base, at: [bolt_from_bend_mm, bolt_spacing_mm / 2],
+           diameter: bolt_hole_dia_mm, length: slot_length_mm, runs: across}
+      faces:
+        base_bottom: {panel: base, side: bottom}
+        tab_outer_face: {panel: tab, side: bottom}
+  L_side_gussets:
+    label: L with bent side gussets
+    parameters: &gus [thickness_mm, height_mm, base_length_mm, base_width_mm, inside_bend_radius_mm, bolt_hole_dia_mm,
+                      bolt_spacing_mm, bolt_from_upright_mm, gusset_length_mm, gusset_height_mm, gusset_tip_mm,
+                      gusset_gap_mm, relief_width_mm, relief_depth_mm]
+    editable: *gus
+    # The gussets are bent up from the sides of the base. They stand beside the upright and are not welded to it.
+    sheet:
+      thickness: thickness_mm
+      inside_radius: inside_bend_radius_mm
+      at: [t + R, 0, 0]
+      relief: {width: relief_width_mm, depth: relief_depth_mm}
+      panels:
+        base: {length: base_length_mm - t - R, width: base_width_mm}
+        upright: {joins: base, edge: start, bend: up, bend_tag: base_bend, length: height_mm - t - R}
+        gusset_left: {joins: base, edge: left, bend: up, length: gusset_height_mm - t - R, width: gusset_length_mm,
+                      offset: (base_length_mm - t - R - gusset_length_mm) / 2 - gusset_gap_mm,
+                      cut: {end_right: [gusset_height_mm - t - R - gusset_tip_mm, gusset_length_mm - gusset_tip_mm]}}
+        gusset_right: {joins: base, edge: right, bend: up, length: gusset_height_mm - t - R, width: gusset_length_mm,
+                       offset: gusset_gap_mm - (base_length_mm - t - R - gusset_length_mm) / 2,
+                       cut: {end_left: [gusset_height_mm - t - R - gusset_tip_mm, gusset_length_mm - gusset_tip_mm]}}
+      holes:
+        - {tag: bolt_hole_left, panel: base, at: [bolt_from_upright_mm - R, -bolt_spacing_mm / 2], diameter: bolt_hole_dia_mm}
+        - {tag: bolt_hole_right, panel: base, at: [bolt_from_upright_mm - R, bolt_spacing_mm / 2], diameter: bolt_hole_dia_mm}
+      faces:
+        base_bottom: {panel: base, side: bottom}
+        upright_outer_face: {panel: upright, side: bottom}
+  L_welded_gussets:
+    label: L with welded side gussets
+    parameters: *gus
+    editable: *gus
+    # The gussets are bent up from the sides of the base. They and the upright reach past
+    # their bends, so each gusset meets the inner face of the upright and is welded to it.
+    sheet:
+      thickness: thickness_mm
+      inside_radius: inside_bend_radius_mm
+      at: [t + R, 0, 0]
+      relief: {width: relief_width_mm, depth: relief_depth_mm}
+      panels:
+        base: {length: base_length_mm - t - R, width: base_width_mm}
+        upright: {joins: base, edge: start, bend: up, bend_tag: base_bend, length: height_mm - t - R,
+                  beyond: {left: t + R, right: t + R}}
+        gusset_left: {joins: base, edge: left, bend: up, length: gusset_height_mm - t - R, width: gusset_length_mm,
+                      offset: (base_length_mm - t - R - gusset_length_mm) / 2 - gusset_gap_mm,
+                      beyond: {left: gusset_gap_mm + R},
+                      cut: {end_right: [gusset_height_mm - t - R - gusset_tip_mm, gusset_length_mm - gusset_tip_mm]}}
+        gusset_right: {joins: base, edge: right, bend: up, length: gusset_height_mm - t - R, width: gusset_length_mm,
+                       offset: gusset_gap_mm - (base_length_mm - t - R - gusset_length_mm) / 2,
+                       beyond: {right: gusset_gap_mm + R},
+                       cut: {end_left: [gusset_height_mm - t - R - gusset_tip_mm, gusset_length_mm - gusset_tip_mm]}}
+      holes:
+        - {tag: bolt_hole_left, panel: base, at: [bolt_from_upright_mm - R, -bolt_spacing_mm / 2], diameter: bolt_hole_dia_mm}
+        - {tag: bolt_hole_right, panel: base, at: [bolt_from_upright_mm - R, bolt_spacing_mm / 2], diameter: bolt_hole_dia_mm}
+      welds:
+        - {tag: weld_left, panels: [gusset_left, upright]}
+        - {tag: weld_right, panels: [gusset_right, upright]}
+      faces:
+        base_bottom: {panel: base, side: bottom}
+        upright_outer_face: {panel: upright, side: bottom}
+  Z_side_plates:
+    label: Bent strip with two welded side plates
+    draft_layout: true
+    parameters: [thickness_mm, height_mm, base_length_mm, base_width_mm, top_flange_length_mm, side_flange_height_mm,
+                      side_flange_end_height_mm, side_plate_setback_mm, inside_bend_radius_mm, bolt_from_web_mm,
+                      locator_from_web_mm, locator_spacing_mm, floor_hole_dia_mm, track_hole_dia_mm, locating_hole_dia_mm,
+                      slot_length_mm]
+    editable: [thickness_mm, height_mm, base_length_mm, base_width_mm, top_flange_length_mm, side_flange_height_mm,
+               side_flange_end_height_mm, side_plate_setback_mm, inside_bend_radius_mm, bolt_from_web_mm,
+               locator_from_web_mm, locator_spacing_mm, slot_length_mm]
+    # Three pieces: one strip with two bends, and a flat plate along each side, welded to the pad, the web and the top.
+    # The plates start and end half a sheet inside the outer faces, which leaves a half-open corner joint for the weld.
+    # base_length_mm is the overall length. base_width_mm is the width of the strip, between the plates. Positions from the web run from the middle of its sheet.
+    # The upper edge of a plate slopes through side_flange_height_mm at the web to side_flange_end_height_mm at the free
+    # end of the pad, both from the underside of the pad. The lower edge does the same under the top flange, upside down.
+    sheet:
+      thickness: thickness_mm
+      inside_radius: inside_bend_radius_mm
+      at: [t / 2 + R, 0, 0]
+      panels:
+        pad: {length: base_length_mm - top_flange_length_mm - R, width: base_width_mm}
+        web: {joins: pad, edge: start, bend: up, bend_tag: floor_bend, length: height_mm - 2 * t - 2 * R}
+        top: {joins: web, edge: end, bend: down, bend_tag: top_bend, length: top_flange_length_mm - t - R}
+        plate_left:
+          stands_at: [t / 2 + side_plate_setback_mm - top_flange_length_mm, base_width_mm / 2 + t, height_mm / 2]
+          length: base_length_mm - 2 * side_plate_setback_mm
+          width: height_mm - t
+          cut:
+            end_left: [(base_length_mm - top_flange_length_mm - side_plate_setback_mm) * (height_mm - t / 2 - side_flange_end_height_mm) / (side_flange_height_mm - side_flange_end_height_mm),
+                       height_mm - t / 2 - side_flange_end_height_mm]
+            start_right: [(top_flange_length_mm - t - side_plate_setback_mm) * (height_mm - t / 2 - side_flange_end_height_mm) / (side_flange_height_mm - side_flange_end_height_mm),
+                          height_mm - t / 2 - side_flange_end_height_mm]
+        plate_right:
+          stands_at: [t / 2 + side_plate_setback_mm - top_flange_length_mm, 0 - base_width_mm / 2, height_mm / 2]
+          length: base_length_mm - 2 * side_plate_setback_mm
+          width: height_mm - t
+          cut:
+            end_left: [(base_length_mm - top_flange_length_mm - side_plate_setback_mm) * (height_mm - t / 2 - side_flange_end_height_mm) / (side_flange_height_mm - side_flange_end_height_mm),
+                       height_mm - t / 2 - side_flange_end_height_mm]
+            start_right: [(top_flange_length_mm - t - side_plate_setback_mm) * (height_mm - t / 2 - side_flange_end_height_mm) / (side_flange_height_mm - side_flange_end_height_mm),
+                          height_mm - t / 2 - side_flange_end_height_mm]
+      holes:
+        - {tag: floor_mount_hole, panel: pad, at: [bolt_from_web_mm - t / 2 - R, 0], diameter: floor_hole_dia_mm}
+        - {tag: track_mount_hole, panel: top, at: [bolt_from_web_mm - t / 2 - R, 0], diameter: track_hole_dia_mm}
+        - {tag: locating_hole_B, kind: locating_hole, panel: pad, at: [locator_from_web_mm - t / 2 - R, 0], diameter: locating_hole_dia_mm}
+        - {tag: locating_slot_C, kind: slot, panel: pad, at: [locator_from_web_mm + locator_spacing_mm - t / 2 - R, 0],
+           diameter: locating_hole_dia_mm, length: slot_length_mm}
+      welds:
+        - {tag: pad_weld_left, panels: [plate_left, pad], contact_width: t / 2}
+        - {tag: pad_weld_right, panels: [plate_right, pad], contact_width: t / 2}
+        - {tag: web_weld_left, panels: [plate_left, web]}
+        - {tag: web_weld_right, panels: [plate_right, web]}
+        - {tag: top_weld_left, panels: [plate_left, top], contact_width: t / 2}
+        - {tag: top_weld_right, panels: [plate_right, top], contact_width: t / 2}
+      faces:
+        floor_pad_bottom: {panel: pad, side: bottom}
+        track_face_datum_A: {panel: top, side: top}
+  L_ribbed:
+    label: L with a pressed rib in the base
+    parameters: &rib [thickness_mm, height_mm, base_length_mm, base_width_mm, inside_bend_radius_mm, bolt_hole_dia_mm,
+                      bolt_spacing_mm, bolt_from_upright_mm, rib_depth_mm, rib_width_mm, rib_length_mm]
+    editable: *rib
+    # One rib between the bolts, pressed up out of the base and running towards the upright. It stops before the bend.
+    sheet:
+      thickness: thickness_mm
+      inside_radius: inside_bend_radius_mm
+      at: [t + R, 0, 0]
+      panels:
+        base: {length: base_length_mm - t - R, width: base_width_mm}
+        upright: {joins: base, edge: start, bend: up, bend_tag: base_bend, length: height_mm - t - R}
+      holes:
+        - {tag: bolt_hole_left, panel: base, at: [bolt_from_upright_mm - R, -bolt_spacing_mm / 2], diameter: bolt_hole_dia_mm}
+        - {tag: bolt_hole_right, panel: base, at: [bolt_from_upright_mm - R, bolt_spacing_mm / 2], diameter: bolt_hole_dia_mm}
+      pressed:
+        - {tag: base_rib, panel: base, at: [3 * t + R + rib_length_mm / 2, 0], side: top,
+           depth: rib_depth_mm, width: rib_width_mm, length: rib_length_mm}
+      faces:
+        base_bottom: {panel: base, side: bottom}
+        upright_outer_face: {panel: upright, side: bottom}
+  L_bend_rib:
+    label: L with a rib across the bend
+    parameters: &bendrib [thickness_mm, height_mm, base_length_mm, base_width_mm, inside_bend_radius_mm, bolt_hole_dia_mm,
+                          bolt_spacing_mm, bolt_from_upright_mm, rib_reach_mm, rib_width_mm]
+    editable: *bendrib
+    # One rib pressed into the middle of the bend from the outside.
+    sheet:
+      thickness: thickness_mm
+      inside_radius: inside_bend_radius_mm
+      at: [t + R, 0, 0]
+      panels:
+        base: {length: base_length_mm - t - R, width: base_width_mm}
+        upright: {joins: base, edge: start, bend: up, bend_tag: base_bend, length: height_mm - t - R}
+      holes:
+        - {tag: bolt_hole_left, panel: base, at: [bolt_from_upright_mm - R, -bolt_spacing_mm / 2], diameter: bolt_hole_dia_mm}
+        - {tag: bolt_hole_right, panel: base, at: [bolt_from_upright_mm - R, bolt_spacing_mm / 2], diameter: bolt_hole_dia_mm}
+      bend_ribs:
+        - {tag: bend_rib, panel: upright, reach: rib_reach_mm, width: rib_width_mm}
+      faces:
+        base_bottom: {panel: base, side: bottom}
+        upright_outer_face: {panel: upright, side: bottom}
+
+# Words an engineer can use for a dimension. The first parameter with a match wins, so the order matters.
+aliases:
+  bolt_hole_dia_mm: [bolt hole diameter, bolt hole]
+  slot_length_mm: [slot length]
+  gusset_length_mm: [gusset length]
+  gusset_height_mm: [gusset height]
+  gusset_tip_mm: [gusset tip, gusset short side]
+  gusset_gap_mm: [gusset gap]
+  relief_width_mm: [relief width]
+  relief_depth_mm: [relief depth]
+  bend_angle_deg: [bend angle]
+  tab_width_mm: [tab width]
+  tab_flat_mm: [tab length]
+  bolt_from_bend_mm: [distance from bend]
+  bolt_spacing_mm: [bolt spacing, bolt pitch]
+  bolt_from_upright_mm: [bolt distance, distance from upright]
+  top_flange_length_mm: [top flange, top pad]
+  side_flange_height_mm: [side flange, flange height, flange]
+  inside_bend_radius_mm: [bend radius, inside radius, radius]
+  base_length_mm: [base length, footprint length, length]
+  base_width_mm: [base width, width]
+  rib_depth_mm: [rib depth, gusset depth, rib]
+  rib_reach_mm: [rib reach]
+  rib_length_mm: [rib length]
+  rib_width_mm: [rib width, gusset width]
+  thickness_mm: [sheet thickness, thickness, gauge]
+  height_mm: [bracket height, height]

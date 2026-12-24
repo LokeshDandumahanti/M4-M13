@@ -1,0 +1,129 @@
+{
+  "scores": [
+    {
+      "concept_id": "C7b_sloped_L_3p2_m10_10",
+      "mass_g": 244.97,
+      "dfm_pass": true,
+      "dfm_violations": [],
+      "coarse_max_von_mises_MPa": 23.32076676815193,
+      "coarse_first_mode_Hz": 20.77334057201807,
+      "coarse_vertical_stiffness_kN_mm": 8.579092687476853,
+      "coarse_fore_aft_stiffness_kN_mm": 4.938657878064493,
+      "coarse_analysis_method": "coarse_c3d10_fea_7584elems",
+      "coarse_stress_statistic": "99.5th percentile von Mises",
+      "weighted_score": 80.21,
+      "gate_status": "ELIGIBLE",
+      "gate_checks": [
+        {
+          "name": "DFM",
+          "status": "PASS",
+          "value": null,
+          "operator": null,
+          "limit": null,
+          "unit": "",
+          "margin": null
+        },
+        {
+          "name": "CAD mass",
+          "status": "PASS",
+          "value": 244.97,
+          "operator": "<=",
+          "limit": 300.0,
+          "unit": "g",
+          "margin": 55.03
+        },
+        {
+          "name": "Working stress",
+          "status": "PASS",
+          "value": 23.32076676815193,
+          "operator": "<",
+          "limit": 355.0,
+          "unit": "MPa",
+          "margin": 331.67923323184806
+        },
+        {
+          "name": "Vertical stiffness",
+          "status": "PASS",
+          "value": 8.579092687476853,
+          "operator": ">=",
+          "limit": 5.0,
+          "unit": "kN/mm",
+          "margin": 3.5790926874768534
+        },
+        {
+          "name": "Fore-aft stiffness",
+          "status": "PASS",
+          "value": 4.938657878064493,
+          "operator": ">=",
+          "limit": 2.0,
+          "unit": "kN/mm",
+          "margin": 2.938657878064493
+        },
+        {
+          "name": "Single-foot first mode",
+          "status": "PASS",
+          "value": 20.77334057201807,
+          "operator": ">=",
+          "limit": 20.0,
+          "unit": "Hz",
+          "margin": 0.7733405720180713
+        }
+      ],
+      "gate_notes": [],
+      "mesh_sensitivity": {
+        "comparison_mesh_size_mm": 3.6,
+        "status": "UNCHANGED",
+        "analysis_method": "coarse_c3d10_fea_8902elems",
+        "checks": [
+          {
+            "name": "Working stress",
+            "status": "PASS",
+            "value": 23.485235771983607,
+            "operator": "<",
+            "limit": 355.0,
+            "unit": "MPa",
+            "margin": 331.5147642280164
+          },
+          {
+            "name": "Vertical stiffness",
+            "status": "PASS",
+            "value": 9.004718700348908,
+            "operator": ">=",
+            "limit": 5.0,
+            "unit": "kN/mm",
+            "margin": 4.004718700348908
+          },
+          {
+            "name": "Fore-aft stiffness",
+            "status": "PASS",
+            "value": 5.086386616796995,
+            "operator": ">=",
+            "limit": 2.0,
+            "unit": "kN/mm",
+            "margin": 3.086386616796995
+          },
+          {
+            "name": "Single-foot first mode",
+            "status": "PASS",
+            "value": 21.121261907358857,
+            "operator": ">=",
+            "limit": 20.0,
+            "unit": "Hz",
+            "margin": 1.121261907358857
+          }
+        ],
+        "changed_checks": []
+      },
+      "ai_rationale": "DFM: pass; CAD mass: pass; Working stress: pass; Vertical stiffness: pass; Fore-aft stiffness: pass; Single-foot first mode: pass"
+    }
+  ],
+  "recommended_concept_id": "C7b_sloped_L_3p2_m10_10",
+  "selected_concept_id": "C7b_sloped_L_3p2_m10_10",
+  "selection_rationale": "Recommended C7b_sloped_L_3p2_m10_10 because it cleared the configured screening gates and had the highest weighted score among eligible concepts.",
+  "methodology_notes": [
+    "Screening weights are loaded from inputs\\srb_req_001.json.",
+    "Mandatory screening checks determine eligibility before weighted ranking. A missing analysis has no score.",
+    "Stress is a working-load estimate (PER_WORK). Stiffness and first mode are single-foot screens.",
+    "The comparison mesh reports sensitivity of near-limit structural checks. Baseline results determine the ranking."
+  ]
+}

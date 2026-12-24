@@ -1,0 +1,1230 @@
+{
+ "document_id": "SRB-REQ-001",
+ "revision": "B",
+ "document": "Driver Seat Riser Bracket – Requirements Specification (Entry-level M1, India).docx",
+ "document_sha256": "45152df5332898994f386c658b148f2cc82e8c2b1a5b47162787c705761b10fb",
+ "note": "Copied word for word from sections 2 and 4 to 14. Do not edit the wording here. A new revision of the document replaces this file.",
+ "requirements": {
+  "SRB-REG-001": {
+   "section": 4,
+   "text": "With the bracket set fitted, the complete seat shall pass the IS 15546 seat-anchorage test (20 g, 30 ms, forward and rearward, at the critical fore–aft positions) with no anchorage failure and no lock release.",
+   "source_tags": [
+    "REG"
+   ],
+   "methods": [
+    "T",
+    "A"
+   ],
+   "priority": "M"
+  },
+  "SRB-REG-002": {
+   "section": 4,
+   "text": "With the buckle on the inboard track (A4), the bracket set shall let the vehicle pass the IS 15139 belt-anchorage test: 1,350 daN torso plus 1,350 daN lap, plus the seat-mass inertia load where the standard requires it.",
+   "source_tags": [
+    "REG"
+   ],
+   "methods": [
+    "T",
+    "A"
+   ],
+   "priority": "M"
+  },
+  "SRB-REG-003": {
+   "section": 4,
+   "text": "In the AIS-098 (Rev. 1) and AIS-099 (Rev. 1) type-approval crash tests, no foot shall separate from the floor or the track (A8).",
+   "source_tags": [
+    "REG",
+    "DER"
+   ],
+   "methods": [
+    "T"
+   ],
+   "priority": "M"
+  },
+  "SRB-REG-004": {
+   "section": 4,
+   "text": "The design shall not prevent compliance with AIS-201, which applies to all models from 1 Oct 2031.",
+   "source_tags": [
+    "REG"
+   ],
+   "methods": [
+    "A"
+   ],
+   "priority": "S"
+  },
+  "SRB-REG-005": {
+   "section": 4,
+   "text": "Type-approval tests shall be run at a test agency notified under CMVR Rule 126 (for example ARAI or ICAT) on production-representative parts.",
+   "source_tags": [
+    "REG"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-REG-006": {
+   "section": 4,
+   "text": "The supplier shall support the OEM's conformity of production under Rule 126A: production parts stay representative of the approved type, and samples are supplied for COP tests on request. Whether the seat assembly also falls under AIS-037 component COP is confirmed with the OEM.",
+   "source_tags": [
+    "REG"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-REG-007": {
+   "section": 4,
+   "text": "Before design freeze, each cited standard shall be checked at its latest amendment: IS 15546 Amd. 2 (2024), IS 15139 Amd. 3 (Dec 2024), AIS-098 and AIS-099 Rev. 1.",
+   "source_tags": [
+    "REG"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-REG-008": {
+   "section": 4,
+   "text": "FIA competition-seat rules shall not be treated as requirements.",
+   "source_tags": [
+    "DER"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-SAF-001": {
+   "section": 5,
+   "text": "Design verification shall cover LC1–LC7 at both critical fore–aft seat positions; the seat has a single height (A3), so no height positions are added.",
+   "source_tags": [
+    "REG",
+    "DER"
+   ],
+   "methods": [
+    "A"
+   ],
+   "priority": "M"
+  },
+  "SRB-SAF-002": {
+   "section": 5,
+   "text": "Under LC1–LC4 and LC7 there shall be no fracture of the bracket, its welds, weld nuts or fasteners, and every foot shall stay attached to the floor and the track.",
+   "source_tags": [
+    "REG",
+    "RFQ"
+   ],
+   "methods": [
+    "T",
+    "A"
+   ],
+   "priority": "M"
+  },
+  "SRB-SAF-003": {
+   "section": 5,
+   "text": "The rear inboard foot shall be designed for the LC4 belt-load share (first-pass estimate 13 kN, forward and upward along the belt line) plus its share of the seat inertia load, until seat CAE gives the actual split.",
+   "source_tags": [
+    "DER"
+   ],
+   "methods": [
+    "A"
+   ],
+   "priority": "M"
+  },
+  "SRB-SAF-004": {
+   "section": 5,
+   "text": "At Bharat NCAP severity (LC6) no foot shall separate from the floor or the track (A10).",
+   "source_tags": [
+    "STD"
+   ],
+   "methods": [
+    "A",
+    "T"
+   ],
+   "priority": "S"
+  },
+  "SRB-SAF-005": {
+   "section": 5,
+   "text": "Failure order: under overload the bracket body shall yield before the bolted joint fails; bolt and weld-nut joint capacity ≥ 1.3 × bracket collapse load (factor assumed).",
+   "source_tags": [
+    "DER"
+   ],
+   "methods": [
+    "A",
+    "T"
+   ],
+   "priority": "S"
+  },
+  "SRB-SAF-006": {
+   "section": 5,
+   "text": "After any crash load case, no fractured edge or loose fragment shall project into occupant space.",
+   "source_tags": [
+    "RFQ"
+   ],
+   "methods": [
+    "I",
+    "T"
+   ],
+   "priority": "M"
+  },
+  "SRB-SAF-007": {
+   "section": 5,
+   "text": "Strength analysis shall use minimum specified yield strength, minimum sheet thickness and the most adverse seat position; predicted capacity ≥ 1.2 × governing load (factor assumed).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "A"
+   ],
+   "priority": "S"
+  },
+  "SRB-SAF-008": {
+   "section": 5,
+   "text": "Bracket deformation under LC1 and LC2 shall not twist or separate the track rails enough to release the track lock.",
+   "source_tags": [
+    "REG"
+   ],
+   "methods": [
+    "T"
+   ],
+   "priority": "M"
+  },
+  "SRB-SAF-009": {
+   "section": 5,
+   "text": "Permanent displacement of each track-mounting face after LC1 ≤ 5 mm (assumed).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "T"
+   ],
+   "priority": "S"
+  },
+  "SRB-PER-001": {
+   "section": 6,
+   "text": "Each foot shall carry a static vertical working load ≥ 250 N with residual deformation ≤ 0.1 mm after unloading (A12; residual limit assumed).",
+   "source_tags": [
+    "RFQ"
+   ],
+   "methods": [
+    "T",
+    "A"
+   ],
+   "priority": "M"
+  },
+  "SRB-PER-002": {
+   "section": 6,
+   "text": "Each foot shall survive 100,000 cycles of vertical 0 → 500 N with fore–aft ±250 N in phase (A13) with no crack, checked by dye-penetrant or magnetic-particle inspection able to find a 0.5 mm surface crack (assumed).",
+   "source_tags": [
+    "RFQ",
+    "OEM"
+   ],
+   "methods": [
+    "T"
+   ],
+   "priority": "M"
+  },
+  "SRB-PER-003": {
+   "section": 6,
+   "text": "After the SRB-PER-002 test, every bolted joint shall retain ≥ 80 % of its installation torque (assumed).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "T"
+   ],
+   "priority": "S"
+  },
+  "SRB-PER-004": {
+   "section": 6,
+   "text": "Misuse loads of 1,500 N down at the cushion front edge and 600 N rearward at the seat-back top (A14) shall leave a residual set ≤ 1 mm at the track-mounting faces (assumed).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "T",
+    "A"
+   ],
+   "priority": "M"
+  },
+  "SRB-PER-005": {
+   "section": 6,
+   "text": "Static stiffness at each track-mounting face ≥ 5 kN/mm vertically and ≥ 2 kN/mm fore–aft (assumed starting targets), to be confirmed by the seat-system modal analysis for SRB-PER-006.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "A",
+    "T"
+   ],
+   "priority": "S"
+  },
+  "SRB-PER-006": {
+   "section": 6,
+   "text": "The seat on its brackets shall have its first lateral and fore–aft modes ≥ 20 Hz (A15).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "A",
+    "T"
+   ],
+   "priority": "M"
+  },
+  "SRB-PER-007": {
+   "section": 6,
+   "text": "No squeak or rattle: no metal-to-metal contact with trim; contact with track and floor only through clamped joints.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "D",
+    "T"
+   ],
+   "priority": "S"
+  },
+  "SRB-PER-008": {
+   "section": 6,
+   "text": "Installed brackets shall not distort the track: fore–aft adjustment effort after installation within 10 % of the free-track value (assumed).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "T"
+   ],
+   "priority": "S"
+  },
+  "SRB-MAT-001": {
+   "section": 7,
+   "text": "Material shall be hot-rolled HSLA structural sheet from the grade families above (A19).",
+   "source_tags": [
+    "RFQ"
+   ],
+   "methods": [
+    "R",
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-MAT-002": {
+   "section": 7,
+   "text": "Minimum yield strength ≥ 355 MPa (A19), and never below the RFQ floor of 220 MPa.",
+   "source_tags": [
+    "RFQ",
+    "DER"
+   ],
+   "methods": [
+    "T",
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-MAT-003": {
+   "section": 7,
+   "text": "CAE shall use E ≈ 2.1 × 10⁵ MPa and ν = 0.3; crash CAE shall use a true stress–strain curve to failure from coupon tests of the chosen grade.",
+   "source_tags": [
+    "RFQ",
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-MAT-004": {
+   "section": 7,
+   "text": "The grade shall bend to an inside radius of 1 t without cracking, checked on coupons cut along and across the rolling direction, and shall tolerate pierced holes near bends without edge cracking.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "T"
+   ],
+   "priority": "M"
+  },
+  "SRB-MAT-005": {
+   "section": 7,
+   "text": "Chemistry (carbon equivalent) shall lie within the range qualified for projection welding of the chosen weld nuts.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R",
+    "T"
+   ],
+   "priority": "M"
+  },
+  "SRB-MAT-006": {
+   "section": 7,
+   "text": "Each heat shall have a mill test certificate to EN 10204 type 3.1, traceable to coil and part batch.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-MAT-007": {
+   "section": 7,
+   "text": "Steel shall carry BIS certification wherever a Ministry of Steel quality control order covers the grade.",
+   "source_tags": [
+    "REG"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-MAT-008": {
+   "section": 7,
+   "text": "Thickness shall be set by analysis within 2.0–3.2 mm (A19); CAE uses minimum thickness within the steel standard's tolerance.",
+   "source_tags": [
+    "DER"
+   ],
+   "methods": [
+    "A",
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-MAT-009": {
+   "section": 7,
+   "text": "A change of grade, thickness or steel source needs OEM approval and re-validation (SRB-QUA-010).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-ENV-001": {
+   "section": 8,
+   "text": "Finish shall be cathodic e-coat ≥ 15 µm over zinc phosphate (A20), covering every surface including cut edges, the inside of formed returns and the area around weld nuts. Powder coat, which the RFQ also allows, needs OEM approval.",
+   "source_tags": [
+    "RFQ",
+    "OEM"
+   ],
+   "methods": [
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-ENV-002": {
+   "section": 8,
+   "text": "ASTM B117 neutral salt spray for 480 h: no red rust on significant surfaces; scribe creep ≤ 2 mm (A20).",
+   "source_tags": [
+    "RFQ"
+   ],
+   "methods": [
+    "T"
+   ],
+   "priority": "M"
+  },
+  "SRB-ENV-003": {
+   "section": 8,
+   "text": "Cyclic corrosion validation to SAE J2334 or the OEM's own cyclic test, for the number of cycles in the OEM specification.",
+   "source_tags": [
+    "STD"
+   ],
+   "methods": [
+    "T"
+   ],
+   "priority": "S"
+  },
+  "SRB-ENV-004": {
+   "section": 8,
+   "text": "Coating adhesion by ISO 2409 cross-cut: class 0 or 1 (assumed), before and after the humidity test in SRB-ENV-006.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "T"
+   ],
+   "priority": "M"
+  },
+  "SRB-ENV-005": {
+   "section": 8,
+   "text": "Weld-nut threads shall be free of coating: masked during coating, or chased and gauged afterwards, so the bolt runs in by hand for at least three turns (assumed).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-ENV-006": {
+   "section": 8,
+   "text": "No loss of strength or coating adhesion over −30 °C to +85 °C (A21), and after 240 h at 40 °C and 95 % relative humidity (assumed).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "T",
+    "A"
+   ],
+   "priority": "S"
+  },
+  "SRB-ENV-007": {
+   "section": 8,
+   "text": "Property class 10.9 fasteners shall use a coating that avoids hydrogen embrittlement, such as zinc flake to ISO 10683 (A18); electroplated 10.9 parts need a controlled de-embrittlement bake.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-ENV-008": {
+   "section": 8,
+   "text": "Coatings and pretreatments shall be free of hexavalent chromium (SRB-SUS-001).",
+   "source_tags": [
+    "STD"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-PKG-001": {
+   "section": 9,
+   "text": "Each foot shall fit its design space: front ≤ 120 × 80 × 60 mm, rear ≤ 140 × 90 × 100 mm (A17).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "A",
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-PKG-002": {
+   "section": 9,
+   "text": "H-point control: with no height adjuster (A3), foot height and face angle alone set the seat position. The feet shall place the seat H-point at the design point (SgRP) within ±2 mm in x and z (A16), measured with the H-point machine under IS 13749.",
+   "source_tags": [
+    "RFQ",
+    "OEM"
+   ],
+   "methods": [
+    "A",
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-PKG-003": {
+   "section": 9,
+   "text": "Track-mounting faces shall set cushion pitch to the package angle ±0.5° (A16).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-PKG-004": {
+   "section": 9,
+   "text": "The bracket shall stay out of KOZ-01 to KOZ-10 in every seat position, checked in the vehicle DMU.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "A"
+   ],
+   "priority": "M"
+  },
+  "SRB-PKG-005": {
+   "section": 9,
+   "text": "Clearance to secondary trims shall be ≥ 6 mm (KOZ-02).",
+   "source_tags": [
+    "RFQ"
+   ],
+   "methods": [
+    "A",
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-PKG-006": {
+   "section": 9,
+   "text": "Edges that hands, feet or harness can reach shall have burr height ≤ 0.1 t and external corner radius ≥ 0.5 mm (both assumed), with the burr side away from reachable faces.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-PKG-007": {
+   "section": 9,
+   "text": "LH and RH parts shall be mirror images unless one common part is achievable; any handed feature must be visible (SRB-ASM-002).",
+   "source_tags": [
+    "DER"
+   ],
+   "methods": [
+    "I"
+   ],
+   "priority": "S"
+  },
+  "SRB-PKG-008": {
+   "section": 9,
+   "text": "Bracket CAD shall be built in vehicle coordinates on the OEM's datum scheme.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-INT-001": {
+   "section": 10,
+   "text": "Each seat shall attach to the floor at ≥ 4 points; each foot takes one floor bolt and one track bolt (A18).",
+   "source_tags": [
+    "RFQ"
+   ],
+   "methods": [
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-INT-002": {
+   "section": 10,
+   "text": "Bolts shall be M10 × 1.25, property class 10.9 to ISO 898-1 (IS 1367 Part 3), zinc-flake coated (A18).",
+   "source_tags": [
+    "RFQ"
+   ],
+   "methods": [
+    "R",
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-INT-003": {
+   "section": 10,
+   "text": "Weld nuts shall be steel hexagon projection weld nuts, M10 × 1.25, to revised IS 8856, JIS B 1196 or DIN 929.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R",
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-INT-004": {
+   "section": 10,
+   "text": "Weld-nut strength shall match the 10.9 bolt: either nut proof load ≥ the bolt's minimum ultimate tensile load, or tests show the bolt breaks before the nut thread strips.",
+   "source_tags": [
+    "DER"
+   ],
+   "methods": [
+    "T"
+   ],
+   "priority": "M"
+  },
+  "SRB-INT-005": {
+   "section": 10,
+   "text": "The welded nut shall pass destructive push-out and torque-out tests to the OEM's weld-nut standard, with every projection fused.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "T"
+   ],
+   "priority": "M"
+  },
+  "SRB-INT-006": {
+   "section": 10,
+   "text": "Tightening torque 50 ± 5 N·m (A18), confirmed by a VDI 2230 joint calculation; the clamped joint shall not slip under the working and misuse loads; thread engagement ≥ the weld-nut height.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "A",
+    "T"
+   ],
+   "priority": "M"
+  },
+  "SRB-INT-007": {
+   "section": 10,
+   "text": "Floor-bolt clearance holes Ø11 mm (ISO 273 medium series for M10).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-INT-008": {
+   "section": 10,
+   "text": "Each foot shall have one ×8 mm round locating hole (4-way) and one 8 × 10 mm slot (2-way) on the vehicle datum scheme (sizes assumed).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-INT-009": {
+   "section": 10,
+   "text": "Drawing GD&T to ISO 1101; datums A = track-mounting face, B = locating hole, C = slot; general tolerances ISO 2768-mK.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-INT-010": {
+   "section": 10,
+   "text": "Track-mounting face flatness ≤ 0.3 mm; weld-nut axis perpendicular to the mounting face within 1°; bolt and locating holes within position Ø0.5 mm to A, B, C (all assumed).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-INT-011": {
+   "section": 10,
+   "text": "With all four feet bolted to a nominal floor, the track-mounting faces shall be coplanar within 1.0 mm (assumed), so the track is not preloaded.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "I",
+    "D"
+   ],
+   "priority": "M"
+  },
+  "SRB-INT-012": {
+   "section": 10,
+   "text": "The floor-side interface (nuts or studs, reinforcement, sealing) belongs to the body-in-white; the foot's floor contact pads shall be agreed with the body engineer.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-MFG-001": {
+   "section": 11,
+   "text": "Production route: progressive die (blank, pierce, form, restrike), projection welding of nuts, cathodic e-coat.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R",
+    "D"
+   ],
+   "priority": "M"
+  },
+  "SRB-MFG-002": {
+   "section": 11,
+   "text": "Design-validation prototypes may be laser cut and press-brake formed from production-intent grade and thickness; production-validation and PPAP parts shall come from production tooling and process.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-MFG-003": {
+   "section": 11,
+   "text": "The design shall pass the DFM rule table, or carry a documented deviation agreed with the toolmaker.",
+   "source_tags": [
+    "DER"
+   ],
+   "methods": [
+    "A"
+   ],
+   "priority": "M"
+  },
+  "SRB-MFG-004": {
+   "section": 11,
+   "text": "Progressive-die compatibility: features formed in one press direction without side cams where possible; holes near bends pierced before forming; a feasible strip layout.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "A"
+   ],
+   "priority": "S"
+  },
+  "SRB-MFG-005": {
+   "section": 11,
+   "text": "Bend lines across the rolling direction where possible; springback compensated in tooling; production bend angles ±1° (assumed).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "A",
+    "I"
+   ],
+   "priority": "S"
+  },
+  "SRB-MFG-006": {
+   "section": 11,
+   "text": "Projection-welding parameters (current, force, time) shall be qualified and locked; destructive weld-nut tests at every set-up and once per shift (assumed); nut presence and orientation detected at the station.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "T",
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-MFG-007": {
+   "section": 11,
+   "text": "Parts shall be free of oil, weld spatter and loose particles before coating, with no spatter in threads.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-MFG-008": {
+   "section": 11,
+   "text": "Each part shall be marked with part number, revision, LH/RH, supplier code and date or batch code, embossed or stamped in a low-stress area.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-MFG-009": {
+   "section": 11,
+   "text": "The burr side shall face away from occupant-reachable faces and harness corridors (SRB-PKG-006).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-QUA-001": {
+   "section": 12,
+   "text": "The production supplier's quality system shall be certified to IATF 16949; prototype shops shall hold at least ISO 9001.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-QUA-002": {
+   "section": 12,
+   "text": "Development shall follow APQP with gate reviews; PPAP at submission level 3 unless the OEM sets another level.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-QUA-003": {
+   "section": 12,
+   "text": "Special characteristics shall be marked on the drawing with the OEM's symbols. Safety: material grade and thickness, weld-nut weld strength, anchorage-hole positions, thread condition after coating. Fit and function: foot height and track-face angle, which alone set the H-point because the seat has no height adjuster (A3, SRB-PKG-002), and track-face coplanarity (SRB-INT-011).",
+   "source_tags": [
+    "OEM",
+    "DER"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-QUA-004": {
+   "section": 12,
+   "text": "Initial process studies: Ppk ≥ 1.67 for special characteristics; ongoing Cpk ≥ 1.33, unless the OEM's customer-specific requirements differ.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "T"
+   ],
+   "priority": "M"
+  },
+  "SRB-QUA-005": {
+   "section": 12,
+   "text": "Every gauge that checks a special characteristic shall pass a measurement system analysis (AIAG MSA method).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "T"
+   ],
+   "priority": "M"
+  },
+  "SRB-QUA-006": {
+   "section": 12,
+   "text": "DFMEA (if design-responsible) and PFMEA to the AIAG-VDA FMEA handbook; the control plan shall cover every special characteristic.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-QUA-007": {
+   "section": 12,
+   "text": "A design verification plan and report (DVP&R) shall link every requirement ID in this specification to its verification evidence (section 15).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-QUA-008": {
+   "section": 12,
+   "text": "Traceability from steel heat and coil to shipped lot; records kept 15 years after end of production (A25).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-QUA-009": {
+   "section": 12,
+   "text": "Prototype and first-article parts shall get a full dimensional report (CMM, or 3D scan against CAD).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-QUA-010": {
+   "section": 12,
+   "text": "No change of material, sub-supplier, process, tooling or site without OEM approval and PPAP resubmission.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-QUA-011": {
+   "section": 12,
+   "text": "Annual requalification: dimensional layout and functional tests per the OEM's customer-specific requirements.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "T",
+    "I"
+   ],
+   "priority": "S"
+  },
+  "SRB-QUA-012": {
+   "section": 12,
+   "text": "The design record shall be a 3D model (STEP AP242 with product manufacturing information) plus a 2D drawing.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-ASM-001": {
+   "section": 13,
+   "text": "Assembly sequence (assumed): the seat supplier bolts the feet to the track rails; the seat module is bolted to the floor at vehicle final assembly.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-ASM-002": {
+   "section": 13,
+   "text": "Error-proofing: LH/RH and front/rear feet shall not fit in a wrong position (for example through asymmetric locating features), and handedness shall be visibly marked.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "D"
+   ],
+   "priority": "M"
+  },
+  "SRB-ASM-003": {
+   "section": 13,
+   "text": "Every bolt shall be reachable with a standard nutrunner and socket in one straight approach (KOZ-07), and torque can be audited after installation.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "D"
+   ],
+   "priority": "M"
+  },
+  "SRB-ASM-004": {
+   "section": 13,
+   "text": "The seat shall come out and go back with standard tools without damage to feet or coating; bolt reuse per the OEM's policy (single-use if prevailing-torque or patch bolts).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "D"
+   ],
+   "priority": "S"
+  },
+  "SRB-ASM-005": {
+   "section": 13,
+   "text": "Operators shall be able to handle the part with one hand and without exposure to sharp edges.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "D"
+   ],
+   "priority": "S"
+  },
+  "SRB-ASM-006": {
+   "section": 13,
+   "text": "Packaging shall protect coating and threads in transit, in returnable crates with pack quantities set by the OEM's logistics specification.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "I"
+   ],
+   "priority": "S"
+  },
+  "SRB-CST-001": {
+   "section": 14,
+   "text": "Mass ≤ 300 g per foot, ≤ 1.2 kg per seat set (A23).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "A",
+    "I"
+   ],
+   "priority": "M"
+  },
+  "SRB-CST-002": {
+   "section": 14,
+   "text": "Piece price ≤ ₹50 per foot including weld nuts and coating, at 10,000 vehicles a month (A9, A24).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "A"
+   ],
+   "priority": "M"
+  },
+  "SRB-CST-003": {
+   "section": 14,
+   "text": "Tooling shall be amortised over 3 years (A24); the quotation shall include a should-cost breakdown (material, pressing, welding, coating, overheads).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "A",
+    "R"
+   ],
+   "priority": "S"
+  },
+  "SRB-CST-004": {
+   "section": 14,
+   "text": "Blank nesting material utilisation ≥ 65 % (assumed).",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "A"
+   ],
+   "priority": "S"
+  },
+  "SRB-SUS-001": {
+   "section": 14,
+   "text": "Lead, mercury, cadmium and hexavalent chromium shall stay within AIS-129 limits; whether AIS-129 is notified for this vehicle is confirmed with the OEM.",
+   "source_tags": [
+    "STD"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-SUS-002": {
+   "section": 14,
+   "text": "Material data shall be submitted to IMDS (or the OEM's equivalent) before PPAP.",
+   "source_tags": [
+    "OEM"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "M"
+  },
+  "SRB-SUS-003": {
+   "section": 14,
+   "text": "The part shall be steel only (bracket, weld nuts, coating), with no bonded dissimilar materials, so it recycles with body steel.",
+   "source_tags": [
+    "DER"
+   ],
+   "methods": [
+    "R"
+   ],
+   "priority": "S"
+  }
+ },
+ "assumptions": {
+  "A1": {
+   "topic": "Vehicle",
+   "value": "Entry-level M1 hatchback, Alto K10 / Zen class: about 3.5 m long, 2,380 mm wheelbase, kerb mass ≤ 850 kg, 5 seats",
+   "basis": "Customer brief; published Alto K10 data"
+  },
+  "A2": {
+   "topic": "Market",
+   "value": "India only; CMVR type approval; no export variant",
+   "basis": "Customer brief"
+  },
+  "A3": {
+   "topic": "Front seats",
+   "value": "Manual fore–aft slide and recline, no height adjuster, two-rail track, four feet per seat; co-driver set is the mirror image",
+   "basis": "No height adjuster confirmed by the customer (2 Dec 2026); the rest assumed for the segment"
+  },
+  "A4": {
+   "topic": "Belt layout",
+   "value": "3-point belt; retractor and upper anchorage on the B-pillar; buckle bolted to the inboard seat track, so the rear inboard foot is in the belt-anchorage load path",
+   "basis": "Conservative choice"
+  },
+  "A5": {
+   "topic": "Seat mass and geometry",
+   "value": "Seat with track 15 kg; CG 300 mm above the foot–floor interface; foot spacing 400 mm fore–aft and 400 mm across the rails",
+   "basis": "Assumed"
+  },
+  "A6": {
+   "topic": "Seat travel",
+   "value": "180 mm fore–aft in steps of about 10 mm",
+   "basis": "Assumed"
+  },
+  "A7": {
+   "topic": "Airbags and harness",
+   "value": "Front side airbags in the seat backs; under-seat harness for side airbag, buckle switch and belt reminder",
+   "basis": "Six-airbag fitment; seat-mounted location assumed"
+  },
+  "A8": {
+   "topic": "Timing",
+   "value": "New model, start of production after 1 Oct 2027, so the revised offset-frontal and side-impact standards apply (section 4)",
+   "basis": "Assumed"
+  },
+  "A9": {
+   "topic": "Volume",
+   "value": "10,000 vehicles a month for 7 years; 8 feet per vehicle (driver and co-driver)",
+   "basis": "Assumed"
+  },
+  "A10": {
+   "topic": "Crash rating",
+   "value": "No Bharat NCAP star target, but the seat anchorage must hold at Bharat NCAP test severity",
+   "basis": "Assumed OEM robustness policy"
+  },
+  "A11": {
+   "topic": "Design occupant",
+   "value": "100 kg for misuse and fatigue cases",
+   "basis": "Assumed"
+  },
+  "A12": {
+   "topic": "Working load",
+   "value": "250 N per foot, vertical",
+   "basis": "RFQ; matches (15 kg seat + 75 kg occupant) × 9.81 / 4 ≈ 221 N"
+  },
+  "A13": {
+   "topic": "Fatigue spectrum",
+   "value": "100,000 cycles per foot: vertical 0 → 500 N with fore–aft ±250 N in phase",
+   "basis": "Assumed (twice the working load)"
+  },
+  "A14": {
+   "topic": "Misuse loads",
+   "value": "1,500 N down at the cushion front edge (person standing on the seat); 600 N rearward at the seat-back top (rear passenger pulling to get out)",
+   "basis": "Assumed"
+  },
+  "A15": {
+   "topic": "NVH",
+   "value": "Seat-on-brackets first mode ≥ 20 Hz",
+   "basis": "Assumed; clear of the 12–17 Hz wheel-hop band (section 6)"
+  },
+  "A16": {
+   "topic": "H-point",
+   "value": "Bracket contribution to SgRP position ±2 mm in x and z; cushion pitch ±0.5°",
+   "basis": "Assumed"
+  },
+  "A17": {
+   "topic": "Design space per foot",
+   "value": "Front ≤ 120 × 80 × 60 mm; rear ≤ 140 × 90 × 100 mm (x × y × z)",
+   "basis": "Assumed from benchmark catalogue envelopes (Swift 61141M68P00 and 61180M68P00)"
+  },
+  "A18": {
+   "topic": "Fasteners",
+   "value": "M10 × 1.25, property class 10.9, zinc-flake coated; one track bolt and one floor bolt per foot; 50 ± 5 N·m, to be confirmed by joint analysis",
+   "basis": "Assumed"
+  },
+  "A19": {
+   "topic": "Material",
+   "value": "Hot-rolled HSLA, minimum yield 355 MPa (S355MC or an equivalent IS 5986 grade), 2.0–3.2 mm",
+   "basis": "Assumed; above the RFQ minimum of 220 MPa"
+  },
+  "A20": {
+   "topic": "Corrosion",
+   "value": "Cathodic e-coat ≥ 15 µm over phosphate; ASTM B117 480 h; no red rust on significant surfaces; scribe creep ≤ 2 mm",
+   "basis": "Assumed; upper end of the RFQ range for humid and coastal regions"
+  },
+  "A21": {
+   "topic": "Climate",
+   "value": "−30 °C to +85 °C",
+   "basis": "Assumed: high-altitude winter to a parked cabin in summer"
+  },
+  "A22": {
+   "topic": "Clearances",
+   "value": "Harness ≥ 10 mm from cut edges; seat-track sweep ≥ 5 mm; floor ≥ 3 mm plus carpet; tool access Ø32 mm clear cylinder, 100 mm long",
+   "basis": "Assumed"
+  },
+  "A23": {
+   "topic": "Mass target",
+   "value": "≤ 300 g per foot (≤ 1.2 kg per seat set)",
+   "basis": "Assumed; benchmark brackets listed at 220 g and 500 g"
+  },
+  "A24": {
+   "topic": "Cost target",
+   "value": "≤ ₹50 per foot including weld nuts and coating at the A9 volume; tooling amortised over 3 years",
+   "basis": "Assumed; benchmark retail prices of ₹46–₹235 are an upper bound only"
+  },
+  "A25": {
+   "topic": "Records",
+   "value": "Safety-part records kept 15 years after end of production",
+   "basis": "Assumed OEM rule"
+  }
+ }
+}

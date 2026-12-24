@@ -1,0 +1,383 @@
+{
+  "schema_name": "vaiper.m11_report",
+  "schema_version": "0.1.0",
+  "run": "c7b-locator-tolerance-proposal",
+  "concept_id": "C7b_sloped_L_3p2",
+  "template": "gusseted_L_sloped",
+  "thickness_mm": 3.2,
+  "rules": [
+    {
+      "rule": "bend_radius",
+      "label": "Inside bend radius",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_bend",
+      "kind": "bend",
+      "value_mm": 3.2,
+      "limit_mm": 3.2,
+      "bound": "at_least",
+      "margin_mm": 0.0,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "bend_radius",
+      "label": "Inside bend radius",
+      "requirement": "SRB-MFG-003",
+      "feature": "top_bend",
+      "kind": "bend",
+      "value_mm": 3.2,
+      "limit_mm": 3.2,
+      "bound": "at_least",
+      "margin_mm": 0.0,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "hole_diameter",
+      "label": "Minimum hole diameter",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_mount_hole",
+      "kind": "bolt_hole",
+      "value_mm": 11.0,
+      "limit_mm": 3.2,
+      "bound": "at_least",
+      "margin_mm": 7.8,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "hole_diameter",
+      "label": "Minimum hole diameter",
+      "requirement": "SRB-MFG-003",
+      "feature": "track_mount_hole",
+      "kind": "bolt_hole",
+      "value_mm": 10.5,
+      "limit_mm": 3.2,
+      "bound": "at_least",
+      "margin_mm": 7.3,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "hole_diameter",
+      "label": "Minimum hole diameter",
+      "requirement": "SRB-MFG-003",
+      "feature": "locating_hole_B",
+      "kind": "locating_hole",
+      "value_mm": 8.0,
+      "limit_mm": 3.2,
+      "bound": "at_least",
+      "margin_mm": 4.8,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "hole_diameter",
+      "label": "Minimum hole diameter",
+      "requirement": "SRB-MFG-003",
+      "feature": "locating_slot_C",
+      "kind": "slot",
+      "value_mm": 8.0,
+      "limit_mm": 3.2,
+      "bound": "at_least",
+      "margin_mm": 4.8,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "flange_flat",
+      "label": "Minimum flange flat length",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_flange",
+      "kind": "flange",
+      "value_mm": 55.2,
+      "limit_mm": 12.8,
+      "bound": "at_least",
+      "margin_mm": 42.4,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "flange_flat",
+      "label": "Minimum flange flat length",
+      "requirement": "SRB-MFG-003",
+      "feature": "top_flange",
+      "kind": "flange",
+      "value_mm": 39.2,
+      "limit_mm": 12.8,
+      "bound": "at_least",
+      "margin_mm": 26.4,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "hole_to_edge",
+      "label": "Hole-to-edge distance",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_mount_hole",
+      "kind": "bolt_hole",
+      "value_mm": 13.8,
+      "limit_mm": 6.4,
+      "bound": "at_least",
+      "margin_mm": 7.4,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "hole_to_edge",
+      "label": "Hole-to-edge distance",
+      "requirement": "SRB-MFG-003",
+      "feature": "track_mount_hole",
+      "kind": "bolt_hole",
+      "value_mm": 14.05,
+      "limit_mm": 6.4,
+      "bound": "at_least",
+      "margin_mm": 7.65,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "hole_to_edge",
+      "label": "Hole-to-edge distance",
+      "requirement": "SRB-MFG-003",
+      "feature": "locating_hole_B",
+      "kind": "locating_hole",
+      "value_mm": 6.6,
+      "limit_mm": 6.4,
+      "bound": "at_least",
+      "margin_mm": 0.2,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "hole_to_edge",
+      "label": "Hole-to-edge distance",
+      "requirement": "SRB-MFG-003",
+      "feature": "locating_slot_C",
+      "kind": "slot",
+      "value_mm": 6.6,
+      "limit_mm": 6.4,
+      "bound": "at_least",
+      "margin_mm": 0.2,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "hole_to_bend",
+      "label": "Hole-to-bend distance",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_mount_hole",
+      "kind": "bolt_hole",
+      "value_mm": 11.2,
+      "limit_mm": 11.2,
+      "bound": "at_least",
+      "margin_mm": 0.0,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "hole_to_bend",
+      "label": "Hole-to-bend distance",
+      "requirement": "SRB-MFG-003",
+      "feature": "track_mount_hole",
+      "kind": "bolt_hole",
+      "value_mm": 11.45,
+      "limit_mm": 11.2,
+      "bound": "at_least",
+      "margin_mm": 0.25,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "hole_to_bend",
+      "label": "Hole-to-bend distance",
+      "requirement": "SRB-MFG-003",
+      "feature": "locating_hole_B",
+      "kind": "locating_hole",
+      "value_mm": 33.2,
+      "limit_mm": 11.2,
+      "bound": "at_least",
+      "margin_mm": 22.0,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "hole_to_bend",
+      "label": "Hole-to-bend distance",
+      "requirement": "SRB-MFG-003",
+      "feature": "locating_slot_C",
+      "kind": "slot",
+      "value_mm": 36.2,
+      "limit_mm": 11.2,
+      "bound": "at_least",
+      "margin_mm": 25.0,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "tool_access",
+      "label": "Tool access clearance",
+      "requirement": "KOZ-07 / SRB-ASM-003",
+      "feature": "floor_mount_hole",
+      "kind": "bolt_hole",
+      "value_mm": 16.1,
+      "limit_mm": 16.0,
+      "bound": "at_least",
+      "margin_mm": 0.1,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "tool_access",
+      "label": "Tool access clearance",
+      "requirement": "KOZ-07 / SRB-ASM-003",
+      "feature": "track_mount_hole",
+      "kind": "bolt_hole",
+      "value_mm": 16.1,
+      "limit_mm": 16.0,
+      "bound": "at_least",
+      "margin_mm": 0.1,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "weld_nut_to_edge",
+      "label": "Weld nut to edge distance",
+      "requirement": "SRB-MFG-006",
+      "feature": "track_mount_hole",
+      "kind": "bolt_hole",
+      "value_mm": 9.485,
+      "limit_mm": 3.0,
+      "bound": "at_least",
+      "margin_mm": 6.485,
+      "status": "PASS",
+      "reason": null
+    }
+  ],
+  "summary": {
+    "PASS": 19,
+    "FAIL": 0,
+    "NOT_EVALUATED": 0
+  },
+  "tightest": [
+    {
+      "rule": "bend_radius",
+      "label": "Inside bend radius",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_bend",
+      "kind": "bend",
+      "value_mm": 3.2,
+      "limit_mm": 3.2,
+      "bound": "at_least",
+      "margin_mm": 0.0,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "bend_radius",
+      "label": "Inside bend radius",
+      "requirement": "SRB-MFG-003",
+      "feature": "top_bend",
+      "kind": "bend",
+      "value_mm": 3.2,
+      "limit_mm": 3.2,
+      "bound": "at_least",
+      "margin_mm": 0.0,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "hole_to_bend",
+      "label": "Hole-to-bend distance",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_mount_hole",
+      "kind": "bolt_hole",
+      "value_mm": 11.2,
+      "limit_mm": 11.2,
+      "bound": "at_least",
+      "margin_mm": 0.0,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "tool_access",
+      "label": "Tool access clearance",
+      "requirement": "KOZ-07 / SRB-ASM-003",
+      "feature": "floor_mount_hole",
+      "kind": "bolt_hole",
+      "value_mm": 16.1,
+      "limit_mm": 16.0,
+      "bound": "at_least",
+      "margin_mm": 0.1,
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "rule": "tool_access",
+      "label": "Tool access clearance",
+      "requirement": "KOZ-07 / SRB-ASM-003",
+      "feature": "track_mount_hole",
+      "kind": "bolt_hole",
+      "value_mm": 16.1,
+      "limit_mm": 16.0,
+      "bound": "at_least",
+      "margin_mm": 0.1,
+      "status": "PASS",
+      "reason": null
+    }
+  ],
+  "flat_pattern": {
+    "status": "NOT_EVALUATED",
+    "reason": "Template 'gusseted_L_sloped' is coded, not described as a sheet, so it cannot be unfolded. A one-blank stamping is not shown (HANDOFF section 16).",
+    "blank_mm": {},
+    "dxf": []
+  },
+  "springback": [],
+  "blank_vs_stock": {
+    "status": "NOT_EVALUATED",
+    "reason": "No shop capability profile (M0) was given. Pass --shop <file>."
+  },
+  "fixes": [],
+  "requirements": [
+    {
+      "req_id": "KOZ-07 / SRB-ASM-003",
+      "module": "M11",
+      "status": "PASS",
+      "evidence": "2 rule checks, 0 failed"
+    },
+    {
+      "req_id": "SRB-MFG-003",
+      "module": "M11",
+      "status": "PASS",
+      "evidence": "16 rule checks, 0 failed"
+    },
+    {
+      "req_id": "SRB-MFG-006",
+      "module": "M11",
+      "status": "PASS",
+      "evidence": "1 rule checks, 0 failed"
+    },
+    {
+      "req_id": "SRB-MFG-004",
+      "module": "M11",
+      "status": "NOT_EVALUATED",
+      "evidence": "Template 'gusseted_L_sloped' is coded, not described as a sheet, so it cannot be unfolded. A one-blank stamping is not shown (HANDOFF section 16)."
+    },
+    {
+      "req_id": "SRB-MFG-005",
+      "module": "M11",
+      "status": "NOT_EVALUATED",
+      "evidence": "No bend angles: the template is not described as a sheet."
+    },
+    {
+      "req_id": "SRB-MFG-002",
+      "module": "M11",
+      "status": "NOT_EVALUATED",
+      "evidence": "No shop capability profile (M0) was given. Pass --shop <file>."
+    }
+  ],
+  "engineer_gate": {
+    "status": "PENDING",
+    "decision": "Approve or reject each proposed fix."
+  }
+}

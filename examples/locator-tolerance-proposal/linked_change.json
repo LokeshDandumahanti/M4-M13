@@ -1,0 +1,51 @@
+{
+  "source_run": "c7b-full",
+  "created_at": "2026-12-24T09:25:33.827971+00:00",
+  "status": "PROPOSED_UNVALIDATED",
+  "geometry_change": {
+    "locator_slot_x_offset_mm": {
+      "from": 0.0,
+      "to": 4.0
+    }
+  },
+  "requires": [
+    "Customer mating pattern agreement",
+    "New CAD screening and FEA",
+    "Measured final-hole capability",
+    "Engineer manufacturing and drawing review"
+  ],
+  "source_cad_sha256": "bdb69b039fc605a7bc5cd09225da1a3b5c98673ea37248b66e8f33617f3c8e18",
+  "proposal_cad_sha256": "817a72718648ad71caeda2a292882e9a7f57e330419b9205a62e9940c1414d86",
+  "source_plan_note": "DFMEA/DVP copied as planning references; no source results, approvals or solver evidence migrated.",
+  "interface_deviation": {
+    "status": "PROPOSED_UNVALIDATED",
+    "original_slot_centre_mm": [
+      42,
+      8.7,
+      1.6
+    ],
+    "proposed_slot_centre_mm": [
+      46,
+      8.7,
+      1.6
+    ],
+    "matching_floor_locator_change_mm": [
+      4,
+      0,
+      0
+    ],
+    "pending": "Customer mating drawing, keep-outs and production pin tolerances need confirmation"
+  },
+  "process_deviation": {
+    "status": "PROPOSED_UNVALIDATED",
+    "operation": "Drill final track hole from solid after forming and datum locating",
+    "capability": "Assumed fixture sigma0.04 mm and machining sigma0.04 mm, no measured capability evidence",
+    "requires": [
+      "Change blank to omit track hole before forming",
+      "Datum fixture/access review",
+      "Nut welding and coating sequence review",
+      "Cost update",
+      "Physical capability trial"
+    ]
+  }
+}

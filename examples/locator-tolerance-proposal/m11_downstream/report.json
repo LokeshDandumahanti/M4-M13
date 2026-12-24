@@ -1,0 +1,748 @@
+{
+  "schema_name": "vaiper.downstream_report",
+  "schema_version": "1.0.0",
+  "stage": "M11",
+  "run_id": "c7b-locator-tolerance-proposal",
+  "created_at": "2026-12-24T09:26:56.783888+00:00",
+  "method": "Deterministic engineering tools; engineer review required.",
+  "settings": {
+    "optimisation": {
+      "variables": {},
+      "samples": 40,
+      "validation_folds": 5,
+      "sheet_thickness_tolerance_mm": 0.35,
+      "robust_endpoints": true,
+      "study_profile": "custom",
+      "seed": 42,
+      "objective": "mass",
+      "material_cost_per_kg": null,
+      "conversion_cost_per_part": null,
+      "cost_reference": "",
+      "structural": true,
+      "confirm_full_fea": false,
+      "thickness_sigma_mm": null,
+      "yield_sigma_MPa": null,
+      "robustness_samples": 2000
+    },
+    "shop": {
+      "reference": "",
+      "k_factor": null,
+      "stock_sheet_mm": null,
+      "springback_deg": null,
+      "formability_reference": "",
+      "process_deviation_reference": "",
+      "springback_method": "report_gardiner",
+      "springback_reference": "",
+      "fix_search_enabled": true,
+      "fix_search_budget": 24
+    },
+    "assembly": {
+      "reference": "",
+      "mating_parts": [],
+      "fasteners": {},
+      "mistake_proofing_reference": "",
+      "orientation_checks": true,
+      "locating_pin_diameter_mm": 7.8,
+      "locating_pin_reference": "PROPOSED synthetic 7.8 mm nominal mating pins; customer interface and pin tolerance unvalidated",
+      "slot_lengths_mm": {
+        "locating_slot_C": 10.0
+      },
+      "slot_axes": {
+        "locating_slot_C": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "same_part_left_right": false,
+      "interchangeability_reference": ""
+    },
+    "drawing": {
+      "number": "VAIPER-DRAFT",
+      "revision": "A",
+      "material": "",
+      "coating": "",
+      "interface_reference": "",
+      "capability_reference": "",
+      "datum_reference": "",
+      "datums": {},
+      "stacks": [],
+      "samples": 10000,
+      "seed": 42,
+      "minimum_assembly_probability": 0.9973,
+      "general_tolerance_mm": null,
+      "position_tolerance_mm": null,
+      "tolerance_reference": "",
+      "bracket_datum_sigma_mm": 0.0,
+      "mate_datum_sigma_mm": 0.0,
+      "relative_rotation_sigma_deg": 0.0,
+      "bend_model": {
+        "post_forming_holes": [
+          {
+            "tag": "track_mount_hole",
+            "operation": "drill_from_solid_after_forming",
+            "fixture_sigma_mm": 0.04,
+            "machining_sigma_mm": 0.04,
+            "process_reference": "Proposed datum-located drilling requirement; no measured capability evidence"
+          }
+        ],
+        "enabled": true,
+        "method": "report_c7b",
+        "source_reference": "",
+        "approved_by": "",
+        "cpk": 1.33,
+        "samples": 200000,
+        "seed": 11,
+        "position_diameter_mm": 0.5,
+        "bend_angle_half_tolerance_deg": 1.0,
+        "feature_position_half_tolerance_mm": 0.0,
+        "bends": [],
+        "feature_chains": {},
+        "datum_a": "",
+        "datum_b": "locating_hole_B",
+        "datum_c": "locating_slot_C",
+        "derive_from_sheet": true,
+        "allow_legacy_feature_chain": false,
+        "datum_alignment": "abc",
+        "coplanarity_limit_mm": 1.0,
+        "four_foot_centres_mm": [],
+        "mating_nut_position_diameter_mm": null,
+        "minimum_fit_probability": 0.99966
+      }
+    },
+    "narration": {
+      "enabled": false,
+      "model": "deepseek-r1:7b",
+      "timeout_s": 20.0
+    },
+    "approved_parameter_changes": {},
+    "change_engineer": "",
+    "change_reference": ""
+  },
+  "source_inputs": {
+    "m4_concepts/C7b_sloped_L_3p2.step": "817a72718648ad71caeda2a292882e9a7f57e330419b9205a62e9940c1414d86",
+    "m4_concepts/C7b_sloped_L_3p2_features.json": "f17a19357aaff8153cfe1082db55bdfd1aad63ac4d07e70c80ea3be13147f915",
+    "m4_concepts/C7b_sloped_L_3p2_metadata.json": "da7bea6f5927416f5776084f24dca6b094ad189c4c0f3b65b6f37e8bfa636b36",
+    "m4_concepts/m4_summary.json": "bf3554d91f372f164249a9df69a1d4ee082ddfdf657ce64e6fb41c20b33cb038",
+    "m5_screening/screening_result.json": "f92fddab3961227fd29e69cc21350d27cc661c537a05b8f3ae035eb0ff6b9e72",
+    "m6_dfmea/C7b_sloped_L_3p2_dfmea.json": "d7bf4cd9d038768c1993851f7fc5121b018d1c4b6bcab07731621f8cd4bd30cd",
+    "m6_dfmea/C7b_sloped_L_3p2_dfmea_method.json": "56a26e6f0c1b23e2f6642cd42a22e0f1672175ee269deb1b7a6e2432cdc3b351",
+    "m7_dvp/dvp_package.json": "b35a77ab1f72b4a10f960426c7a1cf4aaee1cd219250ab23d1ad3d51a2173259",
+    "project:inputs/srb_req_001.json": "2ce9be92b62a34ee06fbdc1df19a8e7b0de43064c61181b7dc8fb34164661163",
+    "project:inputs/cae_sop.yaml": "214b7cc4bc7468e585bc6f22e7f163c8f2019a0dd6917ad742168ee176577209",
+    "project:projects/seat_riser/basis.yaml": "23c719ffc50d5c346eaeb3bbfc157cface7af81419a72508a8aef208759d46e1",
+    "project:projects/seat_riser/failure_modes.yaml": "5486c7dfbb2c07613bf881a9ba4adfd62ba157f5819a078122e35974294eb6a9",
+    "project:projects/seat_riser/load_cases.yaml": "56d4deef4dec195b69d31e517a4b57c87343642454986ed3f5e93ca901271c42",
+    "project:projects/seat_riser/project.yaml": "e2b0874a295723b9a12b6a547995e06e2781adea69d24b57223906d9325e6ba3",
+    "project:projects/seat_riser/requirement_wording.json": "e0a9baad2897578428b164206b3c918293684b34e1180b05a174cbaa91839d8b",
+    "project:projects/seat_riser/verification.yaml": "fce4e0a9b56ad0820746990d606c4de7a19469b49d96563dc296ed0b589eb112",
+    "project:families/formed_bolted_bracket/basis.yaml": "32444a1adf1aea3801265f35fc86ae742c1a3b2038affc25293d3bfe817f83f7",
+    "project:families/formed_bolted_bracket/cae_recipe.yaml": "2c9ccf0f366f377f373acaa623c1be13144f4526289e1b12538616915259b53a",
+    "project:families/formed_bolted_bracket/dfm_rules.yaml": "4b73f2bee0dc68daaa35b97c703d183667be6cf0d17d2cc9864559adeb7b1064",
+    "project:families/formed_bolted_bracket/failure_modes.yaml": "1ba20be6a5f77d92b03a2d191eb3826767cb078d288ae3d9b627b27b08ff244d",
+    "project:families/formed_bolted_bracket/family.yaml": "f8d23391240b6ebca421fe753394474ab9df6f3f4c70ca535d49578064a59895",
+    "project:families/formed_bolted_bracket/interfaces.yaml": "7551aa70916623c2902228556308e1a77e831112c9d3bcded3a3bebacfdf1e29",
+    "project:families/formed_bolted_bracket/load_cases.yaml": "f77e6aad7d64ed971a0ead0450c9442e8c5651c11a813f4eaf99c9d4b92d8544",
+    "project:families/formed_bolted_bracket/verification.yaml": "baa77835a3c0abad126dda6a9019ebc9bed26557a8c51736b3c23215f46b1ec7",
+    "code:core/__init__.py": "cd68f2ee383e5ff95129c10b08cab12ef2cffa505f2307238290d10b523bbe2c",
+    "code:core/basis.py": "6e094eb524669a773cc6dfd53998c40ac77900a5a966a3025bc24e30623b6df8",
+    "code:core/compat_1_0.py": "7cd5dd0190ae657d6f7bd13c6667c3675f2cf2c0704b47e5d9b66601c1529aa1",
+    "code:core/content.py": "04bfd1a70efbbc6c46e07691a3c37271ab59862656dc474f46c0bd7e249854a5",
+    "code:core/family.py": "84662fec5fabfde28857f512112704082d8a972101e4d25ec0cb4f68de0cd054",
+    "code:core/features.py": "d1e7463c7861719d362594a0411baf0641c1d440e05edc751776670310188fc9",
+    "code:core/probes.py": "f1756d4d076213cf6d4119f1e4d6f622c722c40c55fd4933f0f073367ea13766",
+    "code:core/project.py": "9bb563780ed0dd586616b47927653529b82727a5da85b522b96689e05589b51c",
+    "code:core/sheet.py": "5a40ebae177565d287f838fd4ad321a37cd38559a6522b2d80451e19a36077f8",
+    "code:families/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code:families/formed_bolted_bracket/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code:families/formed_bolted_bracket/templates.py": "53c46d34e273c839181601b6bf8fafd5ef4f1acc5803e929770e71d6e1d245aa",
+    "code:modules/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "code:modules/agents/__init__.py": "57d1d14178843e0cf8e579ce0e82c0362776ab96cb2ad097ac8dd32bdb30bdad",
+    "code:modules/agents/approved.py": "91f9de92c47e0d0e6fb8497d5ffff5fe77b021b2e319688a4bab36bd1aad0ad4",
+    "code:modules/agents/checks.py": "4f418690bff290dc8e8e9a1c36872632e74f7d3c98a2152a603a4cc504419e64",
+    "code:modules/agents/coverage.py": "b6db25d2d2e8b1b4cc3f2400a36ddf1e24f51852ed28f471d888308b3afab3b8",
+    "code:modules/agents/draft.py": "3ea25ddee3eb8f104e2cca88e1be84a7505a207c529055671e50afdfa254c2fd",
+    "code:modules/agents/model_client.py": "d6edd9f873ca9bc281a3896e3ab057f4718ce5d4ea086b8b0157ac529bf1d3bd",
+    "code:modules/agents/review.py": "b4dab5304574a5fce3e1db29b547e6f96c1f7b17dc4e11b8006a7574e695a22b",
+    "code:modules/agents/run_input.py": "6eca5580b78c33e145d798cc5ea5ee2398bb13827a13447fab98e4c743fc61ec",
+    "code:modules/agents/runner.py": "9692c9c39de7f8bc88f89f614173948528ac4007f8108cb6f0e216a5ee8e8653",
+    "code:modules/agents/sources.py": "19e3e08d2596039f70e6436e9aa42c3fe7e3c98c4201cf6e4abf12422122bf35",
+    "code:modules/agents/test_plan.py": "20305a72df470f79d4315e9813b46484f78f8779586182a919c024944c6a5bd9",
+    "code:modules/agents/text_facts.py": "fc41f7620c8366d34787cf3bc312cc55c163a95a0af5a5eefe5e9a22dc3c180d",
+    "code:modules/ai_layer.py": "99d219e0701d7968d498cd6347fb8a23b0f0fd242505c39d0fc752fc8cc5bd96",
+    "code:modules/ai_summary.py": "040f84242d0ac40a728f0c5147dd582d074e8fb3b296f77c1d2d630e47547390",
+    "code:modules/basis_report.py": "ffda3a994bfdc5f9ba22e998bde9a1b5181e739faceda182843d76603f1e91b2",
+    "code:modules/downstream/__init__.py": "b8606cae351acee93c7f86733ec67ff29ad316077924fd08dccca41123777a8b",
+    "code:modules/downstream/assembly.py": "621b546b4b28b721e30153ce1d025330d5ed37458cc6b1e7ed16a971668bf2fc",
+    "code:modules/downstream/common.py": "fe20830a459aa98c16f2f6b8e9ee9233362b269736adf0ec7253bcba0d5c1dd3",
+    "code:modules/downstream/contracts.py": "14bbefd689c0dacce2396991e589707c4d9f5bf73e22b9fe06a5353dc908949a",
+    "code:modules/downstream/drawing.py": "cef3cb9eee93d6dbefaac11c3ca59f1e9afa3a1db1949c0966563f34b636e619",
+    "code:modules/downstream/forming.py": "a369cebc8240d6f3d644d912ddc454310bf1334277bcc4193608437fe7cc73b7",
+    "code:modules/downstream/manufacturing.py": "3ddebd8040dc2a06610627551fc3daaf548a052865b6c43f153cf4c7e9a4ef0c",
+    "code:modules/downstream/narration.py": "709c3412881e68e8c2e66f2e82ae4f00739c7de734fa58b3435f287529da4ab5",
+    "code:modules/downstream/optimisation.py": "6637f5970c669eede903c66dab7969276117d9872a758a6e0c4ed7f68a24e3b6",
+    "code:modules/downstream/orientation.py": "1401bec89f6f286a4854b00d7419591a389d78e6bf56f29c6be204cc93abba5f",
+    "code:modules/downstream/post_forming.py": "e0b3854692383a9c9980b2a33fbdb1ff4cfd31e8e2c6f854228688c5a38b7f85",
+    "code:modules/downstream/results.py": "5ea4585885401a0af2fd39bc98fabfdf7df83ae56b302f8ef7ba60794de30816",
+    "code:modules/downstream/tolerance_chain.py": "403675b08a36756b5a11a2196bb4eb4de229f6116b472306d152624ffa6f1752",
+    "code:modules/downstream/web.py": "957345dbd7920973fdf53a1edacbcbacb99a58edba3494678b4f476a35837c90",
+    "code:modules/llm_client.py": "39efedff41aba49edbfd7661e6198da9e3d1a581203fce0ca93260390d356e45",
+    "code:modules/m10_optimisation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code:modules/m10_optimisation/__main__.py": "76d01b776c879da506bcee71c66353fa260eba1fc92992f390974014d76909f4",
+    "code:modules/m10_optimisation/study.py": "b93f9f1f94075e3da78357a957f909923e09b3f6a42836569e4e24b8cbc5d6c2",
+    "code:modules/m11_dfm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code:modules/m11_dfm/__main__.py": "7c9d787d41d5e2186275740ed6eb16a0dbebf4d519007d79af437e36395fd0ff",
+    "code:modules/m11_dfm/check.py": "7f644b7922ad8c593a23d6b0c2ca4bb6eb3686bc85ecd7c85f2aa66b737a23a8",
+    "code:modules/m12_dfa/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code:modules/m12_dfa/__main__.py": "74a0307ffbea4b61b47e41853ae861e9c7396b66f07e60f9bd1f58873b7f53ae",
+    "code:modules/m12_dfa/check.py": "a910fec2f5395305564525fb8d43fd9f11d567f5ba43acc5da6b5424aede318a",
+    "code:modules/m13_tolerancing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code:modules/m13_tolerancing/__main__.py": "4e4619f965bf72bc9bb90f9f19dd04b5ae278e24a7491f2294b1ee0b66f586d6",
+    "code:modules/m13_tolerancing/stack.py": "ac380fb6da505c9c9a9b529120bf7fe6411aeff7b0a4febcb546ffc46303648a",
+    "code:modules/m4_concepts/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "code:modules/m4_concepts/dfm_check.py": "9a7d78255748b19f450eee2fbfd5c28ead713c208c7b321eb81bab875c7395c4",
+    "code:modules/m4_concepts/nl_editor.py": "0c2721d86bc2ba470073fa29d33d8fdeb77a7ae18893d647fd69ba9c497512b2",
+    "code:modules/m4_concepts/templates.py": "b842bd109b931a9177329d8c32b05efd45dfbe33472332a400cdac7cef9889df",
+    "code:modules/m4_concepts/topo_opt.py": "25a5f3d7a34582018f32753bb2f46fd26d2f62d9da80c31b7db228162bf3eebb",
+    "code:modules/m5_screening/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "code:modules/m5_screening/coarse_fea.py": "1939743ab753a5d12deea564bdab8bd4f38c106943d3277628c798f9f93f2822",
+    "code:modules/m5_screening/scoring.py": "b372b59b7e3165141f2b1cb62882cb2482f61d9c5304559fbe509786ebdcc6a6",
+    "code:modules/m5_screening/screener.py": "89a0c1f7c87f42490e53a072f5ddde04451c7111716daf08bffb5fc7fc22b13a",
+    "code:modules/m6_dfmea/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "code:modules/m6_dfmea/dfmea_generator.py": "628b2858c4bd0d09b1964bfb2d2e6ee4ae41f4be6c4aa00f38f966c71c1af398",
+    "code:modules/m6_dfmea/priority_table.py": "d08f8889dd7bd4571ff3296ad612124a2bf41c75ff1793f9e2ef3c60068a8194",
+    "code:modules/m6_dfmea/review.py": "5f00df9893bbda2aa332204054941ec5ff2ac7cc21612046c0fee05636bc5055",
+    "code:modules/m7_dvp/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "code:modules/m7_dvp/dvp_generator.py": "58c60763eff39aa452fe8d18f04d8ba5a51d7b0ea7741cc0a83279c4196615af",
+    "code:modules/m7_dvp/evidence.py": "098565ce64fb7956e2ca62fcf3c354998576ea0229fe692e62cec355b7be2a1a",
+    "code:modules/m7_dvp/samples.py": "acd14fe41c5aa8da1f35f8cc7b7b7221727dce5b3a9da96e675a2ee511781584",
+    "code:modules/m7_dvp/working_load_test_sheet.py": "7d8fcb10481400fa67ef823e4d440e418ad6b1e9538108c08a66e98334075029",
+    "code:modules/m8_cae_prep/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "code:modules/m8_cae_prep/ccx_runner.py": "3de544b5240384e18445466a387b6805b55325bf41446f6ef3b9e8c47c2bec40",
+    "code:modules/m8_cae_prep/couplings.py": "612f29334f6ff69f6f6b99adc5807f000e414e265ef419565a2c2c488544d18d",
+    "code:modules/m8_cae_prep/deck_builder.py": "897cedb911835c4764fdbf52d1df95430c9d316dd535c1fa44ccc6ff71022639",
+    "code:modules/m8_cae_prep/deck_manifest.py": "8097aba3d8985770e0c50557114d2edc468c1a238fd3c23a6304735803d27729",
+    "code:modules/m8_cae_prep/mesher.py": "22e590288e869b09478a91f0f06c1d5561551aec9f0c5541d29d6dae0e074dba",
+    "code:modules/m8_cae_prep/preflight.py": "43e3dacca49386e77915b8e60e2da49baf1e529cec9f07bbea050e8f85960772",
+    "code:modules/m8_cae_prep/working_load.py": "ccd2aa385f1272d3f3ccb559ec6ae4100b0a78f613b030d5e9bfc56368447d09",
+    "code:modules/m9_results/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code:modules/m9_results/__main__.py": "d7d7fe72984a84c69cf1eedc77db4a176d80776beec7836874003aa3082882d2",
+    "code:modules/m9_results/assess.py": "fca0b86b0994b3e5789c4f62ee50a89d50833b7b7a181e6d3120e84c3aec2a5c",
+    "code:orchestrator.py": "d1cf1f56e0c8cb428232337454b0962a87ab86009678a8bf5f3fa6ad4691286c",
+    "code:pyproject.toml": "81402a41575599942c51b52867ebc992477f10b6e07fcdffc77d0f2fb66c56a2",
+    "code:schemas/pipeline.py": "fc27d67107176b288919fa337f9556dbf2c5f0a7a00a7d6ce900ef9e5c80d014",
+    "code:schemas/versions.py": "e89d770ad7884136f44c5ff63368409be6d5d6dcb55a145642ca7645ffba6b6c",
+    "code:scripts/run_downstream.py": "c9dbf679c55fa855667c2f674d84c3e40105a2fffdc0bea11dde8c2c864e9550",
+    "code:studies/profiles.json": "f89a8e15231f6049ba94b6ca2936a227f50ed7fc6008b89fe26dd76969ac5e1c",
+    "code:studies/seat_riser_assembly.yaml": "a1bd2699d730cc49d236e24dea33b88f12d2a8d0d39655406343d479c0818444",
+    "code:studies/seat_riser_dfm.yaml": "3d74ffbbcb117c7e908517b5368ab3a333e20030adf5397613afde117b2472e1",
+    "code:studies/seat_riser_m10.yaml": "7da3159c3ebdf563e03e0b317fe02a9d3252b1cb3fc8a1ac3172eea96a3bdab9",
+    "code:studies/seat_riser_tolerancing.yaml": "d9cef636f404abf1df4f14d852d39561a59f0e28ae72a6f632bad33c14ec1f2f",
+    "code:uv.lock": "20dcb1be427aae31c31ac6e556460166e59b0297ada1e9ad7bc1f4c8742cd91f",
+    "code:workbench/assistant.py": "e86e7ef7a4f014dd3ac75dbffd4e039c426608763452ea8708a27d5e7558033b",
+    "code:workbench/basis_view.py": "fe9333badd5b7da43ecefadbe64c5925e5690ef9d6fe0b81b1f9164e5c80487c",
+    "code:workbench/downstream_view.py": "66aa0608ca3782926955cbc9591753daae72e5429d4c90082fb1b80e69eac2cd",
+    "code:workbench/full_refinement.py": "badcd05b7a490f571025f0b0f2b92f1850fbf0a2bf2748544ebe638b13bf9528",
+    "code:workbench/hotspot_diagnostics.py": "f0a50e239c51d4704aecd0ba2b13f79a80c39d4d66e8a65db74f35c75d08fe44",
+    "code:workbench/numerical_verification.py": "27c4e9d135ed375c56de122f65d581660f46dc19ec6f8a95927615fdf431f459",
+    "code:workbench/project_view.py": "dabfebf4749cf1a10b8242d817d8db93d688b31ef7e989bd6cd02ec0e2579a86",
+    "code:workbench/server.py": "e8c753c630a75a18ccd614b90888180de2d9a05471e96ae5ec16ccff7a742308",
+    "code:workbench/simulation_view.py": "cac37ae0cd95d598ba2a0774eac3b1d2d59d7076300daea750993f419bce6572",
+    "code:workbench/solve_queue.py": "9476b0d7679ea925931e461794fb36ba12f9efc6961f762df565e00cb6c97029",
+    "code:workbench/solver_exchange.py": "fd4cad0f5451b492d4371cb887293bc62d81f4350bf11f3546d50d9a4abdf677"
+  },
+  "dependencies": {},
+  "artifacts": {
+    "m11_downstream/cad/C7b_sloped_L_3p2.step": "f4073a75ab22c01399101ffa519125385b3b264444ae0912f5d57f72b0f5f350",
+    "m11_downstream/cad/C7b_sloped_L_3p2_features.json": "f17a19357aaff8153cfe1082db55bdfd1aad63ac4d07e70c80ea3be13147f915",
+    "m11_downstream/cad/C7b_sloped_L_3p2_metadata.json": "99293e4b6fdfbe5905ad18d6666b9c11684887d7697e875dc99c1ecdde4f38a8",
+    "m11_downstream/dfm_report.txt": "ce80516f42846225599521fe3d1151c6db788a98cd756836541fe1b16cd36144"
+  },
+  "narration": {
+    "source": "rules",
+    "text": "Forming rules: 19 pass; 0 fail. Flat pattern: uncalibrated range or unavailable. Open items: 5.",
+    "reason": "Local model narration is disabled.",
+    "checked": true,
+    "facts": [
+      "Forming rules: 19 pass; 0 fail.",
+      "Flat pattern: uncalibrated range or unavailable.",
+      "Open items: 5."
+    ]
+  },
+  "status": "REVIEW_REQUIRED",
+  "review_ready": false,
+  "concept_id": "C7b_sloped_L_3p2",
+  "dfm": {
+    "concept_id": "C7b_sloped_L_3p2",
+    "passed": true,
+    "violations": [],
+    "warnings": [
+      "SRB-INT-008: Draft locator centers and slot orientation need the vehicle mating drawing.",
+      "SRB-CST-001: CAD mass covers the bracket solid. Verify the assembled foot and four-foot set.",
+      "SRB-PKG-004 / SRB-ASM-003: Full vehicle keep-outs and axial tool access need an assembly check.",
+      "SRB-MFG-003: Bend relief and prototype bend tolerance need separate verification."
+    ],
+    "unevaluated_checks": [],
+    "metrics": {
+      "mass_g": 257.24,
+      "min_bend_radius_req_mm": 3.2,
+      "min_flange_req_mm": 12.8,
+      "min_hole_to_edge_req_mm": 6.4,
+      "min_hole_to_bend_req_mm": 11.2
+    }
+  },
+  "rules": [
+    {
+      "rule": "bend_radius",
+      "label": "Inside bend radius",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_bend",
+      "value_mm": 3.2,
+      "limit_mm": 3.2,
+      "checked": [
+        "floor_bend"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bend",
+      "bound": "at_least",
+      "margin_mm": 0.0
+    },
+    {
+      "rule": "bend_radius",
+      "label": "Inside bend radius",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "top_bend",
+      "value_mm": 3.2,
+      "limit_mm": 3.2,
+      "checked": [
+        "top_bend"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bend",
+      "bound": "at_least",
+      "margin_mm": 0.0
+    },
+    {
+      "rule": "hole_diameter",
+      "label": "Minimum hole diameter",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_mount_hole",
+      "value_mm": 11.0,
+      "limit_mm": 3.2,
+      "checked": [
+        "floor_mount_hole"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bolt_hole",
+      "bound": "at_least",
+      "margin_mm": 7.8
+    },
+    {
+      "rule": "hole_diameter",
+      "label": "Minimum hole diameter",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "track_mount_hole",
+      "value_mm": 10.5,
+      "limit_mm": 3.2,
+      "checked": [
+        "track_mount_hole"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bolt_hole",
+      "bound": "at_least",
+      "margin_mm": 7.3
+    },
+    {
+      "rule": "hole_diameter",
+      "label": "Minimum hole diameter",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "locating_hole_B",
+      "value_mm": 8.0,
+      "limit_mm": 3.2,
+      "checked": [
+        "locating_hole_B"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "locating_hole",
+      "bound": "at_least",
+      "margin_mm": 4.8
+    },
+    {
+      "rule": "hole_diameter",
+      "label": "Minimum hole diameter",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "locating_slot_C",
+      "value_mm": 8.0,
+      "limit_mm": 3.2,
+      "checked": [
+        "locating_slot_C"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "slot",
+      "bound": "at_least",
+      "margin_mm": 4.8
+    },
+    {
+      "rule": "flange_flat",
+      "label": "Minimum flange flat length",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_flange",
+      "value_mm": 55.2,
+      "limit_mm": 12.8,
+      "checked": [
+        "floor_flange"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "flange",
+      "bound": "at_least",
+      "margin_mm": 42.4
+    },
+    {
+      "rule": "flange_flat",
+      "label": "Minimum flange flat length",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "top_flange",
+      "value_mm": 39.2,
+      "limit_mm": 12.8,
+      "checked": [
+        "top_flange"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "flange",
+      "bound": "at_least",
+      "margin_mm": 26.4
+    },
+    {
+      "rule": "hole_to_edge",
+      "label": "Hole-to-edge distance",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_mount_hole",
+      "value_mm": 13.8,
+      "limit_mm": 6.4,
+      "checked": [
+        "floor_mount_hole"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bolt_hole",
+      "bound": "at_least",
+      "margin_mm": 7.4
+    },
+    {
+      "rule": "hole_to_edge",
+      "label": "Hole-to-edge distance",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "track_mount_hole",
+      "value_mm": 14.05,
+      "limit_mm": 6.4,
+      "checked": [
+        "track_mount_hole"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bolt_hole",
+      "bound": "at_least",
+      "margin_mm": 7.65
+    },
+    {
+      "rule": "hole_to_edge",
+      "label": "Hole-to-edge distance",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "locating_hole_B",
+      "value_mm": 6.6,
+      "limit_mm": 6.4,
+      "checked": [
+        "locating_hole_B"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "locating_hole",
+      "bound": "at_least",
+      "margin_mm": 0.2
+    },
+    {
+      "rule": "hole_to_edge",
+      "label": "Hole-to-edge distance",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "locating_slot_C",
+      "value_mm": 6.6,
+      "limit_mm": 6.4,
+      "checked": [
+        "locating_slot_C"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "slot",
+      "bound": "at_least",
+      "margin_mm": 0.2
+    },
+    {
+      "rule": "hole_to_bend",
+      "label": "Hole-to-bend distance",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_mount_hole",
+      "value_mm": 11.2,
+      "limit_mm": 11.2,
+      "checked": [
+        "floor_mount_hole"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bolt_hole",
+      "bound": "at_least",
+      "margin_mm": 0.0
+    },
+    {
+      "rule": "hole_to_bend",
+      "label": "Hole-to-bend distance",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "track_mount_hole",
+      "value_mm": 11.45,
+      "limit_mm": 11.2,
+      "checked": [
+        "track_mount_hole"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bolt_hole",
+      "bound": "at_least",
+      "margin_mm": 0.25
+    },
+    {
+      "rule": "hole_to_bend",
+      "label": "Hole-to-bend distance",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "locating_hole_B",
+      "value_mm": 33.2,
+      "limit_mm": 11.2,
+      "checked": [
+        "locating_hole_B"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "locating_hole",
+      "bound": "at_least",
+      "margin_mm": 22.0
+    },
+    {
+      "rule": "hole_to_bend",
+      "label": "Hole-to-bend distance",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "locating_slot_C",
+      "value_mm": 36.2,
+      "limit_mm": 11.2,
+      "checked": [
+        "locating_slot_C"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "slot",
+      "bound": "at_least",
+      "margin_mm": 25.0
+    },
+    {
+      "rule": "tool_access",
+      "label": "Tool access clearance",
+      "status": "PASS",
+      "requirement": "KOZ-07 / SRB-ASM-003",
+      "feature": "floor_mount_hole",
+      "value_mm": 16.1,
+      "limit_mm": 16.0,
+      "checked": [
+        "floor_mount_hole"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bolt_hole",
+      "bound": "at_least",
+      "margin_mm": 0.1
+    },
+    {
+      "rule": "tool_access",
+      "label": "Tool access clearance",
+      "status": "PASS",
+      "requirement": "KOZ-07 / SRB-ASM-003",
+      "feature": "track_mount_hole",
+      "value_mm": 16.1,
+      "limit_mm": 16.0,
+      "checked": [
+        "track_mount_hole"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bolt_hole",
+      "bound": "at_least",
+      "margin_mm": 0.1
+    },
+    {
+      "rule": "weld_nut_to_edge",
+      "label": "Weld nut to edge distance",
+      "status": "PASS",
+      "requirement": "SRB-MFG-006",
+      "feature": "track_mount_hole",
+      "value_mm": 9.485,
+      "limit_mm": 3.0,
+      "checked": [
+        "track_mount_hole"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bolt_hole",
+      "bound": "at_least",
+      "margin_mm": 6.485
+    }
+  ],
+  "rule_summary": {
+    "PASS": 19,
+    "FAIL": 0,
+    "NOT_EVALUATED": 0
+  },
+  "tightest_rules": [
+    {
+      "rule": "bend_radius",
+      "label": "Inside bend radius",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_bend",
+      "value_mm": 3.2,
+      "limit_mm": 3.2,
+      "checked": [
+        "floor_bend"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bend",
+      "bound": "at_least",
+      "margin_mm": 0.0
+    },
+    {
+      "rule": "bend_radius",
+      "label": "Inside bend radius",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "top_bend",
+      "value_mm": 3.2,
+      "limit_mm": 3.2,
+      "checked": [
+        "top_bend"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bend",
+      "bound": "at_least",
+      "margin_mm": 0.0
+    },
+    {
+      "rule": "hole_to_bend",
+      "label": "Hole-to-bend distance",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_mount_hole",
+      "value_mm": 11.2,
+      "limit_mm": 11.2,
+      "checked": [
+        "floor_mount_hole"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bolt_hole",
+      "bound": "at_least",
+      "margin_mm": 0.0
+    },
+    {
+      "rule": "tool_access",
+      "label": "Tool access clearance",
+      "status": "PASS",
+      "requirement": "KOZ-07 / SRB-ASM-003",
+      "feature": "floor_mount_hole",
+      "value_mm": 16.1,
+      "limit_mm": 16.0,
+      "checked": [
+        "floor_mount_hole"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bolt_hole",
+      "bound": "at_least",
+      "margin_mm": 0.1
+    },
+    {
+      "rule": "tool_access",
+      "label": "Tool access clearance",
+      "status": "PASS",
+      "requirement": "KOZ-07 / SRB-ASM-003",
+      "feature": "track_mount_hole",
+      "value_mm": 16.1,
+      "limit_mm": 16.0,
+      "checked": [
+        "track_mount_hole"
+      ],
+      "not_checked": {},
+      "message": null,
+      "kind": "bolt_hole",
+      "bound": "at_least",
+      "margin_mm": 0.1
+    }
+  ],
+  "proposed_fixes": [],
+  "parameter_fix_search": {
+    "status": "DISABLED",
+    "proposals": [],
+    "trials": [],
+    "evaluations": 0
+  },
+  "flat": null,
+  "flat_range": [],
+  "stock_checks": [],
+  "bend_allowances": [],
+  "open_items": [
+    "This solid template has no validated sheet feature tree. A production flat pattern cannot be derived from its projection.",
+    "Stocked sheet dimensions are missing.",
+    "Shop capability and K-factor source reference is missing.",
+    "Calculated springback is a provisional strip estimate; a reviewed model/material and shop bend-trial reference is required.",
+    "Formability, reliefs and any rib/emboss draw-in require a reviewed process reference."
+  ],
+  "corrected_parameters": {
+    "concept_id": "C7b_sloped_L_3p2",
+    "template_name": "gusseted_L_sloped",
+    "foot_position": "rear_inboard",
+    "thickness_mm": 3.2,
+    "height_mm": 55.0,
+    "base_length_mm": 104.0,
+    "base_width_mm": 38.6,
+    "top_flange_length_mm": 44.0,
+    "side_flange_height_mm": 45.0,
+    "side_flange_end_height_mm": 12.0,
+    "inside_bend_radius_mm": 3.2,
+    "bolt_from_web_mm": 21.5,
+    "locator_from_web_mm": 42.0,
+    "locator_offset_mm": 8.7,
+    "locator_slot_x_offset_mm": 4.0,
+    "floor_hole_dia_mm": 11.0,
+    "track_hole_dia_mm": 10.5
+  }
+}

@@ -1,0 +1,1308 @@
+[DOCUMENT]
+TITLE: SRB-REQ-001 - Design Verification Plan & RTM v1
+
+[SECTION]
+TITLE: Verification Activities & Requirement Links
+
+[REQUIREMENT]
+UID: DVP-04-WORK
+TITLE: Working load and unloading (SRB-PER-001)
+STATEMENT: >>>
+Type: CAE (linear_static) | Covers: SRB-PER-001
+Acceptance: Max von Mises < 355 MPa (no yield); residual set <= 0.1 mm
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-PER-001
+
+[REQUIREMENT]
+UID: DVP-04-STIFF-Z
+TITLE: Vertical stiffness check (SRB-PER-005)
+STATEMENT: >>>
+Type: CAE (linear_static) | Covers: SRB-PER-005
+Acceptance: Vertical stiffness Fz / dz >= 5.0 kN/mm
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-PER-005
+
+[REQUIREMENT]
+UID: DVP-04-STIFF-X
+TITLE: Fore-aft stiffness check (SRB-PER-005)
+STATEMENT: >>>
+Type: CAE (linear_static) | Covers: SRB-PER-005
+Acceptance: Fore-aft stiffness Fx / dx >= 2.0 kN/mm
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-PER-005
+
+[REQUIREMENT]
+UID: DVP-05-LC1
+TITLE: LC1 frontal pulse equivalent — single-foot static sizing
+STATEMENT: >>>
+Type: CAE (nonlinear_static) | Covers: SRB-REG-001, SRB-SAF-001, SRB-SAF-002, SRB-SAF-008, SRB-SAF-009
+Acceptance: No fracture; permanent track-face displacement <= 5.0 mm
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-REG-001
+- TYPE: Parent
+  VALUE: SRB-SAF-001
+- TYPE: Parent
+  VALUE: SRB-SAF-002
+- TYPE: Parent
+  VALUE: SRB-SAF-008
+- TYPE: Parent
+  VALUE: SRB-SAF-009
+
+[REQUIREMENT]
+UID: DVP-05-LC2
+TITLE: LC2 rear pulse equivalent — single-foot static sizing
+STATEMENT: >>>
+Type: CAE (nonlinear_static) | Covers: SRB-REG-001, SRB-SAF-001, SRB-SAF-002, SRB-SAF-008
+Acceptance: No fracture; no anchorage separation
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-REG-001
+- TYPE: Parent
+  VALUE: SRB-SAF-001
+- TYPE: Parent
+  VALUE: SRB-SAF-002
+- TYPE: Parent
+  VALUE: SRB-SAF-008
+
+[REQUIREMENT]
+UID: DVP-05-LC4
+TITLE: LC4 belt share — single-foot static sizing
+STATEMENT: >>>
+Type: CAE (nonlinear_static) | Covers: SRB-REG-002, SRB-SAF-001, SRB-SAF-002, SRB-SAF-003, SRB-SAF-005, SRB-SAF-007
+Acceptance: Bracket capacity >= 1.2x specified load; no fracture or joint failure (requires validated nonlinear material and joint model).
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-REG-002
+- TYPE: Parent
+  VALUE: SRB-SAF-001
+- TYPE: Parent
+  VALUE: SRB-SAF-002
+- TYPE: Parent
+  VALUE: SRB-SAF-003
+- TYPE: Parent
+  VALUE: SRB-SAF-005
+- TYPE: Parent
+  VALUE: SRB-SAF-007
+
+[REQUIREMENT]
+UID: DVP-05-LC7
+TITLE: RFQ 30 g dynamic envelope (1.5x LC1 proxy)
+STATEMENT: >>>
+Type: CAE (nonlinear_static) | Covers: SRB-SAF-001, SRB-SAF-002, SRB-SAF-006
+Acceptance: Zero structural fracture
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-SAF-001
+- TYPE: Parent
+  VALUE: SRB-SAF-002
+- TYPE: Parent
+  VALUE: SRB-SAF-006
+
+[REQUIREMENT]
+UID: DVP-06-MODAL
+TITLE: Single-foot lumped-mass modal screen (SRB-PER-006)
+STATEMENT: >>>
+Type: CAE (modal) | Covers: SRB-PER-006
+Acceptance: Screen the first single-foot mode against 20.0 Hz. Verify both installed seat-system directional modes separately in DVP-06-SEAT.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-PER-006
+
+[REQUIREMENT]
+UID: DVP-05-LC3
+TITLE: Seat-back moment (IS 15546 cl. 5.2) (physical/system-level verification)
+STATEMENT: >>>
+Type: PHYSICAL_TEST (rig_test) | Covers: SRB-SAF-001, SRB-SAF-002, SRB-SAF-006
+Acceptance: Apply 530.0 N·m rearward_about_R_point at the seat R-point with no failure. Confirm fixture, positions and procedure with the test agency.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-SAF-001
+- TYPE: Parent
+  VALUE: SRB-SAF-002
+- TYPE: Parent
+  VALUE: SRB-SAF-006
+
+[REQUIREMENT]
+UID: DVP-09-WELDNUT
+TITLE: Weld-nut push-out and torque-out destructive test
+STATEMENT: >>>
+Type: PHYSICAL_TEST (rig_test) | Covers: SRB-INT-004, SRB-INT-005, SRB-MFG-006
+Acceptance: Nut proof load >= bolt minimum ultimate tensile load or bolt breaks before nut thread strip. All projections fused and push-out/torque-out meet OEM limits, pending OEM specification.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-INT-004
+- TYPE: Parent
+  VALUE: SRB-INT-005
+- TYPE: Parent
+  VALUE: SRB-MFG-006
+
+[REQUIREMENT]
+UID: DVP-10-CMM
+TITLE: First-article dimensional inspection (CMM / 3D scan)
+STATEMENT: >>>
+Type: PHYSICAL_TEST (rig_test) | Covers: SRB-INT-008, SRB-INT-009, SRB-INT-010, SRB-INT-011, SRB-QUA-009
+Acceptance: Datum A flatness <= 0.3 mm, weld-nut axis within 1 degree, hole position within diameter 0.5 mm, and coplanarity <= 1.0 mm on four mounted feet. Verify locator sizes and drawing tolerances.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-INT-008
+- TYPE: Parent
+  VALUE: SRB-INT-009
+- TYPE: Parent
+  VALUE: SRB-INT-010
+- TYPE: Parent
+  VALUE: SRB-INT-011
+- TYPE: Parent
+  VALUE: SRB-QUA-009
+
+[REQUIREMENT]
+UID: DVP-11-UTM-RIG
+TITLE: Static working-load, misuse and stiffness rig test
+STATEMENT: >>>
+Type: PHYSICAL_TEST (rig_test) | Covers: SRB-PER-001, SRB-PER-004, SRB-PER-005
+Acceptance: Apply 250 N down per foot and verify residual set <= 0.1 mm after unloading. Apply 1500 N down at cushion front and 600 N rearward at seat-back top with a representative seat setup and verify residual set <= 1 mm. Verify vertical/fore-aft stiffness >= 5/2 kN/mm.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-PER-001
+- TYPE: Parent
+  VALUE: SRB-PER-004
+- TYPE: Parent
+  VALUE: SRB-PER-005
+
+[REQUIREMENT]
+UID: DVP-12-FATIGUE
+TITLE: 100,000-cycle fatigue rig test + NDT crack check
+STATEMENT: >>>
+Type: PHYSICAL_TEST (rig_test) | Covers: SRB-PER-002, SRB-PER-003
+Acceptance: Apply vertical [0.0, 500.0] N and fore-aft [-250.0, 250.0] N in phase for 100000 cycles. No detected crack with NDT capable of detecting a 0.5 mm surface crack. Retain >= 80% installation torque.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-PER-002
+- TYPE: Parent
+  VALUE: SRB-PER-003
+
+[REQUIREMENT]
+UID: DVP-M18-CORRELATION
+TITLE: Prototype bracket static strength and CAE correlation
+STATEMENT: >>>
+Type: PHYSICAL_TEST (rig_test) | Covers: SRB-SAF-003, SRB-SAF-007
+Acceptance: Agree rig load vector, sample count and correlation tolerances with the lab before testing. Record load–displacement, strain and observed failure mode against the matching fixture CAE model.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-SAF-003
+- TYPE: Parent
+  VALUE: SRB-SAF-007
+
+[REQUIREMENT]
+UID: DVP-01-DFM
+TITLE: Sheet metal and strip layout review
+STATEMENT: >>>
+Type: DESIGN_REVIEW | Evidence: PLANNED | Samples: To be confirmed if applicable
+Covers: SRB-MFG-003, SRB-MFG-004, SRB-MFG-005, SRB-CST-004
+Acceptance: Check every sheet metal rule including bend relief and prototype bend tolerance, or record toolmaker deviations. Review draw direction, strip feasibility, grain and springback. Confirm nesting utilisation >= 65%.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-MFG-003
+- TYPE: Parent
+  VALUE: SRB-MFG-004
+- TYPE: Parent
+  VALUE: SRB-MFG-005
+- TYPE: Parent
+  VALUE: SRB-CST-004
+
+[REQUIREMENT]
+UID: DVP-02-DMU
+TITLE: Vehicle packaging and datum review
+STATEMENT: >>>
+Type: SYSTEM_ANALYSIS | Evidence: PLANNED | Samples: To be confirmed if applicable
+Covers: SRB-PKG-001, SRB-PKG-002, SRB-PKG-003, SRB-PKG-004, SRB-PKG-005, SRB-PKG-008, SRB-INT-012
+Acceptance: Verify front and rear envelope, KOZ-01 to KOZ-10 across full travel, trim clearance >= 6 mm, SgRP within +/-2 mm in X and Z and cushion pitch within +/-0.5 degrees. Confirm OEM coordinates, datum scheme, and floor contact pads.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-PKG-001
+- TYPE: Parent
+  VALUE: SRB-PKG-002
+- TYPE: Parent
+  VALUE: SRB-PKG-003
+- TYPE: Parent
+  VALUE: SRB-PKG-004
+- TYPE: Parent
+  VALUE: SRB-PKG-005
+- TYPE: Parent
+  VALUE: SRB-PKG-008
+- TYPE: Parent
+  VALUE: SRB-INT-012
+
+[REQUIREMENT]
+UID: DVP-03-SPLIT
+TITLE: Seat system load split and applicability
+STATEMENT: >>>
+Type: SYSTEM_ANALYSIS | Evidence: PLANNED | Samples: To be confirmed if applicable
+Covers: SRB-SAF-001, SRB-SAF-003, SRB-REG-007
+Acceptance: Record four-foot forces and moments at both critical fore-aft positions for LC1-LC7 using seat-system evidence. Confirm LC4 belt geometry, buckle load share and applicable seat inertia. Resolve standard-specific setup with the OEM/test agency.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-SAF-001
+- TYPE: Parent
+  VALUE: SRB-SAF-003
+- TYPE: Parent
+  VALUE: SRB-REG-007
+
+[REQUIREMENT]
+UID: DVP-04-SYSTEM
+TITLE: Seat system strength and misuse analysis
+STATEMENT: >>>
+Type: SYSTEM_ANALYSIS | Evidence: PLANNED | Samples: To be confirmed if applicable
+Covers: SRB-PER-004, SRB-SAF-002, SRB-SAF-007
+Acceptance: Resolve seat-back LC3 and both A14 misuse actuator loads to the track and floor. Misuse residual set <= 1 mm after unloading. For strength use minimum tolerance thickness, minimum yield and adverse position, and demonstrate capacity >= 1.2 times governing load.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-PER-004
+- TYPE: Parent
+  VALUE: SRB-SAF-002
+- TYPE: Parent
+  VALUE: SRB-SAF-007
+
+[REQUIREMENT]
+UID: DVP-05-SYSTEM
+TITLE: Crash failure and joint capacity analysis
+STATEMENT: >>>
+Type: SYSTEM_ANALYSIS | Evidence: PLANNED | Samples: To be confirmed if applicable
+Covers: SRB-SAF-002, SRB-SAF-005, SRB-SAF-006, SRB-SAF-007
+Acceptance: With validated coupon, fracture, joint and fixture data, verify no fracture or detachment in LC1-LC4 and LC7. Demonstrate bracket-first yield and joint capacity >= 1.3 times bracket collapse. Record LC7 pulse, crack and fragment evidence.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-SAF-002
+- TYPE: Parent
+  VALUE: SRB-SAF-005
+- TYPE: Parent
+  VALUE: SRB-SAF-006
+- TYPE: Parent
+  VALUE: SRB-SAF-007
+
+[REQUIREMENT]
+UID: DVP-06-SEAT
+TITLE: Installed-seat modes
+STATEMENT: >>>
+Type: SYSTEM_TEST | Evidence: PLANNED | Samples: 1 seat
+Covers: SRB-PER-006
+Acceptance: Identify the first lateral and fore-aft seat-system modes separately, each >= 20 Hz, using seat-on-brackets analysis and impact-hammer correlation.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-PER-006
+
+[REQUIREMENT]
+UID: DVP-07-FATIGUE-ANALYSIS
+TITLE: Fatigue life analysis
+STATEMENT: >>>
+Type: SYSTEM_ANALYSIS | Evidence: PLANNED | Samples: To be confirmed if applicable
+Covers: SRB-PER-002
+Acceptance: Use the in-phase A13 spectrum and approved fatigue data and margin. Show predicted life >= 100,000 cycles with the agreed margin.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-PER-002
+
+[REQUIREMENT]
+UID: DVP-08-COUPONS
+TITLE: Material and weldability coupons
+STATEMENT: >>>
+Type: EXTERNAL_TEST | Evidence: PLANNED | Samples: 3 per rolling direction
+Covers: SRB-MAT-002, SRB-MAT-003, SRB-MAT-004, SRB-MAT-005
+Acceptance: Confirm >= 355 MPa yield, obtain true stress-strain to failure, check 1t bendability in both rolling directions and pierced-edge integrity, and qualify chemistry against the projection weld process.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-MAT-002
+- TYPE: Parent
+  VALUE: SRB-MAT-003
+- TYPE: Parent
+  VALUE: SRB-MAT-004
+- TYPE: Parent
+  VALUE: SRB-MAT-005
+
+[REQUIREMENT]
+UID: DVP-10-DRAWING
+TITLE: Interface and first-article inspection
+STATEMENT: >>>
+Type: INSPECTION | Evidence: PLANNED | Samples: 5 per part number for dimensional layout
+Covers: SRB-INT-001, SRB-INT-002, SRB-INT-003, SRB-INT-007, SRB-INT-008, SRB-INT-009, SRB-INT-010, SRB-INT-011, SRB-MAT-001, SRB-MAT-008, SRB-CST-001, SRB-PKG-006, SRB-PKG-007, SRB-QUA-003, SRB-QUA-009
+Acceptance: Verify four mount points and fastener drawing, floor holes Ø11 mm, Ø8 mm locator and 8 x 10 mm slot, drawing GD&T, edge burr <= 0.1t and corner radius >= 0.5 mm. Check material grade and thickness, special characteristics, and mass <= 300 g per foot and <= 1.2 kg per set.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-INT-001
+- TYPE: Parent
+  VALUE: SRB-INT-002
+- TYPE: Parent
+  VALUE: SRB-INT-003
+- TYPE: Parent
+  VALUE: SRB-INT-007
+- TYPE: Parent
+  VALUE: SRB-INT-008
+- TYPE: Parent
+  VALUE: SRB-INT-009
+- TYPE: Parent
+  VALUE: SRB-INT-010
+- TYPE: Parent
+  VALUE: SRB-INT-011
+- TYPE: Parent
+  VALUE: SRB-MAT-001
+- TYPE: Parent
+  VALUE: SRB-MAT-008
+- TYPE: Parent
+  VALUE: SRB-CST-001
+- TYPE: Parent
+  VALUE: SRB-PKG-006
+- TYPE: Parent
+  VALUE: SRB-PKG-007
+- TYPE: Parent
+  VALUE: SRB-QUA-003
+- TYPE: Parent
+  VALUE: SRB-QUA-009
+
+[REQUIREMENT]
+UID: DVP-11-JOINT
+TITLE: Installed fastener joint verification
+STATEMENT: >>>
+Type: SYSTEM_TEST | Evidence: PLANNED | Samples: To be confirmed if applicable
+Covers: SRB-INT-006
+Acceptance: Confirm 50 +/-5 N m via joint calculation and test. Verify no slip under working or misuse loads and engagement at least the nut height.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-INT-006
+
+[REQUIREMENT]
+UID: DVP-13-SLED
+TITLE: IS 15546 seat anchorage sled tests
+STATEMENT: >>>
+Type: SYSTEM_TEST | Evidence: PLANNED | Samples: Per notified agency
+Covers: SRB-REG-001, SRB-REG-005, SRB-SAF-001, SRB-SAF-002, SRB-SAF-006, SRB-SAF-008, SRB-SAF-009
+Acceptance: Forward and rearward 20 g / 30 ms at both critical positions. No fracture, anchorage failure, lock release or occupant-space fragments; LC1 permanent track-face displacement <= 5 mm.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-REG-001
+- TYPE: Parent
+  VALUE: SRB-REG-005
+- TYPE: Parent
+  VALUE: SRB-SAF-001
+- TYPE: Parent
+  VALUE: SRB-SAF-002
+- TYPE: Parent
+  VALUE: SRB-SAF-006
+- TYPE: Parent
+  VALUE: SRB-SAF-008
+- TYPE: Parent
+  VALUE: SRB-SAF-009
+
+[REQUIREMENT]
+UID: DVP-14-PULL
+TITLE: IS 15139 simultaneous belt pull
+STATEMENT: >>>
+Type: SYSTEM_TEST | Evidence: PLANNED | Samples: Per notified agency
+Covers: SRB-REG-002, SRB-REG-005, SRB-REG-007, SRB-SAF-001, SRB-SAF-002, SRB-SAF-003, SRB-SAF-006
+Acceptance: Simultaneous 13.5 kN torso and 13.5 kN lap inputs plus applicable seat inertia. Hold for agency-confirmed duration with no anchorage failure or fracture. Confirm current amendment and seat positions.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-REG-002
+- TYPE: Parent
+  VALUE: SRB-REG-005
+- TYPE: Parent
+  VALUE: SRB-REG-007
+- TYPE: Parent
+  VALUE: SRB-SAF-001
+- TYPE: Parent
+  VALUE: SRB-SAF-002
+- TYPE: Parent
+  VALUE: SRB-SAF-003
+- TYPE: Parent
+  VALUE: SRB-SAF-006
+
+[REQUIREMENT]
+UID: DVP-15-TYPE
+TITLE: Vehicle crash type approval
+STATEMENT: >>>
+Type: SYSTEM_TEST | Evidence: PLANNED | Samples: Per OEM and notified agency
+Covers: SRB-REG-003, SRB-REG-005, SRB-REG-007, SRB-SAF-001, SRB-SAF-006
+Acceptance: Verify no floor or track separation or occupant-space fragments in the applicable offset frontal and lateral vehicle tests.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-REG-003
+- TYPE: Parent
+  VALUE: SRB-REG-005
+- TYPE: Parent
+  VALUE: SRB-REG-007
+- TYPE: Parent
+  VALUE: SRB-SAF-001
+- TYPE: Parent
+  VALUE: SRB-SAF-006
+
+[REQUIREMENT]
+UID: DVP-15-ROBUST
+TITLE: Bharat NCAP severity retention
+STATEMENT: >>>
+Type: SYSTEM_ANALYSIS | Evidence: PLANNED | Samples: To be confirmed if applicable
+Covers: SRB-SAF-001, SRB-SAF-004, SRB-SAF-006
+Acceptance: Check retention in vehicle CAE at the specified offset frontal and lateral robustness severity; record no foot separation and review occupant-space fragment risk.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-SAF-001
+- TYPE: Parent
+  VALUE: SRB-SAF-004
+- TYPE: Parent
+  VALUE: SRB-SAF-006
+
+[REQUIREMENT]
+UID: DVP-16-CORROSION
+TITLE: Salt spray and cyclic corrosion
+STATEMENT: >>>
+Type: EXTERNAL_TEST | Evidence: PLANNED | Samples: 3
+Covers: SRB-ENV-002, SRB-ENV-003
+Acceptance: After 480 h salt spray, no red rust on significant surfaces and scribe creep <= 2 mm. Agree cyclic procedure and cycle count with OEM.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-ENV-002
+- TYPE: Parent
+  VALUE: SRB-ENV-003
+
+[REQUIREMENT]
+UID: DVP-17-COATING
+TITLE: Coating, climate and thread verification
+STATEMENT: >>>
+Type: EXTERNAL_TEST | Evidence: PLANNED | Samples: Per lot for coating/thread checks
+Covers: SRB-ENV-001, SRB-ENV-004, SRB-ENV-005, SRB-ENV-006, SRB-QUA-003
+Acceptance: Verify >= 15 µm e-coat coverage over phosphate, adhesion ISO 2409 class 0 or 1 before and after humidity, and at least three hand turns after thread masking or chasing and gauging. Check strength and adhesion across -30 to +85 °C and after 240 h at 40 °C and 95% RH.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-ENV-001
+- TYPE: Parent
+  VALUE: SRB-ENV-004
+- TYPE: Parent
+  VALUE: SRB-ENV-005
+- TYPE: Parent
+  VALUE: SRB-ENV-006
+- TYPE: Parent
+  VALUE: SRB-QUA-003
+
+[REQUIREMENT]
+UID: DVP-18-FITUP
+TITLE: Vehicle fit-up, service and track operation
+STATEMENT: >>>
+Type: SYSTEM_TEST | Evidence: PLANNED | Samples: 1 vehicle set
+Covers: SRB-ASM-001, SRB-ASM-002, SRB-ASM-003, SRB-ASM-004, SRB-ASM-005, SRB-PKG-004, SRB-PKG-005, SRB-PKG-006, SRB-PKG-007, SRB-PER-007, SRB-PER-008
+Acceptance: Verify correct orientation only; clear straight nutrunner approach with Ø32 x 100 mm envelope and torque access. Check trim, harness, reachable edges, seat service, one-hand handling, squeak/rattle and track effort within 10% of free-track effort.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-ASM-001
+- TYPE: Parent
+  VALUE: SRB-ASM-002
+- TYPE: Parent
+  VALUE: SRB-ASM-003
+- TYPE: Parent
+  VALUE: SRB-ASM-004
+- TYPE: Parent
+  VALUE: SRB-ASM-005
+- TYPE: Parent
+  VALUE: SRB-PKG-004
+- TYPE: Parent
+  VALUE: SRB-PKG-005
+- TYPE: Parent
+  VALUE: SRB-PKG-006
+- TYPE: Parent
+  VALUE: SRB-PKG-007
+- TYPE: Parent
+  VALUE: SRB-PER-007
+- TYPE: Parent
+  VALUE: SRB-PER-008
+
+[REQUIREMENT]
+UID: DVP-19-REG
+TITLE: Regulatory applicability review
+STATEMENT: >>>
+Type: DOCUMENT_REVIEW | Evidence: PLANNED | Samples: To be confirmed if applicable
+Covers: SRB-REG-004, SRB-REG-005, SRB-REG-006, SRB-REG-007, SRB-REG-008
+Acceptance: Record the controlled editions, confirmed applicability and agency route for each cited standard, AIS-201 timing, COP applicability and exclusion of FIA requirements.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-REG-004
+- TYPE: Parent
+  VALUE: SRB-REG-005
+- TYPE: Parent
+  VALUE: SRB-REG-006
+- TYPE: Parent
+  VALUE: SRB-REG-007
+- TYPE: Parent
+  VALUE: SRB-REG-008
+
+[REQUIREMENT]
+UID: DVP-19-SUPPLY
+TITLE: Material and substance release records
+STATEMENT: >>>
+Type: DOCUMENT_REVIEW | Evidence: PLANNED | Samples: To be confirmed if applicable
+Covers: SRB-MAT-006, SRB-MAT-007, SRB-MAT-009, SRB-ENV-007, SRB-ENV-008, SRB-SUS-001, SRB-SUS-002, SRB-SUS-003
+Acceptance: Review 3.1 mill certificate, BIS evidence where applicable, grade/change approvals, fastener coating evidence and substance declarations. Review IMDS and recyclability.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-MAT-006
+- TYPE: Parent
+  VALUE: SRB-MAT-007
+- TYPE: Parent
+  VALUE: SRB-MAT-009
+- TYPE: Parent
+  VALUE: SRB-ENV-007
+- TYPE: Parent
+  VALUE: SRB-ENV-008
+- TYPE: Parent
+  VALUE: SRB-SUS-001
+- TYPE: Parent
+  VALUE: SRB-SUS-002
+- TYPE: Parent
+  VALUE: SRB-SUS-003
+
+[REQUIREMENT]
+UID: DVP-19-PROCESS
+TITLE: Process and quality release evidence
+STATEMENT: >>>
+Type: DOCUMENT_REVIEW | Evidence: PLANNED | Samples: To be confirmed if applicable
+Covers: SRB-MFG-001, SRB-MFG-002, SRB-MFG-006, SRB-MFG-007, SRB-MFG-008, SRB-MFG-009, SRB-QUA-001, SRB-QUA-002, SRB-QUA-003, SRB-QUA-004, SRB-QUA-005, SRB-QUA-006, SRB-QUA-007, SRB-QUA-008, SRB-QUA-009, SRB-QUA-010, SRB-QUA-011, SRB-QUA-012, SRB-ASM-006, SRB-REG-006
+Acceptance: Review production and prototype routes, weld schedules and sampling, cleanliness, marking, burr orientation and transport packaging. Review APQP/PPAP, MSA, capability results (Ppk >= 1.67, Cpk >= 1.33 unless OEM directs), process controls, lot records, requalification, change approval, drawing and STEP AP242 with PMI. Review DVP evidence by requirement.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: SRB-MFG-001
+- TYPE: Parent
+  VALUE: SRB-MFG-002
+- TYPE: Parent
+  VALUE: SRB-MFG-006
+- TYPE: Parent
+  VALUE: SRB-MFG-007
+- TYPE: Parent
+  VALUE: SRB-MFG-008
+- TYPE: Parent
+  VALUE: SRB-MFG-009
+- TYPE: Parent
+  VALUE: SRB-QUA-001
+- TYPE: Parent
+  VALUE: SRB-QUA-002
+- TYPE: Parent
+  VALUE: SRB-QUA-003
+- TYPE: Parent
+  VALUE: SRB-QUA-004
+- TYPE: Parent
+  VALUE: SRB-QUA-005
+- TYPE: Parent
+  VALUE: SRB-QUA-006
+- TYPE: Parent
+  VALUE: SRB-QUA-007
+- TYPE: Parent
+  VALUE: SRB-QUA-008
+- TYPE: Parent
+  VALUE: SRB-QUA-009
+- TYPE: Parent
+  VALUE: SRB-QUA-010
+- TYPE: Parent
+  VALUE: SRB-QUA-011
+- TYPE: Parent
+  VALUE: SRB-QUA-012
+- TYPE: Parent
+  VALUE: SRB-ASM-006
+- TYPE: Parent
+  VALUE: SRB-REG-006
+
+[/SECTION]
+
+[SECTION]
+TITLE: Source requirements and planned evidence
+
+[REQUIREMENT]
+UID: SRB-ASM-001
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 13. Priority: M.
+Planned verification: DVP-18-FITUP
+<<<
+
+[REQUIREMENT]
+UID: SRB-ASM-002
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 13. Priority: M.
+Planned verification: DVP-18-FITUP
+<<<
+
+[REQUIREMENT]
+UID: SRB-ASM-003
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 13. Priority: M.
+Planned verification: DVP-18-FITUP
+<<<
+
+[REQUIREMENT]
+UID: SRB-ASM-004
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 13. Priority: S.
+Planned verification: DVP-18-FITUP
+<<<
+
+[REQUIREMENT]
+UID: SRB-ASM-005
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 13. Priority: S.
+Planned verification: DVP-18-FITUP
+<<<
+
+[REQUIREMENT]
+UID: SRB-ASM-006
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 13. Priority: S.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-CST-001
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 14. Priority: M.
+Planned verification: DVP-10-DRAWING
+<<<
+
+[REQUIREMENT]
+UID: SRB-CST-004
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 14. Priority: S.
+Planned verification: DVP-01-DFM
+<<<
+
+[REQUIREMENT]
+UID: SRB-ENV-001
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 8. Priority: M.
+Planned verification: DVP-17-COATING
+<<<
+
+[REQUIREMENT]
+UID: SRB-ENV-002
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 8. Priority: M.
+Planned verification: DVP-16-CORROSION
+<<<
+
+[REQUIREMENT]
+UID: SRB-ENV-003
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 8. Priority: S.
+Planned verification: DVP-16-CORROSION
+<<<
+
+[REQUIREMENT]
+UID: SRB-ENV-004
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 8. Priority: M.
+Planned verification: DVP-17-COATING
+<<<
+
+[REQUIREMENT]
+UID: SRB-ENV-005
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 8. Priority: M.
+Planned verification: DVP-17-COATING
+<<<
+
+[REQUIREMENT]
+UID: SRB-ENV-006
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 8. Priority: S.
+Planned verification: DVP-17-COATING
+<<<
+
+[REQUIREMENT]
+UID: SRB-ENV-007
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 8. Priority: M.
+Planned verification: DVP-19-SUPPLY
+<<<
+
+[REQUIREMENT]
+UID: SRB-ENV-008
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 8. Priority: M.
+Planned verification: DVP-19-SUPPLY
+<<<
+
+[REQUIREMENT]
+UID: SRB-INT-001
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 10. Priority: M.
+Planned verification: DVP-10-DRAWING
+<<<
+
+[REQUIREMENT]
+UID: SRB-INT-002
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 10. Priority: M.
+Planned verification: DVP-10-DRAWING
+<<<
+
+[REQUIREMENT]
+UID: SRB-INT-003
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 10. Priority: M.
+Planned verification: DVP-10-DRAWING
+<<<
+
+[REQUIREMENT]
+UID: SRB-INT-004
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 10. Priority: M.
+Planned verification: DVP-09-WELDNUT
+<<<
+
+[REQUIREMENT]
+UID: SRB-INT-005
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 10. Priority: M.
+Planned verification: DVP-09-WELDNUT
+<<<
+
+[REQUIREMENT]
+UID: SRB-INT-006
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 10. Priority: M.
+Planned verification: DVP-11-JOINT
+<<<
+
+[REQUIREMENT]
+UID: SRB-INT-007
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 10. Priority: M.
+Planned verification: DVP-10-DRAWING
+<<<
+
+[REQUIREMENT]
+UID: SRB-INT-008
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 10. Priority: M.
+Planned verification: DVP-10-CMM, DVP-10-DRAWING
+<<<
+
+[REQUIREMENT]
+UID: SRB-INT-009
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 10. Priority: M.
+Planned verification: DVP-10-CMM, DVP-10-DRAWING
+<<<
+
+[REQUIREMENT]
+UID: SRB-INT-010
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 10. Priority: M.
+Planned verification: DVP-10-CMM, DVP-10-DRAWING
+<<<
+
+[REQUIREMENT]
+UID: SRB-INT-011
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 10. Priority: M.
+Planned verification: DVP-10-CMM, DVP-10-DRAWING
+<<<
+
+[REQUIREMENT]
+UID: SRB-INT-012
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 10. Priority: M.
+Planned verification: DVP-02-DMU
+<<<
+
+[REQUIREMENT]
+UID: SRB-MAT-001
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 7. Priority: M.
+Planned verification: DVP-10-DRAWING
+<<<
+
+[REQUIREMENT]
+UID: SRB-MAT-002
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 7. Priority: M.
+Planned verification: DVP-08-COUPONS
+<<<
+
+[REQUIREMENT]
+UID: SRB-MAT-003
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 7. Priority: M.
+Planned verification: DVP-08-COUPONS
+<<<
+
+[REQUIREMENT]
+UID: SRB-MAT-004
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 7. Priority: M.
+Planned verification: DVP-08-COUPONS
+<<<
+
+[REQUIREMENT]
+UID: SRB-MAT-005
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 7. Priority: M.
+Planned verification: DVP-08-COUPONS
+<<<
+
+[REQUIREMENT]
+UID: SRB-MAT-006
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 7. Priority: M.
+Planned verification: DVP-19-SUPPLY
+<<<
+
+[REQUIREMENT]
+UID: SRB-MAT-007
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 7. Priority: M.
+Planned verification: DVP-19-SUPPLY
+<<<
+
+[REQUIREMENT]
+UID: SRB-MAT-008
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 7. Priority: M.
+Planned verification: DVP-10-DRAWING
+<<<
+
+[REQUIREMENT]
+UID: SRB-MAT-009
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 7. Priority: M.
+Planned verification: DVP-19-SUPPLY
+<<<
+
+[REQUIREMENT]
+UID: SRB-MFG-001
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 11. Priority: M.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-MFG-002
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 11. Priority: M.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-MFG-003
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 11. Priority: M.
+Planned verification: DVP-01-DFM
+<<<
+
+[REQUIREMENT]
+UID: SRB-MFG-004
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 11. Priority: S.
+Planned verification: DVP-01-DFM
+<<<
+
+[REQUIREMENT]
+UID: SRB-MFG-005
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 11. Priority: S.
+Planned verification: DVP-01-DFM
+<<<
+
+[REQUIREMENT]
+UID: SRB-MFG-006
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 11. Priority: M.
+Planned verification: DVP-09-WELDNUT, DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-MFG-007
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 11. Priority: M.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-MFG-008
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 11. Priority: M.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-MFG-009
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 11. Priority: M.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-PER-001
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 6. Priority: M.
+Planned verification: DVP-04-WORK, DVP-11-UTM-RIG
+<<<
+
+[REQUIREMENT]
+UID: SRB-PER-002
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 6. Priority: M.
+Planned verification: DVP-12-FATIGUE, DVP-07-FATIGUE-ANALYSIS
+<<<
+
+[REQUIREMENT]
+UID: SRB-PER-003
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 6. Priority: S.
+Planned verification: DVP-12-FATIGUE
+<<<
+
+[REQUIREMENT]
+UID: SRB-PER-004
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 6. Priority: M.
+Planned verification: DVP-11-UTM-RIG, DVP-04-SYSTEM
+<<<
+
+[REQUIREMENT]
+UID: SRB-PER-005
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 6. Priority: S.
+Planned verification: DVP-04-STIFF-Z, DVP-04-STIFF-X, DVP-11-UTM-RIG
+<<<
+
+[REQUIREMENT]
+UID: SRB-PER-006
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 6. Priority: M.
+Planned verification: DVP-06-MODAL, DVP-06-SEAT
+<<<
+
+[REQUIREMENT]
+UID: SRB-PER-007
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 6. Priority: S.
+Planned verification: DVP-18-FITUP
+<<<
+
+[REQUIREMENT]
+UID: SRB-PER-008
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 6. Priority: S.
+Planned verification: DVP-18-FITUP
+<<<
+
+[REQUIREMENT]
+UID: SRB-PKG-001
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 9. Priority: M.
+Planned verification: DVP-02-DMU
+<<<
+
+[REQUIREMENT]
+UID: SRB-PKG-002
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 9. Priority: M.
+Planned verification: DVP-02-DMU
+<<<
+
+[REQUIREMENT]
+UID: SRB-PKG-003
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 9. Priority: M.
+Planned verification: DVP-02-DMU
+<<<
+
+[REQUIREMENT]
+UID: SRB-PKG-004
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 9. Priority: M.
+Planned verification: DVP-02-DMU, DVP-18-FITUP
+<<<
+
+[REQUIREMENT]
+UID: SRB-PKG-005
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 9. Priority: M.
+Planned verification: DVP-02-DMU, DVP-18-FITUP
+<<<
+
+[REQUIREMENT]
+UID: SRB-PKG-006
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 9. Priority: M.
+Planned verification: DVP-10-DRAWING, DVP-18-FITUP
+<<<
+
+[REQUIREMENT]
+UID: SRB-PKG-007
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 9. Priority: S.
+Planned verification: DVP-10-DRAWING, DVP-18-FITUP
+<<<
+
+[REQUIREMENT]
+UID: SRB-PKG-008
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 9. Priority: M.
+Planned verification: DVP-02-DMU
+<<<
+
+[REQUIREMENT]
+UID: SRB-QUA-001
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 12. Priority: M.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-QUA-002
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 12. Priority: M.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-QUA-003
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 12. Priority: M.
+Planned verification: DVP-10-DRAWING, DVP-17-COATING, DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-QUA-004
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 12. Priority: M.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-QUA-005
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 12. Priority: M.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-QUA-006
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 12. Priority: M.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-QUA-007
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 12. Priority: M.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-QUA-008
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 12. Priority: M.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-QUA-009
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 12. Priority: M.
+Planned verification: DVP-10-CMM, DVP-10-DRAWING, DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-QUA-010
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 12. Priority: M.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-QUA-011
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 12. Priority: S.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-QUA-012
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 12. Priority: M.
+Planned verification: DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-REG-001
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 4. Priority: M.
+Planned verification: DVP-05-LC1, DVP-05-LC2, DVP-13-SLED
+<<<
+
+[REQUIREMENT]
+UID: SRB-REG-002
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 4. Priority: M.
+Planned verification: DVP-05-LC4, DVP-14-PULL
+<<<
+
+[REQUIREMENT]
+UID: SRB-REG-003
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 4. Priority: M.
+Planned verification: DVP-15-TYPE
+<<<
+
+[REQUIREMENT]
+UID: SRB-REG-004
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 4. Priority: S.
+Planned verification: DVP-19-REG
+<<<
+
+[REQUIREMENT]
+UID: SRB-REG-005
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 4. Priority: M.
+Planned verification: DVP-13-SLED, DVP-14-PULL, DVP-15-TYPE, DVP-19-REG
+<<<
+
+[REQUIREMENT]
+UID: SRB-REG-006
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 4. Priority: M.
+Planned verification: DVP-19-REG, DVP-19-PROCESS
+<<<
+
+[REQUIREMENT]
+UID: SRB-REG-007
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 4. Priority: M.
+Planned verification: DVP-03-SPLIT, DVP-14-PULL, DVP-15-TYPE, DVP-19-REG
+<<<
+
+[REQUIREMENT]
+UID: SRB-REG-008
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 4. Priority: M.
+Planned verification: DVP-19-REG
+<<<
+
+[REQUIREMENT]
+UID: SRB-SAF-001
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 5. Priority: M.
+Planned verification: DVP-05-LC1, DVP-05-LC2, DVP-05-LC4, DVP-05-LC7, DVP-05-LC3, DVP-03-SPLIT, DVP-13-SLED, DVP-14-PULL, DVP-15-TYPE, DVP-15-ROBUST
+<<<
+
+[REQUIREMENT]
+UID: SRB-SAF-002
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 5. Priority: M.
+Planned verification: DVP-05-LC1, DVP-05-LC2, DVP-05-LC4, DVP-05-LC7, DVP-05-LC3, DVP-04-SYSTEM, DVP-05-SYSTEM, DVP-13-SLED, DVP-14-PULL
+<<<
+
+[REQUIREMENT]
+UID: SRB-SAF-003
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 5. Priority: M.
+Planned verification: DVP-05-LC4, DVP-M18-CORRELATION, DVP-03-SPLIT, DVP-14-PULL
+<<<
+
+[REQUIREMENT]
+UID: SRB-SAF-004
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 5. Priority: S.
+Planned verification: DVP-15-ROBUST
+<<<
+
+[REQUIREMENT]
+UID: SRB-SAF-005
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 5. Priority: S.
+Planned verification: DVP-05-LC4, DVP-05-SYSTEM
+<<<
+
+[REQUIREMENT]
+UID: SRB-SAF-006
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 5. Priority: M.
+Planned verification: DVP-05-LC7, DVP-05-LC3, DVP-05-SYSTEM, DVP-13-SLED, DVP-14-PULL, DVP-15-TYPE, DVP-15-ROBUST
+<<<
+
+[REQUIREMENT]
+UID: SRB-SAF-007
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 5. Priority: S.
+Planned verification: DVP-05-LC4, DVP-M18-CORRELATION, DVP-04-SYSTEM, DVP-05-SYSTEM
+<<<
+
+[REQUIREMENT]
+UID: SRB-SAF-008
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 5. Priority: M.
+Planned verification: DVP-05-LC1, DVP-05-LC2, DVP-13-SLED
+<<<
+
+[REQUIREMENT]
+UID: SRB-SAF-009
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 5. Priority: S.
+Planned verification: DVP-05-LC1, DVP-13-SLED
+<<<
+
+[REQUIREMENT]
+UID: SRB-SUS-001
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 14. Priority: M.
+Planned verification: DVP-19-SUPPLY
+<<<
+
+[REQUIREMENT]
+UID: SRB-SUS-002
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 14. Priority: M.
+Planned verification: DVP-19-SUPPLY
+<<<
+
+[REQUIREMENT]
+UID: SRB-SUS-003
+STATEMENT: >>>
+Source: SRB-REQ-001 Rev B, section 14. Priority: S.
+Planned verification: DVP-19-SUPPLY
+<<<
+
+[/SECTION]

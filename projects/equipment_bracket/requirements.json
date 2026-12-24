@@ -1,0 +1,56 @@
+{
+  "document_id": "EQB-ASSUMPTION-001",
+  "revision": "A",
+  "status": "ASSUMPTION. Sourced proposals for testing the software. No value here is an approved requirement.",
+  "item": "Plain L bracket that carries a vehicle control unit",
+  "requirements": {
+    "EQB-STR-001": {"section": "strength", "source_tags": ["ASSUMPTION"], "priority": "M"},
+    "EQB-DYN-001": {"section": "stiffness and first mode, report only", "source_tags": ["ASSUMPTION"], "priority": "M"},
+    "EQB-VIB-001": {"section": "vibration", "source_tags": ["ASSUMPTION"], "priority": "M"},
+    "EQB-MAT-001": {"section": "material", "source_tags": ["ASSUMPTION"], "priority": "M"},
+    "EQB-MFG-001": {"section": "sheet-metal rules", "source_tags": ["ASSUMPTION"], "priority": "M"},
+    "EQB-DIM-001": {"section": "dimensions", "source_tags": ["ASSUMPTION"], "priority": "M"},
+    "EQB-PKG-001": {"section": "envelope", "source_tags": ["ASSUMPTION"], "priority": "M"},
+    "EQB-MASS-001": {"section": "mass", "source_tags": ["ASSUMPTION"], "priority": "M"}
+  },
+  "equipment": {
+    "mass_kg": 0.66,
+    "centre_from_face_mm": [-20.5, 0.0, 0.0],
+    "source": "Bosch MS 50.4 control unit, 660 g or less. Half of its 41 mm depth. The height of the centre is assumed at the middle of the flat face."
+  },
+  "material": {
+    "grade_family": "S355MC (EN 10149-2)",
+    "E_MPa": 210000.0,
+    "nu": 0.3,
+    "density_kg_m3": 7850.0,
+    "min_yield_MPa": 355.0,
+    "thickness_range_mm": [2.0, 3.2],
+    "req_ids": ["EQB-MAT-001"]
+  },
+  "mass": {"limit_g": 400.0, "source": "Assumption with no source"},
+  "envelope": {"limit_xyz_mm": [80.0, 120.0, 100.0], "source": "Assumption with no source"},
+  "shock": {
+    "acceleration_m_s2": 500.0,
+    "duration_ms": 6.0,
+    "resonance_factor": 1.77,
+    "force_N": 584.0,
+    "source": "VW 80000 (December 2022) and ISO 16750-3:2007 give the shock. 1.77 is the largest response to a half-sine without damping. 0.66 kg x 500 m/s2 x 1.77 = 584 N."
+  },
+  "vibration": {"rms_m_s2": 27.1, "band_Hz": [10, 1000], "hours_per_axis": 8, "source": "ISO 16750-3:2012 Test IV"},
+  "load_cases": [
+    {"id": "SHOCK_Z", "name": "Vertical shock as a static load", "force_vector_N": [0.0, 0.0, -584.0], "applied_at": "carried_mass", "analysis_type": "linear_static", "req_ids": ["EQB-STR-001"]},
+    {"id": "SHOCK_X", "name": "Shock normal to the loaded face as a static load", "force_vector_N": [-584.0, 0.0, 0.0], "applied_at": "carried_mass", "analysis_type": "linear_static", "req_ids": ["EQB-STR-001", "EQB-DYN-001"]},
+    {"id": "MODAL", "name": "First mode with the unit fitted", "analysis_type": "modal", "req_ids": ["EQB-DYN-001"]}
+  ],
+  "planned_verification": [
+    {"dvp_id": "EQB-DVP-01-REVIEW", "name": "Sheet-metal, envelope and mass review", "scope": "DESIGN_REVIEW", "acceptance_criterion": "ASSUMPTION: review the measured values against the assumed limits. Replace the limits before use.", "req_ids": ["EQB-MFG-001", "EQB-PKG-001", "EQB-MASS-001"]}
+  ],
+  "screening_model": {
+    "weights": {"dfm": 0.25, "mass": 0.3125, "structure": 0.4375},
+    "structural_subweights": {"stress": 1.0, "stiffness": 0.0, "modal": 0.0},
+    "mass_score_headroom_g": 150.0,
+    "stress_score_full_points": 20.0,
+    "mesh_sensitivity": {"near_limit_fraction": 0.05, "comparison_mesh_size_mm": 3.6},
+    "source": "Weights copied from the seat riser as an assumption. All structural points go to stress, the only structural value with a limit."
+  }
+}

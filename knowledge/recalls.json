@@ -1,0 +1,1984 @@
+{
+ "projects": [
+  "seat_riser"
+ ],
+ "source": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
+ "records": {
+  "10V052000": {
+   "date": "2010-02-05",
+   "make": "SPARTAN",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "SPARTAN IS RECALLING CERTAIN MODEL YEAR 1998 THROUGH 2010 ADVANTAGE, BARRON, GLADIATOR, METROSTAR, MOUNTAIN STAR, AND TR-1 FIRE APPARATUS CHASSIS CABS MANUFACTURED BETWEEN FEBRUARY 27, 2003 AND NOVEMBER 17, 2009 AND BELTS SOLD TO VARIOUS VEHICLE ALTERS.   CERTAIN  SEAT BELT ANCHORAGES FAIL TO CONFORM TO THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 210, \"SEAT BELT ASSEMBLY ANCHORAGES.\" ",
+   "consequence": "THE SEAT BELT MAY SEPARATE FROM THE CAB DURING A VEHICLE CRASH AND FAIL TO PROPERLY RESTRAIN THE OCCUPANT.  THIS MAY RESULT IN PERSONAL INJURY TO THE SEAT OCCUPANT.",
+   "accepted": null
+  },
+  "10V141000": {
+   "date": "2010-04-08",
+   "make": "PORSCHE",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "PORSCHE HAS NOTIFIED NHTSA OF A DEFECT IN CERTAIN MODEL YEAR 2010 PANAMERA S, 4S AND TURBO 4-DOOR SEDAN.   IF THE FRONT SEATS ARE ADJUSTED TOWARDS AN EXTREME POSITION, RESULTING IN UNFAVORABLE TOLERANCE OF THE MATING COMPONENTS, IT IS POSSIBLE THAT THE FUNCTION OF THE LOCKING MECHANISM OF THE SEAT BELT MOUNT CAN NO LONGER BE GUARANTEED.  THE SEAT BELT MOUNT COULD DETACH FROM THE ANCHORING SYSTEM WHEN THE SEAT BELT IS FASTENED OR OPENED.",
+   "consequence": "IN THE EVENT OF A CRASH, THE SEAT BELT MAY NOT PROVIDE ADEQUATE PROTECTION FOR THE SEAT OCCUPANT, WHICH MAY INCREASE THE RISK OF INJURY OR DEATH.",
+   "accepted": null
+  },
+  "10V161000": {
+   "date": "2010-04-20",
+   "make": "MERCURY",
+   "component": "SEATS:FRONT ASSEMBLY:RECLINER",
+   "text": "FORD IS RECALLING CERTAIN MODEL YEAR 2010 FUSION, EXPLORER, EXPLORER SPORT TRAC, AND MERCURY MILAN AND MOUNTAINEER VEHICLES MANUFACTURED BETWEEN DECEMBER 15, 2009 THROUGH FEBRUARY 3, 2010 EQUIPPED WITH FRONT SEAT MANUAL RECLINERS.  THESE VEHICLES FAIL TO COMPLY WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 202, \"HEAD RESTRAINT.\"   THE RECLINER GEAR PLATE TEETH MAY BE OUT OF DIMENSION SPECIFICATION WHICH COULD RESULT IN LIMITED PAWL TO GEAR PLATE TOOTH ENGAGEMENT.",
+   "consequence": "IN THE EVENT OF A CRASH, THE SEATBACK AND HEAD RESTRAINT MAY MOVE REARWARD, INCREASING THE RISK OF INJURY.",
+   "accepted": null
+  },
+  "10V217000": {
+   "date": "2010-05-21",
+   "make": "IC BUS",
+   "component": "SEATS",
+   "text": "NAVISTAR IS RECALLING CERTAIN MODEL YEAR 2011 IC CE AND RE MODEL SCHOOL BUSES MANUFACTURED FROM FEBRUARY 22 THROUGH MARCH 16, 2010 EQUIPPED WITH PASSENGER FLIP SEATS.  THE WELD THAT RETAINS A REINFORCEMENT ROD INSIDE THE SEAT BACK FRAME TUBE MAY FAIL ALLOWING THE ROD TO FALL OUT OF THE FRAME.  THE SEATS FAIL TO CONFORM TO THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 222, \"SCHOOL BUS PASSENGER SEATING AND CRASH PROTECTION.\"    ",
+   "consequence": "WITHOUT THE REINFORCEMENT ROD, THE STRENGTH OF THE SEAT MAY BE COMPROMISED, INCREASING THE RISK OF PERSONAL INJURY OR DEATH IN THE EVENT OF A CRASH.",
+   "accepted": null
+  },
+  "10V220000": {
+   "date": "2010-05-21",
+   "make": "IC BUS",
+   "component": "SEATS",
+   "text": "NAVISTAR IS RECALLING CERTAIN MODEL YEAR 2011 IC CE TRANSIT BUSES MANUFACTURED FROM FEBRUARY 22 THROUGH MARCH 16, 2010 EQUIPPED WITH PASSENGER FLIP SEATS.  THE WELD THAT RETAINS A REINFORCEMENT ROD INSIDE THE SEAT BACK FRAME TUBE MAY FAIL ALLOWING THE ROD TO FALL OUT OF THE FRAME.  THE SEATS FAIL TO CONFORM TO THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 222, \"SCHOOL BUS PASSENGER SEATING AND CRASH PROTECTION.\"",
+   "consequence": "WITHOUT THE REINFORCEMENT ROD, THE STRENGTH OF THE SEAT MAY BE COMPROMISED, INCREASING THE RISK OF PERSONAL INJURY OR DEATH IN THE EVENT OF A CRASH.",
+   "accepted": null
+  },
+  "10V226000": {
+   "date": "2010-05-27",
+   "make": "FLEETWOOD",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "FLEETWOOD RV IS RECALLING CERTAIN MODEL YEAR 2010 DISCOVERY MODEL 40G AND 40X CLASS A MOTOR HOMES MANUFACTURED FROM NOVEMBER 25, 2009 THROUGH JANUARY 8, 2010 FOR FAILING TO COMPLY WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 210, \"SEAT BELT ASSEMBLY ACHORAGES.\"  THE SEAT BELTS LOCATED ON THE SOFA BED MAY NOT BE ADEQUATELY MOUNTED FOR EFFECTIVE OCCUPANT RESTRAINT.",
+   "consequence": "LACK OF ADEQUATE SEAT BELT PROTECTION INCREASES THE RISK OF PERSONAL INJURY IN THE EVENT OF A CRASH.",
+   "accepted": null
+  },
+  "10V248000": {
+   "date": "2010-06-01",
+   "make": "WINNEBAGO",
+   "component": "SEATS",
+   "text": "WINNEBAGO IS RECALLING CERTAIN MODEL YEAR 2010 VIEW, VIEW PROFILE, ITASCA NAVION, AND NAVION IQ MOTOR HOMES MANUFACTURED FROM APRIL 27, 2009 THROUGH JANUARY 21, 2010.  THESE VEHICLES MAY HAVE A MISSING BOLT IN THE DRIVER AND/OR PASSENGER SEATS.",
+   "consequence": "IF A BOLT IS MISSING, THE SEAT AND/OR SEAT BELT MAY NOT FUNCTION AS DESIGNED IN THE EVENT OF A CRASH, INCREASING THE RISK OF INJURY OR DEATH.",
+   "accepted": null
+  },
+  "10V253000": {
+   "date": "2010-06-10",
+   "make": "TRANS TECH",
+   "component": "SEATS",
+   "text": "TRANSPORTATION COLLABORATIVE, INC. (TCI) IS RECALLING CERTAIN MODEL YEAR 2009 RONDAK4F+9 TRANS TECH SCHOOL BUSES.  THE PEDESTAL-TO-FLOOR ANCHOR BOLTS AND WASHERS ARE INCORRECT WHICH FAILS TO CONFORM TO THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 210, \"SEAT BELT ASSEMBLY ANCHORAGES.\"",
+   "consequence": "IN THE EVENT OF A CRASH, THE SEAT PEDESTAL COULD COME LOOSE, WHICH COULD RESULT IN PERSONAL INJURY TO THE OCCUPANT.",
+   "accepted": null
+  },
+  "10V270000": {
+   "date": "2010-06-17",
+   "make": "DODGE",
+   "component": "SEATS",
+   "text": "ACCESS OPTIONS IS RECALLING CERTAIN TRUCKS AND VANS BUILT ON FORD E150, E350, TOYOTA SIENNA, AND DODGE GRAND CARAVAN CHASSIS AND EQUIPPED WITH VMI/RICON 6-WAY POWER SEAT BASES. THE SIX WAY POWER SEAT BASE MAY HAVE A DEFECTIVE (COLD) WELD ON THE PIVOT PIN WHICH IS WELDED TO THE SWIVEL PLATE.  THE WELD COULD FAIL.",
+   "consequence": "THE SEAT OCCUPANT MAY BE INJURED IF THE SEAT BASE PIN WERE TO BREAK.",
+   "accepted": null
+  },
+  "10V277000": {
+   "date": "2010-06-17",
+   "make": "US BUS",
+   "component": "SEATS",
+   "text": "ON BEHALF OF U.S. BUS, TRANSPORTATION COLLABORATIVE, INC. (TCI) IS RECALLING CERTAIN MODEL YEAR 2007 U. S. BUS STH5, STHF5, AND UNIVERSE MODEL SCHOOL BUSES MANUFACTURED AFTER JUNE 9, 2009.  THE PEDESTAL-TO-FLOOR ANCHOR BOLTS AND WASHERS ARE INCORRECT WHICH CAUSE THE BUSES TO FAIL TO CONFORM TO THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 210, \"SEAT BELT ASSEMBLY ANCHORAGES.\"",
+   "consequence": "IN THE EVENT OF A CRASH, THE SEAT PEDESTAL COULD COME LOOSE, WHICH COULD RESULT IN PERSONAL INJURY TO THE OCCUPANT.",
+   "accepted": null
+  },
+  "10V480000": {
+   "date": "2010-10-13",
+   "make": "CHEVROLET",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "GM IS RECALLING CERTAIN MODEL YEAR 2009-2010 CHEVROLET IMPALAS FOR FAILING TO COMPLY WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 210, \"SEAT BELT ASSEMBLY ANCHORAGES.\"  THE FRONT SAFETY BELT WEBBING MAY NOT HAVE BEEN PROPERLY SECURED TO THE LAP BELT ANCHOR PRETENSIONER MOUNTED TO THE SIDE OF THE SEAT NEAREST THE DOOR.  ",
+   "consequence": "THE SAFETY BELT MAY NOT RESTRAIN THE OCCUPANT AS INTENDED DURING A CRASH, WHICH COULD RESULT IN INJURY TO THE OCCUPANT.  ",
+   "accepted": null
+  },
+  "10V486000": {
+   "date": "2010-10-14",
+   "make": "THOMAS BUILT BUSES",
+   "component": "SEATS",
+   "text": "DAIMLER TRUCKS IS RECALLING CERTAIN THOMAS BUILT MVP-EF, HDX, AND SAF-T-LINER C2 SCHOOL BUSES MANUFACTURED FROM MARCH 17, 2009, THROUGH DECEMBER 7, 2009, EQUIPPED WITH STABILUS BLOC-O-LIFT, P/N 5561ED, DRIVER SEATS.  THE WELD WHICH HOLDS THE MOUNTING TAB TO THE SHOCK BODY WAS IMPROPERLY WELDED AND CAN BREAK.",
+   "consequence": "THE SEAT COULD DROP UNEXPECTEDLY WITHOUT PRIOR WARNING AND COULD CAUSE MOMENTARY LOSS OF STEERING CONTROL, POSSIBLY RESULTING IN A CRASH.",
+   "accepted": null
+  },
+  "10V487000": {
+   "date": "2010-10-14",
+   "make": "THOMAS BUILT BUSES",
+   "component": "SEATS",
+   "text": "DAIMLER TRUCKS IS RECALLING CERTAIN THOMAS BUILT MVP-EF AND HDX NON SCHOOL BUSES MANUFACTURED FROM MARCH 17, 2009, THROUGH DECEMBER 7, 2009, EQUIPPED WITH STABILUS BLOC-O-LIFT, P/N 5561ED, DRIVER SEATS.  THE WELD WHICH HOLDS THE MOUNTING TAB TO THE SHOCK BODY WAS IMPROPERLY WELDED AND CAN BREAK.",
+   "consequence": "THE SEAT COULD DROP UNEXPECTEDLY WITH OUT PRIOR WARNING AND COULD CAUSE MOMENTARY LOSS OF STEERING CONTROL, POSSIBLY RESULTING IN A CRASH.",
+   "accepted": null
+  },
+  "10V591000": {
+   "date": "2010-11-22",
+   "make": "VOLVO",
+   "component": "SEATS",
+   "text": "VOLVO IS RECALLING CERTAIN PASSENGER VEHICLES EQUIPPED WITH POWER FRONT PASSENGER SEATS.  THE FRONT SEAT RAIL'S DETECTION SYSTEM WAS MANUFACTURED INCORRECTLY AND MAY PERMIT THE PASSENGER TO FORWARD THE SEAT BEYOND THE INTENDED MAXIMUM.",
+   "consequence": "POSITIONING OF THE SEAT BEYOND THE INTENDED MAXIMUM CAN CAUSE INCREASED RISK OF INJURY TO THE PASSENGER IN THE EVENT OF A CRASH.",
+   "accepted": null
+  },
+  "11V246000": {
+   "date": "2011-04-20",
+   "make": "FORD",
+   "component": "SEATS:FRONT ASSEMBLY:POWER ADJUST",
+   "text": "FORD IS RECALLING CERTAIN MODEL YEAR 2011 E-150, E-250, E-350 AND E-450 TRUCKS FOR FAILING TO COMPLY WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 207, \"SEATING SYSTEMS.\"  IT MAY BE POSSIBLE THAT UNDER UNUSUALLY HIGH LOADS, SUCH AS DURING A CRASH, THE DRIVER POWER SEAT TRACK WORM GEAR MAY FRACTURE. ",
+   "consequence": "IN THE EVENT OF A CRASH OR OTHER CIRCUMSTANCES OF SEVERE LOADING, THE WORM GEAR COULD FRACTURE AND ALLOW THE SEAT TO SHIFT UNRESTRAINED FORWARD OR BACKWARD INCREASING THE RISK AND/OR SEVERITY OF INJURIES TO THE DRIVER.",
+   "accepted": null
+  },
+  "11V597000": {
+   "date": "2011-12-23",
+   "make": "MICRO BIRD",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "MICRO BIRD IS RECALLING CERTAIN MODEL YEAR 2011 MB II SCHOOL BUSES MANUFACTURED FROM AUGUST 16, 2011, THROUGH SEPTEMBER 16, 2011.  DURING PRODUCTION, THE 2 SETS OF LOWER ANCHORAGES WHICH ARE USED TO RESTRAIN A PORTABLE CHILD SEAT, WERE NOT INSTALLED.  ACCORDINGLY, THE BUSES FAIL TO CONFORM TO THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 225, \"CHILD RESTRAINT ANCHORAGE SYSTEMS.\"&#8195;",
+   "consequence": "IF A PORTABLE CHILD RESTRAINT IS INSTALLED IN THE VEHICLE, IT WILL ONLY BE SECURED BY THE SEAT BELT INSTEAD OF THE SEAT BELT AND THE LOWER ANCHORAGES.  IN THE EVENT OF A CRASH, A CHILD NOT SUFFICIENTLY RESTRAINED COULD BE INJURED.",
+   "accepted": null
+  },
+  "12V034000": {
+   "date": "2012-02-02",
+   "make": "LINCOLN",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "FORD IS RECALLING CERTAIN MODEL YEAR 2012 EXPEDITION AND LINCOLN NAVIGATOR VEHICLES, MANUFACTURED FROM   NOVEMBER 19, 2011, THROUGH DECEMBER 2, 2011, FOR FAILING TO COMPLY WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 202, \"HEAD RESTRAINTS.\"  THESE VEHICLES MAY HAVE INADEQUATE WELDS ON THE HEAD RESTRAINT SUPPORT BRACKETS FOR THE SECOND ROW, RIGHT-HAND SEAT.  ",
+   "consequence": "IN THE EVENT OF A CRASH, THE SEAT HEAD RESTRAINT MAY NOT PROVIDE THE REQUIRED STRENGTH, INCREASING THE RISK OF INJURY.",
+   "accepted": null
+  },
+  "12V090000": {
+   "date": "2012-03-06",
+   "make": "TRANS TECH",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "TRANSPORTATION COLLABORATIVE, INC. (TCI) IS RECALLING CERTAIN MODEL YEAR 2011 AND 2012 TRANS TECH MODEL SST SCHOOL BUSES MANUFACTURED OF FORD E350 AND E450 ECONOLINE CHASSIS.  THE FIBERGLASS INSTALLED FAILED TO MEET DESIGN SPECIFICATIONS, CAUSING THE INSUFFICIENT TORQUE VALVES AT THE UPPER TORSO MOUNTING POINT.  AS SUCH, THESE VEHICLES FAIL TO COMPLY WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 210, \"SEAT BELT ASSEMBLY ANCHORAGES.\"",
+   "consequence": "IN THE EVENT OF A CRASH, THE SHOULDER RESTRAINT COULD DETACH FROM THE B-PILLAR ANCHORAGE, INCREASING THE RISK OF PERSONAL INJURY TO THE OCCUPANT.   ",
+   "accepted": null
+  },
+  "12V100000": {
+   "date": "2012-03-13",
+   "make": "TRANS TECH",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "TRANSPORTATION COLLABORATIVE INC. (TCI) IS RECALLING TWO MODEL YEAR 2011 HORIZON TRANSIT BUSES MANUFACTURED OF FORD E350 AND E450 ECONOLINE CHASSIS.  THE FIBERGLASS INSTALLED FAILED TO MEET DESIGN SPECIFICATIONS, CAUSING THE INSUFFICIENT TORQUE VALVES AT THE UPPER TORSO MOUNTING POINT.  AS SUCH, THESE VEHICLES FAIL TO COMPLY WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 210, \"SEAT BELT ASSEMBLY ANCHORAGES.\"",
+   "consequence": "IN THE EVENT OF A CRASH, THE SHOULDER RESTRAINT COULD DETACH FROM THE B-PILLAR ANCHORAGE, INCREASING THE RISK OF PERSONAL INJURY TO THE OCCUPANT.   ",
+   "accepted": null
+  },
+  "12V323000": {
+   "date": "2012-07-09",
+   "make": "VAN HOOL",
+   "component": "SEATS",
+   "text": "Van Hool is recalling certain model year 2011-2012 TD925 motorcoaches. For the driver's seat, an incorrect riser and floor adapter plate was installed in vehicles during production. Thus, these vehicles fail to conform to the requirements of Federal Motor Vehicle Safety Standard No. 207, \"Seating Systems.\"    ",
+   "consequence": "In the event of a crash, there is an increased risk of injury to the seat occupant. ",
+   "accepted": null
+  },
+  "12V328000": {
+   "date": "2012-07-12",
+   "make": "NISSAN",
+   "component": "SEATS",
+   "text": "NISSAN IS RECALLING CERTAIN MODEL YEAR 2012 JUKE VEHICLES MANUFACTURED FROM FEBRUARY 3, 2012, THROUGH MAY 26, 2012.  DUE TO AN INCOMPLETE WELD PENETRATION, THE REAR SEAT BACK STRIKER MAY PARTIALLY SEPARATE IN A CRASH. ",
+   "consequence": "IN THE EVENT OF A CRASH, THE REAR SEAT BACK MAY NOT BE SECURED, INCREASING THE RISK OF INJURY TO THE REAR SEAT OCCUPANTS.  ",
+   "accepted": null
+  },
+  "12V509000": {
+   "date": "2012-10-18",
+   "make": "INTERNATIONAL",
+   "component": "SEATS",
+   "text": "Navistar is recalling certain model year 2012 International DuraStar and Workstar commercial trucks, manufactured from April 26, 2011, through December 19, 2011, and equipped with a 7 degree passenger seat (feature code 16JAJ or SCBA). During a load test, the front passenger seat separated from its mounting rails.  Thus, the vehicles failed to conform to the requirements of Federal Motor Vehicle Safety Standard No. 207, \"Seating Systems.\"",
+   "consequence": "In the event of a crash, the seat may may come loose resulting in an increased risk of injury to the seat occupant.",
+   "accepted": null
+  },
+  "13V004000": {
+   "date": "2013-01-07",
+   "make": "ARBOC",
+   "component": "SEATS",
+   "text": "ARBOC specialty vehicles, LLC (ARBOC) is recalling certain model year 2012 Spirit of Mobility buses, models 21-G, 23-G, 23-D, 26-G, 26S-DC, 26-D, 28-G and 28-GC, manufactured from May 14, 2012, through September 26, 2012.  The passenger seat base rear bolts may be missing their reinforcement plates.",
+   "consequence": "In the event of an accident, inadequate reinforcement of the passenger seat may result in the seats ripping from the floor, increasing the risk of injury to the vehicle occupants.  ",
+   "accepted": null
+  },
+  "13V081000": {
+   "date": "2013-03-07",
+   "make": "FORD",
+   "component": "SEATS",
+   "text": "Ford is recalling certain model year 2004-2007 Freestar and Mercury Monterey vehicles manufactured from March 24, 2003, through November 7, 2006, equipped with a third row seat and originally sold in, or currently registered in, Connecticut, Delaware, Illinois, Indiana, Iowa, Maine, Maryland, Massachusetts, Michigan, Minnesota, Missouri, New Hampshire, New Jersey, New York, Ohio, Pennsylvania, Rhode Island, Vermont, West Virginia, Wisconsin and the District of Columbia.  The third row stowable seat can experience corrosion and structural degradation at the seat anchor mechanism mounted to the rear wheel wells.  As a result of the corrosion, the third row seat may not fully latch into its seating position.  ",
+   "consequence": "In the event that the vehicle is crashed into from the rear, an unlatched seat may increase the risk of personal injury.  ",
+   "accepted": null
+  },
+  "13V098000": {
+   "date": "2013-03-15",
+   "make": "TOYOTA",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Toyota is recalling certain model year 2007 through 2013 FJ Cruiser passenger vehicles.  The retractors for the front driver and passenger seat belts are mounted in the access door (rear door) panels of the vehicle.  Due to insufficient strength of the access door panel, cracks may develop in the panel if the access door is repeatedly and forcefully closed over an extended period of time. ",
+   "consequence": "If cracks occur in the panel around the lower retractor anchor, the seat belt retractor could become detached, which could increase the risk of injury to an occupant in the event of a crash.  ",
+   "accepted": null
+  },
+  "13V147000": {
+   "date": "2013-04-17",
+   "make": "GMC",
+   "component": "SEATS:FRONT ASSEMBLY:POWER ADJUST",
+   "text": "Explorer Van Company, Inc. is recalling certain model year 2013 Explorer and Explorer Limited SE vehicles built on GMC Savana and Chevrolet Express chassis, manufactured August 1, 2012, through April 9, 2013.  The wiring harness that powers the seat adjuster and the seat heating circuit may not be properly secured.  As a result, the harness may become lodged in the seat riser mechanism.",
+   "consequence": "If the wires become lodged in the seat riser mechanism, they may become severed and potentially short circuit.  A short circuit may result in a fire.  ",
+   "accepted": null
+  },
+  "13V250000": {
+   "date": "2013-06-13",
+   "make": "TEMSA",
+   "component": "SEATS",
+   "text": "Temsa Global is recalling certain model year 2011-2013 TS35C motorcoach buses manufactured November 2010 through May 2013 and 2012-2013 TS30 motorcoach buses manufactured November 2011 through April 2013 and equipped with 3-point seat belts.  The bolts used for the installation of the seat were tighted over their torque specification which may cause the bolts to fail.",
+   "consequence": "In the event of a crash, the bolts may break, failing to properly anchor the seat, increasing the risk of injury.  ",
+   "accepted": null
+  },
+  "13V326000": {
+   "date": "2013-07-24",
+   "make": "NISSAN",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Nissan is recalling certain model year 2014 Versa Note vehicles manufactured April 23, 2013, through July 5, 2013.  The rear seat latch bolts may have been manufactured incorrectly, reducing their strength.  ",
+   "consequence": "If the rear seat latch bolts break, the rear seats may not perform as designed in a crash, increasing the risk of injury to back seat occupants.  ",
+   "accepted": null
+  },
+  "13V576000": {
+   "date": "2013-11-20",
+   "make": "MERCEDES-BENZ",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Mercedes-Benz USA, LLC (Mercedes-Benz) is recalling certain model year 2014 S550 vehicles manufactured April 11, 2013, through October 14, 2013.  In the affected vehicles, the front seat belt anchor might not be installed correctly allowing it to come loose in a crash. ",
+   "consequence": "If the seat belt anchor comes loose, in the event of a crash, the occupant may not be properly secured, increasing the risk of injury.",
+   "accepted": null
+  },
+  "14V169000": {
+   "date": "2014-04-09",
+   "make": "TOYOTA",
+   "component": "SEATS",
+   "text": "Toyota is recalling certain model year 2006-2010 Yaris vehicles manufactured August 22, 2005, through May 12, 2010, and 2008-2010 Scion xD vehicles manufactured April 4, 2007, through May 12, 2010.  In the affected vehicles, the springs used for the seat rails on the driver's seat and the seat rails of the front passenger seat of three-door models may break. ",
+   "consequence": "If the spring breaks, the seat may not lock in position.  In the event of a vehicle crash, the seat could move increasing the risk of injury to the seat occupant. ",
+   "accepted": null
+  },
+  "14V172000": {
+   "date": "2014-04-04",
+   "make": "MCI",
+   "component": "SEATS",
+   "text": "Motor Coach Industries (MCI) is recalling certain model year 2009-2014 E4500 and J4500 motorcoaches manufactured October 2008 through October 2013, and equipped with passenger seats with 3-point seat belts. The seat track for the second row passenger seats may be missing a weld at the end of the seat track where it enters the frame structure.  ",
+   "consequence": "In the event of a crash, the seat may detach from its floor mounting, increasing the risk of injury to the occupant. ",
+   "accepted": null
+  },
+  "14V198000": {
+   "date": "2014-04-23",
+   "make": "AUTOCAR",
+   "component": "SEATS",
+   "text": "Autocar Industries, LLC (Autocar) is recalling certain model year 2012-2014 Xpert vehicles manufactured July 11, 2011, through March 5, 2014.  During manufacturing, the floor mat may have been captured between the seat brackets and the cab sheet metal at all four connection points.  This could cause the torque on the bolts to relax to below the required torque, allowing them to loosen.  As such, these vehicles do not conform to Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems.\"",
+   "consequence": "Loose bolts may allow the seat to move in the event of a crash, increasing the risk of injury to the seat occupant.",
+   "accepted": null
+  },
+  "14V274000": {
+   "date": "2014-05-22",
+   "make": "TOYOTA",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain model year 2014 Highlander vehicles manufactured April 23, 2014, through April 29, 2014.  The affected vehicles may have a second row right-hand seat assembly that does not fully lock into the inboard seat track in the forward first, second and third adjusting positions.  As such, these vehicles do not conform to Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems.\"",
+   "consequence": "If the seat does not fully lock into the inboard seat track, the seat could move, increasing the risk of injury to an occupant in the event of a crash.",
+   "accepted": null
+  },
+  "14V304000": {
+   "date": "2014-06-04",
+   "make": "VAN HOOL",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Van Hool N.V. (Van Hool) is recalling certain model year 2014-2015 TX40 motorcoaches manufactured January 2014 through June 2014, and TX45 motorcoaches manufactured September 2013 through June 2014.  The driver seat belt assembly may not be properly secured to the B-pillar anchorage and as a result the driver may not be properly restrained in the event of a crash.  As such, the vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard No. 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "If the seat belt is not properly secured to the anchorage, the driver is at an increased  risk of injury in the event of a crash.",
+   "accepted": null
+  },
+  "14V710000": {
+   "date": "2014-11-07",
+   "make": "FORD",
+   "component": "SEATS",
+   "text": "Ford Motor Company (Ford) is recalling certain model year 2014 Ford F-150 and Flex vehicles manufactured March 1, 2014, to May 31, 2014.  The affected vehicles were manufactured with a reduced clearance between the seat frame and the seat track assembly.  This can cause the Occupant Classification System (OCS) to inaccurately register passenger weight and improperly suppress the passenger front airbag when the passenger seat is occupied by an adult passenger.  Thus, these vehicles fail to comply with Federal Motor Vehicle Safety Standard (FMVSS) No. 208, \"Occupant Crash Protection.\"",
+   "consequence": "Improper suppression of the passenger airbag increases the risk of an injury to the seat occupant in the event of a crash necessitating deployment of the front passenger airbag. ",
+   "accepted": null
+  },
+  "14V748000": {
+   "date": "2014-11-24",
+   "make": "CHAMPION",
+   "component": "SEATS",
+   "text": "Champion Bus, Inc. (Champion) is recalling certain model year 2014-2015 LF Transport, HCAC, Defender, Crusader, and Challenger transit buses manufactured September 2, 2014, to October 14, 2014.  The spring nuts used to secure the passenger seats failed durability testing.",
+   "consequence": "Spring nuts that fail to secure the seat and allow seat movement could increase the risk of personal injury in the event of a vehicle crash.",
+   "accepted": null
+  },
+  "14V756000": {
+   "date": "2014-11-26",
+   "make": "FLEETWOOD",
+   "component": "SEATS",
+   "text": "Allied Recreation Group, Inc. (ARG) is recalling certain model year 2014-2015 Fleetwood Excursion vehicles manufactured July 16, 2013, to November 5, 2014, and 2015 Holiday Rambler Ambassador vehicles manufactured August 7, 2014, to October 23, 2014.  On the affected vehicles, a seat pedestal mounting support bracket may not have been installed according to engineering specifications.  Thus, these vehicles fail to comply with the Federal Motor Vehicle Safety Standards (FMVSS) No. 207, \"Seating Systems,\" and No. 210 \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "An incorrectly installed seat pedestal can cause the seat to detach from the floor, failing to retrain the occupant and increasing the risk of occupant injury in the event of a vehicle crash.",
+   "accepted": null
+  },
+  "14V769000": {
+   "date": "2014-12-03",
+   "make": "NOVA BUS",
+   "component": "SEATS",
+   "text": "Nova Bus is recalling certain model year 2012 LFS transit buses manufactured June 27, 2012, to October 15, 2012, and equipped with slim flip-up seats.  In the affected vehicles, the anchor rivnut may not properly secure one end of the seat to the bus wall.  ",
+   "consequence": "If the seat detaches from the wall, there is an increased risk of injury.",
+   "accepted": null
+  },
+  "14V804000": {
+   "date": "2014-12-19",
+   "make": "CADILLAC",
+   "component": "SEATS",
+   "text": "General Motors LLC (GM) is recalling certain model year 2015 Cadillac SRX vehicles manufactured November 11, 2014, to December 3, 2014.  The front driver's seat may have been built with an incorrect seat track bracket.  Drivers' seats with this condition may not be properly attached to the seat track.",
+   "consequence": "The front outboard seat bracket may become disengaged during a vehicle crash, increasing the risk of personal injury.",
+   "accepted": null
+  },
+  "15V050000": {
+   "date": "2015-01-30",
+   "make": "FORD",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Ford Motor Company (Ford) is recalling certain model year 2014 Ford Transit Connect vehicles manufactured November 6, 2013, to September 20, 2014.  In the affected vehicles, the upper seat belt bolts may have been improperly torqued, allowing them to loosen over time.",
+   "consequence": "If the seat belt anchorage fasteners loosen over time, there is an increased risk of personal injury in the event of a crash.",
+   "accepted": null
+  },
+  "15V363000": {
+   "date": "2015-06-10",
+   "make": "WINNEBAGO",
+   "component": "SEATS",
+   "text": "Winnebago Industries, Inc. (Winnebago) is recalling certain model year 2014-2015 Metro Link transit buses manufactured December 20, 2013, to April 9, 2015.  The affected buses may have been built without shims and flat washers on the seat pedestal, allowing the seat to detach from the floor in the event of a crash.",
+   "consequence": "If the seat detaches from the floor during a vehicle crash, the seat occupant would be at an increased risk of personal injury.",
+   "accepted": null
+  },
+  "15V503000": {
+   "date": "2015-08-10",
+   "make": "GOSHEN",
+   "component": "SEATS",
+   "text": "Goshen Coach (Goshen) is recalling certain model year 2014-2015 Pacer, Pacer LS, PacerLTD, GCII, Impulse, Connection, Commander, G-Force, G-Force Access, G-FforceLTD, Sentinel, Sentinel UC, Mainstream Low Floor vehicles manufactured July 1, 2014, to July 27, 2015. The driver and passenger seat mounting space not have been properly tightened. The bolts can come loose and cause the seat to move if involved in a crash. Thus, these vehicles fail to comply with the requirements of the Federal Motor Vehicle Safety Standard (FMVSS) No. 207, \"Seating Systems.\"",
+   "consequence": "The failure of the seat to stay in place in the event of a crash increases the risk of injury to the occupant in that seat.",
+   "accepted": null
+  },
+  "15V533000": {
+   "date": "2015-08-20",
+   "make": "FORD",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Ford Motor Company (Ford) is recalling certain model year 2011-2013 and 2015 Ford F-650, and F-750 trucks manufactured February 14, 2011, to April 28, 2015, and equipped with a 70% fixed bench passenger seat.  The affected vehicles have passenger seat belt anchorage floor attachments that are not installed in the correct location.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "Seat belt anchors that are installed in an incorrect location may increase the risk of occupant injury in the event of a crash.",
+   "accepted": null
+  },
+  "15V556000": {
+   "date": "2015-09-03",
+   "make": "ELDORADO",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Eldorado National-Kansas (Eldorado) is recalling certain model year 2015 Amerivan vehicles built on Toyota Sienna chassis manufactured July 1, 2015, to August 20, 2015.  In the affected vehicles, the Toyota seat belt tab may not properly latch to the Amerivan's Qstem seat belt buckle assembly.  As a result, the seat belt may unlatch unexpectedly when pulled on.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorage.\"",
+   "consequence": "If the seat belt unlatches, the occupant would not be properly restrained and is at an increased risk of injury in the event of a crash.",
+   "accepted": null
+  },
+  "15V653000": {
+   "date": "2015-10-14",
+   "make": "AVION",
+   "component": "SEATS",
+   "text": "The RV Factory LLC (RV Factory) is recalling certain model year 2015-2016 Avion Azure motorhomes manufactured January 1, 2014, to September 24, 2015.  The affected vehicles may have an improperly placed weld on the underfloor seat bracket used to mount the second row seats.  As a result, the bracket may break in a crash.  As such, these vehicles fail to comply with the requirements of Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "If the bracket breaks, the seats may move, increasing the risk of injury in the event of a crash.",
+   "accepted": null
+  },
+  "15V718000": {
+   "date": "2015-10-30",
+   "make": "BMW",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "BMW of North America, LLC (BMW) is recalling certain model year 2016 528i, 528i xDrive, 535i, 535i xDrive, 535d xDrive, M5, 550i, 550i xDrive, and 535d sedans.  The affected vehicles have an inboard lower anchor for child restraints on the left rear seat that may have been bent downwards, preventing the child seat from fully engaging both lower anchors.  As such, these vehicles may fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 225, \"Child Restraint Anchorage Systems.\"",
+   "consequence": "If the child seat is not properly attached to the lower anchors, it can increase the child's risk of injury in the event of a crash.",
+   "accepted": null
+  },
+  "15V806000": {
+   "date": "2015-11-30",
+   "make": "FOREST RIVER",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Forest River, Inc. (Forest River) is recalling certain model year 2014-2016 Legacy motorhomes, models 340BH, 340KP, and 360RB, manufactured September 12, 2013, to September 25, 2015.  The affected vehicles are equipped with a seat belts whose shoulder belt may rest at, or below, the shoulder of the seat occupant.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) 209, \"Seat Belt Assemblies\", and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "If the shoulder belt rests too low on the torso, it can increase the risk of injury in the event of a crash.",
+   "accepted": null
+  },
+  "15V843000": {
+   "date": "2015-12-15",
+   "make": "THOMAS BUILT BUSES",
+   "component": "SEATS",
+   "text": "Daimler Trucks North America, LLC (DTNA) is recalling certain model year 2016-2017 Thomas Built Buses Saf-T-Liner C2, Saf-T-Liner HDX, Minotour DRW and Saf-T-Liner EFX school buses manufactured August 19, 2014, to October 22, 2015, and equipped with certain Syntec S3B Track Mounted Seats in 30\", 36\", 39\" and 45\" widths.  In the event of a severe rear-end collision, the seats may tilt rearward.  As such, these seats fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) 222, \"School Bus Passenger Seating and Crash Protection.\"",
+   "consequence": "In the event of a severe rear-end collision, the seats may tilt rearward and result in injuries to the passenger's knees and/or impede the exiting of the bus.",
+   "accepted": null
+  },
+  "15V862000": {
+   "date": "2015-12-22",
+   "make": "MCI",
+   "component": "SEATS",
+   "text": "Motor Coach Industries (MCI) is recalling certain model year 2016 MCI J4500 motor coaches manufactured August 26, 2015, to December 3, 2015, and  equipped with Kiel passenger seats.  During assembly, one of the seat mounting bolts was installed incorrectly.",
+   "consequence": "In the event of a crash, the seat may detach from its floor mounting, increasing the risk of injury to the seat occupant.",
+   "accepted": null
+  },
+  "15V867000": {
+   "date": "2015-12-22",
+   "make": "FORD",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Ford Motor Company (Ford) is recalling certain model year 2015 Ford F-150 SuperCrew trucks manufactured January 22, 2015, to March 17, 2015.  The affected vehicles may be equipped with driver or front passenger seat belt anchorage assemblies whose pretensioner cable was not properly crimped.  As a result, the seat belts may not properly restrain the seat occupant in the event of a crash.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 209, \"Seat Belt Assemblies\" and 210, \" Seat Belt Assembly Anchorages.\"",
+   "consequence": "An occupant that is not be properly restrained is at an increased risk of injury in the event of a crash.",
+   "accepted": null
+  },
+  "15V876000": {
+   "date": "2015-12-23",
+   "make": "CHEVROLET",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "General Motors LLC (GM) is recalling certain model year 2015 Chevrolet Cruze vehicles manufactured September 24, 2014, to May 29, 2015. In the affected vehicles, one of the driver-side seat belt assembly bolts may not be properly tightened.",
+   "consequence": "An insufficiently torqued bolt may prevent the seat belt from holding the required load in a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "16V010000": {
+   "date": "2016-01-13",
+   "make": "CHAMPION",
+   "component": "SEATS",
+   "text": "Champion Bus, Inc. (Champion) is recalling certain model year 2009-2015 Crusader, Stacked Rail, and CTS RE vehicles manufactured April 5, 2010, to October 14, 2015, equipped with Recaro Ergo-M Commercial Bus Driver Seats.  The affected seats have J-Brackets that may be missing welds which could allow the seat belt anchorage assembly to separate from the J-Bracket. ",
+   "consequence": "If the seatbelt anchorage assembly separates from the J-Bracket, the bus driver may not be properly restrained in the event of a crash increasing their risk of injury.",
+   "accepted": null
+  },
+  "16V011000": {
+   "date": "2016-01-13",
+   "make": "GILLIG",
+   "component": "SEATS",
+   "text": "Gillig LLC (Gillig) is recalling certain model year 2010-2015 Low Floor transit buses manufactured April 1, 2010 to October 30, 2015, equipped with Recaro Ergo-M Commercial Bus Driver Seats.  The affected seats have J-Brackets that may be missing welds which could allow the seat belt anchorage assembly to separate from the J-Bracket. ",
+   "consequence": "If the seatbelt anchorage assembly separates from the J-Bracket, the bus driver may not be properly restrained in the event of a crash increasing their risk of injury.",
+   "accepted": null
+  },
+  "16V012000": {
+   "date": "2016-01-14",
+   "make": "ELDORADO",
+   "component": "SEATS",
+   "text": "Eldorado National-California , Inc. (Eldorado) is recalling certain model year 2010-2015 Axess and EZRM, 2011-2015 XHF, and 2014-2016 Arrivo vehicles equipped with certain Recaro Ergo-M Commercial Bus Driver Seats.  The affected seats have J-Brackets that may be missing welds which could allow the seat belt anchorage assembly to separate from the J-Bracket. ",
+   "consequence": "If the seatbelt anchorage assembly separates from the J-Bracket, the bus driver may not be properly restrained in the event of a crash increasing their risk of injury.",
+   "accepted": null
+  },
+  "16V017000": {
+   "date": "2016-01-19",
+   "make": "ORION",
+   "component": "SEATS",
+   "text": "Daimler Buses North America (DBNA) is recalling certain model year 2010-2012 Orion VII transit buses manufactured April 5, 2010, to October 31, 2012, equipped with certain Recaro Ergo-M Commercial Bus Driver Seats.  The affected seats have J-Brackets that may be missing welds which could allow the seat belt anchorage assembly to separate from the J-Bracket.",
+   "consequence": "If the seatbelt anchorage assembly separates from the J-Bracket, the bus driver may not be properly restrained in the event of a crash, increasing their risk of injury.",
+   "accepted": null
+  },
+  "16V020000": {
+   "date": "2016-01-20",
+   "make": "MCI",
+   "component": "SEATS",
+   "text": "Motor Coach Industries (MCI) is recalling certain model year 2011-2013 and 2015 J4500 coaches manufactured November 18, 2011, to July 10, 2015, 2011-2012 and 2014-2015 D4000 coaches manufactured manufactured September 24, 2010, to September 5, 2015, 2011-2013 and 2015-2016 D4005 coaches manufactured January 17, 2011, to November 23, 2015, 2012-2014 and 2016 D4000ISTV coaches manufactured July 18, 2012, to December 2, 2015, 2010-2016 D4500 coaches manufactured April 15, 2010, to December 18, 2015 and 2011-2016 D4505 coaches manufactured December 15, 2010, to December 4, 2015.   The affected buses are equipped with certain Recaro Ergo-M Commercial Bus Driver Seats that have J-Brackets that may be missing welds which could allow the seat belt anchorage assembly to separate from the J-Bracket. ",
+   "consequence": "If the seatbelt anchorage assembly separates from the J-Bracket, the bus driver may not be properly restrained in the event of a crash increasing their risk of injury.",
+   "accepted": null
+  },
+  "16V022000": {
+   "date": "2016-01-20",
+   "make": "SETRA",
+   "component": "SEATS",
+   "text": "Setra of North America (Setra) is recalling certain model year 2011-2012 S417TC buses manufactured August 2, 2010, to October 3, 2011, and 2012 Setra S407CC buses manufactured August 2, 2010, to July 4, 2011, and equipped with certain Recaro Ergo-M Commercial Bus Driver Seats.  The affected seats have J-Brackets that may be missing welds which could allow the seat belt anchorage assembly to separate from the J-Bracket.",
+   "consequence": "If the seatbelt anchorage assembly separates from the J-Bracket, the bus driver may not be properly restrained in the event of a crash increasing their risk of injury.",
+   "accepted": null
+  },
+  "16V038000": {
+   "date": "2016-01-26",
+   "make": "NABI",
+   "component": "SEATS",
+   "text": "New Flyer Industries, Ltd. (New Flyer) is recalling certain model year 2015 New Flyer MD30, 2012 C35LFR, 2010-2011 D35LFR, NABI 35LFW, 2011 D40LFR, 2010-2012 D60LFR and NABI 31LFW, 2010 C40LF, DE35LF, D40LF, DE40LFA, DE60LFA, GE35LFR and GE40LF, 2009 DE60LF and GE40LFR, 2010-2013 C40LFR, DE60LFR, NABI 416 and NABI 60BRT, 2010-2015 XD35, XDE40, NABI 40LFW and 42BRT, 2011-2015 XD40 and XN40, 2013-2015 XD60, XDE60 and XN35, 2010-2014 XDE35, 2013 XE40, 2012-2015 XN60, equipped with certain Recaro Ergo-M Commercial Bus Driver Seats.  The affected seats have J-Brackets that may be missing welds which could allow the seat belt anchorage assembly to separate from the J-Bracket.",
+   "consequence": "If the seatbelt anchorage assembly separates from the J-Bracket, the bus driver may not be properly restrained in the event of a crash, increasing their risk of injury.",
+   "accepted": null
+  },
+  "16V131000": {
+   "date": "2016-03-04",
+   "make": "PREVOST",
+   "component": "SEATS",
+   "text": "Prevost Cars, Inc. (Prevost) is recalling certain model year 2015-2016 X3-45 vehicles manufactured from October 1, 2014, through February 12, 2016, equipped with American Seating sliding passenger seats. The sliding seats on the affected vehicles may experience cracks between the seat frame and the support pedestal.",
+   "consequence": "A crack in the seat attachment could compromise the structural integrity of the seat, increasing the risk of passenger injury in the event of a crash.",
+   "accepted": null
+  },
+  "16V144000": {
+   "date": "2016-03-09",
+   "make": "VAN HOOL",
+   "component": "SEATS",
+   "text": "Van Hool N.V. (Van Hool) is recalling certain model year 2012 A300L, 2011 C2045, 2011-2013 T2145, 2012-2015 TD925, 2016 TDX25, and 2014-2015 TX45 motor coaches equipped with certain Recaro Ergo-M Commercial Bus Driver Seats.  The affected seats have J-Brackets that may be missing welds which could allow the seat belt anchorage assembly to separate from the J-Bracket.",
+   "consequence": "If the seatbelt anchorage assembly separates from the J-Bracket, the bus driver may not be properly restrained in the event of a crash, increasing their risk of injury.",
+   "accepted": null
+  },
+  "16V172000": {
+   "date": "2016-03-25",
+   "make": "BLUE BIRD",
+   "component": "SEATS",
+   "text": "Blue Bird Body Company (Blue Bird) is recalling certain model year 2011-2017 All American school buses manufactured from August 20, 2010, through December 16, 2015.  Buses with rear side emergency doors have seats over the wheelhouse area whose rear legs may detach from the floor in a crash, resulting in belted occupants traveling forward.  As such, these vehicles fail to conform to the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "If the seat does not allow the occupant to be properly restrained in the event of a crash, they would be at an increased risk of injury.",
+   "accepted": null
+  },
+  "16V191000": {
+   "date": "2016-04-05",
+   "make": "NOVA BUS",
+   "component": "SEATS",
+   "text": "Nova Bus (Nova) is recalling certain model year 2010-2015 Nova LFS transit buses manufactured from August 10, 2010, through November 5, 2015.  The affected seats have J-Brackets that may be missing welds which could allow the seat belt anchorage assembly to separate from the J-Bracket.",
+   "consequence": "If the seat belt anchorage assembly separates from the J-Bracket, the bus driver may not be properly restrained in the event of a crash increasing their risk of injury.",
+   "accepted": null
+  },
+  "16V224000": {
+   "date": "2016-04-19",
+   "make": "ELKHART",
+   "component": "SEATS",
+   "text": "Forest River, Inc. (Forest River) is recalling certain model year 2016 Elkhart ECE4 transit buses manufactured January 13, 2016, to January 26, 2016.  These vehicles are equipped with seats that may separate from the base frame due to bolt failure. ",
+   "consequence": "In the event of a crash, the seat can separate from the base frame, increasing the risk of injury to the seat occupant.",
+   "accepted": null
+  },
+  "16V225000": {
+   "date": "2016-04-19",
+   "make": "GLAVAL BUS",
+   "component": "SEATS",
+   "text": "Forest River, Inc. (Forest River) is recalling certain model year 2016 Glaval Entourage and Universal transit buses manufactured from February 26, 2016, through March 3, 2016.  These vehicles are equipped with seats that may separate from the base frame due to bolt failure.",
+   "consequence": "In the event of a crash, the seat can separate from the base frame, increasing the risk of injury to the seat occupant.",
+   "accepted": null
+  },
+  "16V226000": {
+   "date": "2016-04-20",
+   "make": "STARTRANS",
+   "component": "SEATS",
+   "text": "Forest River, Inc. (Forest River) is recalling certain model year 2016 StarTrans Senator II transit buses manufactured March 18, 2016, to March 21, 2016.  These vehicles are equipped with seats that may separate from the base frame due to bolt failure.",
+   "consequence": "In the event of a crash, the seat can separate from the base frame, increasing the risk of injury to the seat occupant. ",
+   "accepted": null
+  },
+  "16V227000": {
+   "date": "2016-04-20",
+   "make": "STARCRAFT BUS",
+   "component": "SEATS",
+   "text": "Forest River, Inc. (Forest River) is recalling certain model year 2015-2016 Starcraft Prodigy and Quest school buses manufactured January 29, 2016, to February 25, 2016.  These vehicles are equipped with seats that may separate from the base frame due to bolt failure. ",
+   "consequence": "In the event of a crash, the seat can separate from the base frame, increasing the risk of injury to the seat occupant.",
+   "accepted": null
+  },
+  "16V250000": {
+   "date": "2016-04-27",
+   "make": "FORD",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Ford Motor Company (Ford) is recalling certain model year 2016 Ford Fusion vehicles manufactured from March 10, 2016, through March 16, 2016.  The front driver seat track assembly's rear riser may have been improperly welded to the seat track rail, and as a result, the driver may not be adequately restrained in a crash.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 207, \"Seating Systems\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "An improperly welded driver seat riser may fail to adequately restrain the driver during crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "16V265000": {
+   "date": "2016-05-03",
+   "make": "BLUE BIRD",
+   "component": "SEATS",
+   "text": "Blue Bird Body Company (Blue Bird) is recalling certain model year 2017 All American Forward Engine transit buses manufactured February 9, 2016, to February 19, 2016 and one Vision transit bus manufactured on February 1, 2016, equipped with Freedman Integrated Child Seats (ICS) Passenger Seats.  These vehicles are equipped with seats that may separate from the base frame due to bolt failure.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 213, \"Child Restraint Systems.\"",
+   "consequence": "In the event of a crash, the seat can separate from the base frame, increasing the risk of injury to the seat occupant.",
+   "accepted": null
+  },
+  "16V281000": {
+   "date": "2016-05-10",
+   "make": "TURTLE TOP",
+   "component": "SEATS",
+   "text": "Turtle Top is recalling certain model year 2016 Odyssey transit buses manufactured December 17, 2015, to March 29, 2016.  These vehicles are equipped with seats that may separate from the base frame due to bolt failure.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 222, \"School Bus Passenger Seating and Crash Protection\", and 213, \"Child Restraint Systems.\" ",
+   "consequence": "In the event of a crash, the seat can separate from the base frame, increasing the risk of injury to the seat occupant.",
+   "accepted": null
+  },
+  "16V295000": {
+   "date": "2016-05-12",
+   "make": "CHAMPION",
+   "component": "SEATS",
+   "text": "Champion Bus, Inc. (Champion) is recalling certain model year 2016 Champion Bus Challenger shuttle buses manufactured January 29, 2016, to April 4, 2016.  These vehicles are equipped with seats that may separate from the base frame due to bolt failure.  As such, these seats fail to comply with the requirements of Federal Motor Vehicle Safety System (FMVSS) number 222, \"School Bus Passenger Seating and Crash Protection.\"",
+   "consequence": "In the event of a crash, the seat can separate from the base frame, increasing the risk of injury to the seat occupant.",
+   "accepted": null
+  },
+  "16V298000": {
+   "date": "2016-05-13",
+   "make": "SUPREME",
+   "component": "SEATS",
+   "text": "Supreme Corporation (Supreme) is recalling certain model year 2010-2016 Classic American Trolley vehicles manufactured November 19, 2010, to January 29, 2016 and equipped with certain Recaro Ergo-M Commercial Bus Driver Seats.  The affected seats have J-Brackets that may be missing welds which could allow the seat belt anchorage assembly to separate from the J-Bracket.",
+   "consequence": "If the seat belt anchorage assembly separates from the J-Bracket, the bus driver may not be properly restrained in the event of a crash increasing their risk of injury.",
+   "accepted": null
+  },
+  "16V300000": {
+   "date": "2016-05-16",
+   "make": "DODGE",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Chrysler (FCA US LLC) is recalling certain model year 2016 Dodge Grand Caravan and Chrysler Town and Country vehicles manufactured March 16, 2016, to March 17, 2016.  The nuts on the third row seatbacks were incorrectly torqued and may become loose.",
+   "consequence": "If the third row seatback becomes loose, it may separate from the seat frame, increasing the risk of injury.",
+   "accepted": null
+  },
+  "16V309000": {
+   "date": "2016-05-17",
+   "make": "ELDORADO",
+   "component": "SEATS",
+   "text": "Eldorado National-Kansas (Eldorado) is recalling certain model year 2016 Advantage and Aerotech transit buses manufactured January 15, 2016, to January 29, 2016 and built on a Ford chassis.  These vehicles are equipped with seats that may separate from the base frame due to bolt failure.  As such, these seats fail to comply with the requirements of Federal Motor Vehicle Safety System (FMVSS) number 222, \"School Bus Passenger Seating and Crash Protection.\"",
+   "consequence": "In the event of a crash, the seat can separate from the base frame, increasing the risk of injury to the seat occupant.",
+   "accepted": null
+  },
+  "16V310000": {
+   "date": "2016-05-17",
+   "make": "COLLINS",
+   "component": "SEATS",
+   "text": "Collins Bus Corporation (Collins) is recalling certain 2016 DH416 school buses manufactured February 18, 2016, to February 19, 2016 built on Ford chassis, and 2016 DE516 school buses manufactured January 18, 2016, to February 19, 2016 built on Chevrolet chassis.  These vehicles are equipped with seats that may separate from the base frame due to bolt failure.  As such, these seats fail to comply with the requirements of Federal Motor Vehicle Safety System (FMVSS) number 222, \"School Bus Passenger Seating and Crash Protection.\"",
+   "consequence": "In the event of a crash, the seat can separate from the base frame, increasing the risk of injury to the seat occupant.",
+   "accepted": null
+  },
+  "16V452000": {
+   "date": "2016-06-21",
+   "make": "IC BUS",
+   "component": "SEATS",
+   "text": "Navistar, Inc. (Navistar) is recalling certain model year 2016 IC Bus RE school buses manufactured January 25, 2016, to March 31, 2016, equipped with Freedman-brand passenger seats with integrated child seats (ICS).  These seats may separate from the base frame due to bolt failure.  As, such these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 222, \"School Bus Passenger Seating and Crash Protection.\"",
+   "consequence": "In the event of a crash, the seat can separate from the base frame, increasing the risk of injury to the seat occupant.",
+   "accepted": null
+  },
+  "16V520000": {
+   "date": "2016-07-08",
+   "make": "PORSCHE",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Porsche Cars North America, Inc. (Porsche) is recalling certain model year 2015 Porsche 918 Spyder Hybrid Electric vehicles manufactured February 2, 2015 through July 1, 2015.  In the affected vehicles, incorrect screws might have been used when re-installing and/or re-securing the seat belt mount or the seat belt reel during vehicle service. ",
+   "consequence": "In the event of a crash, the incorrect bolts may not keep the seat belts properly anchored to the car, increasing the risk of injury to the seat occupants.",
+   "accepted": null
+  },
+  "16V590000": {
+   "date": "2016-08-10",
+   "make": "JEEP",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Chrysler (FCA US LLC) is recalling certain model year 2014-2016 Jeep Cherokee vehicles manufactured July 29, 2013, to February 5, 2016.  The seat fasteners on the first or second row seats may not have been tightened to the proper torque specification.",
+   "consequence": "Loose fasteners may allow the seats to move, increasing the risk of injury to the seat occupants in the event of a crash.",
+   "accepted": null
+  },
+  "16V794000": {
+   "date": "2016-11-01",
+   "make": "WINNEBAGO",
+   "component": "SEATS",
+   "text": "Winnebago Industries, Inc. (Winnebago) is recalling certain model year 2017 Winnebago View and Itasca Navion motorhomes manufactured March 21, 2016, to September 15, 2016.  The affected vehicles may have loose driver and front passenger seat mounting bolts, possibly allowing the seats to detach from the mounting pedestals.",
+   "consequence": "If the seat detaches from the mounting pedestal, it can increase the risk of injury and crash.",
+   "accepted": null
+  },
+  "16V853000": {
+   "date": "2016-11-28",
+   "make": "MERCEDES-BENZ",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Midwest Automotive Designs, LLC (Midwest) is recalling certain model year 2016 Mercedes Benz Sprinter 2500 and 3500 vehicles manufactured July 1, 2016, to September 30, 2016, equipped with certain left side seat adjusters, model number 486077 manufactured by Atwood.  The affected seat adjusters may allow the seats to move in the event of a crash.  As such, these adjusters fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages\", and 207 \"Seating Systems.\" ",
+   "consequence": "If the seat moves in the event of a crash, the seat occupant would be at an increased risk of injury.",
+   "accepted": null
+  },
+  "17V034000": {
+   "date": "2017-01-13",
+   "make": "RENEGADE RV",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "REV Recreation Group (REV) is recalling certain 2016-2017 Renegade RV Verona, Verona LE and Specialty Sprinter vehicles, 2011-2017 Explorer, Ikon and Core vehicles, 2014-2017 XL, Classic with Garage, Toter Home and Villagio vehicles, 2015-2017 Classic-Equine and Vienna vehicles, and 2011-2016 RSV vehicles.  In the affected motor coaches and motorhomes, the seat belt anchorage hardware may pull out of the floor framing in the event of a crash.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems,\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "In the event of sudden braking or a vehicle crash, the seat belts may detach from the floor framing, increasing the risk of injury.",
+   "accepted": null
+  },
+  "17V152000": {
+   "date": "2017-03-08",
+   "make": "HYUNDAI",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Hyundai Motor America (Hyundai) is recalling certain 2011-2014 Sonata and 2011-2015 Sonata Hybrid vehicles.  In the affected vehicles, the seat belt linkages for both front seat belts may detach from the seat belt anchor pretensioners.",
+   "consequence": "In the event of a crash, if the seat belts detach from the anchor pretensioners, it can increase the risk of injury.",
+   "accepted": null
+  },
+  "17V182000": {
+   "date": "2017-03-15",
+   "make": "RIDE THE DUCKS",
+   "component": "SEATS",
+   "text": "Ride The Ducks International LLC (RTDI) is recalling certain 1996-2014 Stretch Amphibious and Truck Amphibious passenger vehicles.  These vehicles are equipped with 'Captain's Chair'-style driver's seats and non-retractable lap belt seat belt assemblies. The seats, seat belt assemblies and seat belt anchorage systems may not adequately secure the driver in the event of a crash.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems\", 208, \"Occupant Crash Protection\", 209,  \"Seat Belt Assemblies\", and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "If the driver seat, seat belt assemblies, or seat belt anchorages fail to restrain the driver in the event of a crash, it can increase the risk of injury.",
+   "accepted": null
+  },
+  "17V202000": {
+   "date": "2017-03-23",
+   "make": "BLUE BIRD",
+   "component": "SEATS",
+   "text": "Blue Bird Body Company (Blue Bird) is recalling certain 2016 Vision and All American school buses, equipped with certain QS11, QSCR11, QSJ11, and Davenport school bus seats that include three-point lap/shoulder seat belts.   These seats may have a loose or missing D-ring mounting nut, allowing the shoulder belt D-ring to detach in a crash.",
+   "consequence": "A loose or missing shoulder belt D-ring may prevent the seat belt from adequately restraining the seat occupant in the event of a crash,  increasing their risk of injury.",
+   "accepted": null
+  },
+  "17V401000": {
+   "date": "2017-06-26",
+   "make": "FORD",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Ford Motor Company (Ford) is recalling certain 2017 Ford Explorer Police Interceptor vehicles.  The affected vehicles may be missing the two front inboard attachments for the second row seats.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating systems\", and (FMVSS) number 210, \"Seat belt assembly anchorages.\"",
+   "consequence": "Seats with missing inboard attachments may not adequately restrain an occupant in a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "17V528000": {
+   "date": "2017-08-28",
+   "make": "FORD",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Ford Motor Company (Ford) is recalling certain 2017 Focus vehicles.  The rear left side seat back frame may have an insufficient weld between the outboard pivot bracket and the pivot nut joint, resulting in the seat back having reduced strength.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems,\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "The reduced seat back strength may increase the risk of injury in the event of a crash.",
+   "accepted": null
+  },
+  "17V585000": {
+   "date": "2017-09-21",
+   "make": "GLAVAL BUS",
+   "component": "SEATS",
+   "text": "Forest River, Inc. (Forest River) is recalling certain 2017-2018 Glaval Bus Apollo, Commute, Concorde II, Entourage, Legacy, Primetime, Titan II, Titan II Low Floor, and Universal transit buses.  The seats were mounted with washers that may crack and dislodge, resulting in the seats being not securely mounted.",
+   "consequence": "If the seat is loose at the base there would be an increased risk of injury in the event of a sudden stop or crash.",
+   "accepted": null
+  },
+  "17V587000": {
+   "date": "2017-09-21",
+   "make": "THOMAS BUILT BUSES",
+   "component": "SEATS",
+   "text": "Daimler Trucks North America LLC (DTNA) is recalling certain 2014-2018 Thomas Built Buses Saf-T-Liner HDX and Saf-T-Liner C2 school buses.  A reinforcement bracket may be missing from the seats that have 3-point seat belts. ",
+   "consequence": "Without the reinforcement bracket, the seat may not be adequately secured, increasing the risk of injury in a crash.",
+   "accepted": null
+  },
+  "17V589000": {
+   "date": "2017-09-21",
+   "make": "THOMAS BUILT BUSES",
+   "component": "SEATS",
+   "text": "Daimler Trucks North America LLC (DTNA) is recalling certain 2014-2018 Thomas Built Buses Saf-T-Liner HDX and Saf-T-Liner C2 transit buses.  A reinforcement bracket may be missing from the seats that have 3-point seat belts.",
+   "consequence": "Without the reinforcement bracket, the seat may not remain adequately secured, increasing the risk of injury in a crash.",
+   "accepted": null
+  },
+  "17V599000": {
+   "date": "2017-09-25",
+   "make": "FORD",
+   "component": "SEATS",
+   "text": "Ford Motor Company (Ford) is recalling certain 2017 Ford F-150, F-250, F-350, F-450, and F-550 trucks with manually-adjusted front passenger seats.  The seat belt anchor may not be adequately welded to the seat cushion frame.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages,\" and 207, \"Seating Systems.\"",
+   "consequence": "The seat belt buckle weld may fail, preventing the occupants from being properly restrained in the event of a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "17V617000": {
+   "date": "2017-10-04",
+   "make": "HYUNDAI",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Hyundai Motor America (Hyundai) is recalling certain 2011-2014 Sonata and 2011-2015 Sonata Hybrid vehicles previously repaired under recall campaign 17V-152.  The seat belt linkages for both front seat belts may detach from the seat belt anchor pretensioners.",
+   "consequence": "If the seat belt linkage detaches from the seat belt anchorage, it can not properly restrain the occupant in the event of a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "17V639000": {
+   "date": "2017-10-12",
+   "make": "TESLA",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Tesla, Inc. (Tesla) is recalling certain 2016-2017 Model X vehicles.  The left-side, second row, reclining seat backs may not fully latch due to having incorrectly adjusted recliner mechanism cables.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems,\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "If the seat back moves forward in the event of a crash, it can increase the risk of injury.",
+   "accepted": null
+  },
+  "17V659000": {
+   "date": "2017-10-18",
+   "make": "IC BUS",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Navistar, Inc. (Navistar) is recalling certain 2017 IC Bus CE and 2016-2017 IC Bus RE school buses, equipped with certain IMMI school bus seat assemblies equipped with 3-point lap and shoulder belts.  Under load, the seat belt buckle mount rod can fracture.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "In the event of a crash, if the buckle mount rod fractures, the seat occupant may not be restrained, increasing their risk of injury.",
+   "accepted": null
+  },
+  "17V663000": {
+   "date": "2017-10-18",
+   "make": "NISSAN",
+   "component": "SEATS",
+   "text": "Nissan North America, Inc. (Nissan) is recalling certain 2016-2017 Nissan Rogue vehicles.  The recliner joints on the lower seat frame for the rear seats may have improper welds.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standards (FMVSS) number 207, \"Seating Systems,\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "The insufficient welds can increase the risk of injury to the occupants in the event of a crash.",
+   "accepted": null
+  },
+  "17V716000": {
+   "date": "2017-11-14",
+   "make": "NISSAN",
+   "component": "SEATS",
+   "text": "Nissan North America, Inc. (Nissan) is recalling certain 2016 Nissan Rogue vehicles.  The vehicles have front passenger seat frames that may be improperly welded.  As such, these vehicles fail to meet performance requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 202a, \"Head Restraints\" and FMVSS 207, \"Seating Systems.\"",
+   "consequence": "In the event of a crash, the improperly welded seat back frames may increase the risk of injury.",
+   "accepted": null
+  },
+  "17V767000": {
+   "date": "2017-11-29",
+   "make": "FORD",
+   "component": "SEATS",
+   "text": "Ford Motor Company (Ford) is recalling certain 2016 F-150 and Explorer vehicles.  Loose power seat adjuster pivot bolts may cause the front seat cushions to detach and not properly restrain the seat occupant in the event of a crash.",
+   "consequence": "In the event of a crash, a seat occupant that is not properly restrained has an increased risk of injury.",
+   "accepted": null
+  },
+  "17V775000": {
+   "date": "2017-12-01",
+   "make": "FORD",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Ford Motor Company (Ford) is recalling certain 2018 Expedition vehicles.  The second row outboard seats may have excessive forward adjustment capability and/or may have an improperly installed bolt that secures the seat back to the seat base.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 202a, \"Head Restraints\", number 207, \"Seating Systems\", and number 210, \"Seat Belt Anchorage System.\"",
+   "consequence": "If the seat back is not adequately secured, and/or the seat occupant is improperly positioned, there can be an increased risk of injury in a crash.",
+   "accepted": null
+  },
+  "18V101000": {
+   "date": "2018-02-08",
+   "make": "MICRO BIRD",
+   "component": "SEATS",
+   "text": "Corp. Micro Bird Inc. (Micro Bird) is recalling certain 2015-2018 T-Series transit buses.  These vehicles are equipped with at least one three-place seat that has Type 1 (lap belt) seat belts.  In the event of a crash, the seats or seat belt attachments may not remain secured to the floor.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages,\" and number 207, \"Seating Systems.\"",
+   "consequence": "If the seat or seat belt attachments fail in the event of a crash, the seat occupants have an increased risk of injury.",
+   "accepted": null
+  },
+  "18V123000": {
+   "date": "2018-02-20",
+   "make": "TOYOTA",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2017 Toyota Tundra vehicles.  One of the rear split bench seat leg brackets may not have been properly tightened to the vehicle's floor pan, possibly allowing the seat to move in a crash.  A vehicle with an improperly tightened seat leg bracket could fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems,\" 210, \"Seat Belt Assembly Anchorages,\" and 225, \"Child restraint anchorage systems.\" ",
+   "consequence": "If the rear split bench seat moves in a crash, the seat occupant has an increased risk of injury.",
+   "accepted": null
+  },
+  "18V150000": {
+   "date": "2018-03-06",
+   "make": "MERCEDES-BENZ",
+   "component": "SEATS:FRONT ASSEMBLY:RECLINER",
+   "text": "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2018 Mercedes Benz C43 AMG, C63S AMG, E63 S AMG Sedan, and E63S AMG Stationwagon vehicles fitted with AMG performance seats.  The backrest rail and backrest fitting may not be properly welded on the driver and front passenger seats. ",
+   "consequence": "The incorrect welding may result in the seats failing in the event of a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "18V192000": {
+   "date": "2018-03-26",
+   "make": "THOMAS BUILT BUSES",
+   "component": "SEATS",
+   "text": "Daimler Trucks North America LLC (DTNA) is recalling certain 2014-2018 Thomas Built Buses Saf-T-Liner C2, Saf-T-Liner HDX, Saf-T-Liner EFX, and Minotour school buses, equipped with certain Syntec-brand S3B, Non-Restraint, Wall Mounted Seats.  The wall mounting bracket may crack, which may cause the seat to not remain secured in place in the event of a crash.",
+   "consequence": "In the event of a crash, if the seat does not remain secured to the wall, the occupant has an increased risk of an injury.",
+   "accepted": null
+  },
+  "18V193000": {
+   "date": "2018-03-26",
+   "make": "THOMAS BUILT BUSES",
+   "component": "SEATS",
+   "text": "Daimler Trucks North America LLC (DTNA) is recalling certain 2014-2018 Thomas Built Buses Saf-T-Liner C2, Saf-T-Liner HDX, Saf-T-Liner EFX, and Minotour transit buses, equipped with certain Syntec-brand S3B, Non-Restraint, Wall Mounted Seats. The  wall mounting bracket may crack, which may cause the seat to not remain secured in place in the event of a crash. ",
+   "consequence": "In the event of a crash, if the seat does not remain secured to the wall, the occupant has an increased risk of an injury.",
+   "accepted": null
+  },
+  "18V221000": {
+   "date": "2018-04-05",
+   "make": "HONDA",
+   "component": "SEATS",
+   "text": "Honda (American Honda Motor Co.) is recalling certain 2018 Honda Pilot and Ridgeline vehicles and 2018 Acura MDX vehicles.  The front driver and passenger powered seats in the Honda vehicles and the driver powered seats in the Acura vehicles may have been assembled with improperly manufactured rivets.  In the event of a crash, the rivets can break causing the seats not to be secured to the floor.  As such, these vehicles may fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems,\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "In the event of a crash, if the seat does not remain secured to the floor, the seat occupant has an increased risk of injury.",
+   "accepted": null
+  },
+  "18V231000": {
+   "date": "2018-04-12",
+   "make": "JEEP",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Chrysler (FCA US LLC) is recalling certain 2018 Jeep Wrangler vehicles.  The rear under body ladder rail may corrode, possibly reducing the strength of the rear floor pan and causing the left rear seat mount to become loose.",
+   "consequence": "If the floor pan strength is reduced and/or the rear seat mount becomes loose, the rear seat may detach in a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "18V253000": {
+   "date": "2018-04-19",
+   "make": "THOMAS BUILT BUSES",
+   "component": "SEATS",
+   "text": "Daimler Trucks North America LLC (DTNA) is recalling certain 2014-2018 Thomas Built Buses Saf-T-Liner C2, Saf-T-Liner HDX, Saf-T-Liner EFX, and Minotour school buses equipped with S3B Restraint Wall Mounted Seats.  The wall mounting bracket may crack, causing the seat to not remain secured in place in the event of a crash.",
+   "consequence": "In the event of a crash, if the seat does not remain secured to the wall, the occupant has an increased risk of an injury.",
+   "accepted": null
+  },
+  "18V254000": {
+   "date": "2018-04-19",
+   "make": "THOMAS BUILT BUSES",
+   "component": "SEATS",
+   "text": "Daimler Trucks North America LLC (DTNA) is recalling certain 2014-2018 Thomas Built Buses Saf-T-Liner C2, Saf-T-Liner EFX, Saf-T-Liner HDX, and Minotour transit buses, equipped with certain S3B Restraint Wall Mounted Seats.  The wall mounting bracket may crack, causing the seat to not remain secured in place in the event of a crash.",
+   "consequence": "In the event of a crash, if the seat does not remain secured to the wall, the occupant has an increased risk of an injury.",
+   "accepted": null
+  },
+  "18V266000": {
+   "date": "2018-04-26",
+   "make": "HONDA",
+   "component": "SEATS",
+   "text": "Honda (American Honda Motor Co.) is recalling certain 2017 Honda Civic Hatchback and Civic Type R vehicles.  Driver and front passenger seatback pads sold as replacement service parts were made without slit openings for the seat-mounted side air bags. In the event of a crash necessitating air bag deployment, the seatback pad would interfere and adversely affect air bag performance.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 214, \"Side Impact Protection.\"",
+   "consequence": "If the seat-mounted air bags cannot not deploy correctly in the event of a crash, there would be an increased risk of injury.",
+   "accepted": null
+  },
+  "18V293000": {
+   "date": "2018-05-03",
+   "make": "IC BUS",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Navistar, Inc. (Navistar) is recalling certain 2018-2019 International WorkStar, DuraStar, LoneStar, LT, ProStar, RH and IC Bus HC, 2018 International TranStar, 2019 International HV and MV trucks and transit buses.  The front driver and passenger seat belt anchor D-ring bolt may break in the event of a crash.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "If the D-ring bolt breaks during a crash, the seat occupant may not be properly restrained, increasing their risk of injury.",
+   "accepted": null
+  },
+  "18V342000": {
+   "date": "2018-05-27",
+   "make": "CHEVROLET",
+   "component": "SEATS",
+   "text": "General Motors LLC (GM) is recalling certain 2018 Chevrolet Sonic vehicles.  A joint in the driver's seat-back frame may not be properly welded, reducing the strength of the seat-back frame.",
+   "consequence": "In the event of a rear-impact crash, the seat-back may fail, increasing the risk of injury.",
+   "accepted": null
+  },
+  "18V355000": {
+   "date": "2018-05-30",
+   "make": "INFINITI",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Nissan North America, Inc. (Nissan) is recalling certain 2018 Infiniti QX30 vehicles.  The bolt securing the right-hand side lower seat belt anchorage may have been incorrectly installed during production.  This can result in the lower seat belt anchorage detaching in a crash.  As such, these vehicles fail to comply with certain requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages\", number 209, \"Seat Belt Assemblies, and number 208, \"Occupant Crash Protection.\"",
+   "consequence": "If the lower seat belt anchorage detaches in a crash, it can increase the risk of injury.",
+   "accepted": null
+  },
+  "18V437000": {
+   "date": "2018-06-28",
+   "make": "CADILLAC",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "General Motors LLC (GM) is recalling certain 2016-2018 Cadillac CT6 vehicles.  The inboard child seat anchorage bars may have had excess structural adhesive applied during assembly, which can interfere with the installation of a child seat.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 225, \"Child Restraint Anchorage Systems.\"",
+   "consequence": "If the child seat cannot be attached correctly to the anchorage bar, there is an increased the risk of injury.",
+   "accepted": null
+  },
+  "18V561000": {
+   "date": "2018-08-23",
+   "make": "THOMAS BUILT BUSES",
+   "component": "SEATS",
+   "text": "Daimler Trucks North America LLC (DTNA) is recalling certain 2017-2019 Thomas Built Buses Saf-T-Liner C2 school buses, equipped with S3B 45\" Restraint School Bus Seats.  In the event of a crash, the seat's foot may pull through the bolted joint at the bus floor.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "In the event of a crash, if the seat detaches from the floor, it can increase the risk of injury.",
+   "accepted": null
+  },
+  "18V798000": {
+   "date": "2018-11-12",
+   "make": "CHAMPION",
+   "component": "SEATS",
+   "text": "Champion Bus, Inc. (Champion) is recalling certain 2017-2018 Champion Challenger, Defender, LF Transport, Goshen G-Force, and Impulse transit buses, equipped with Freedman GO-ES Foldaway Seats, part numbers 43705, 45467, 48923, and 75719.  When the back seat cushion is rotated from the stowed position to the upright position, the seat cushion may not remain locked into place when under load, such as in a crash or a sudden stop.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems,\" and number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "In the event of a crash, if the seat back moves, the seat occupant has an increased risk of injury.",
+   "accepted": null
+  },
+  "18V799000": {
+   "date": "2018-11-12",
+   "make": "STARCRAFT BUS",
+   "component": "SEATS",
+   "text": "Forest River, Inc. (Forest River) is recalling certain 2017 Starcraft Senator II, 2016-2018 Starcraft Allstar, 2017-2018 Starcraft Starlite, and 2019 Starcraft Starquest transit buses,  equipped with Freedman GO-ES Foldaway Seats, part numbers 43705, 45467, 48923, and 75719.  When the back seat cushion is rotated from the stowed position to the upright position, the seat cushion may not remain locked into place when under load, such as in a crash or a sudden stop.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems,\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "In the event of a crash, if the seat back moves, the seat occupant has an increased risk of injury.",
+   "accepted": null
+  },
+  "18V803000": {
+   "date": "2018-11-14",
+   "make": "AUDI",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Volkswagen Group of America, Inc. (Volkswagen) is recalling certain 2018 Volkswagen e-Golf and Golf R vehicles, and Audi A3 Sedan and RS3 vehicles.  The rear seat frame head restraint guide sleeves may be incorrectly welded to the seat frame.",
+   "consequence": "If the guide sleeves are incorrectly welded, in the event of a crash, the rear seat head restraints may have reduced stability, increasing the risk of injury.",
+   "accepted": null
+  },
+  "18V805000": {
+   "date": "2018-11-14",
+   "make": "FORD",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Ford Motor Company (Ford) is recalling certain 2018 Lincoln Navigator, and Ford Expedition vehicles.  The second row center seat track assemblies may be missing one or both of the J-Channel reinforcement brackets, possibly allowing the seat to move in the event of a crash.",
+   "consequence": "In the event of a crash, a seat that moves may not properly restrain the seat occupant, increasing their risk of injury.",
+   "accepted": null
+  },
+  "18V822000": {
+   "date": "2018-11-20",
+   "make": "RAM",
+   "component": "SEATS",
+   "text": "Chrysler (FCA US LLC) is recalling certain 2019 RAM 1500 trucks.  The seat track position sensor on the manually-adjusted passenger seats may come loose and out of position, preventing the sensor from detecting if the seat is in the full-forward position.",
+   "consequence": "If the sensor cannot identify that the seat is in the full-forward position and adjust the frontal air bag deployment accordingly, there would be an increased the risk of a injury in the event of a crash.",
+   "accepted": null
+  },
+  "18V846000": {
+   "date": "2018-11-28",
+   "make": "BLUE BIRD",
+   "component": "SEATS",
+   "text": "Blue Bird Body Company (Blue Bird) is recalling certain 2020 Blue Bird All American and 2019-2020 Blue Bird Vision school buses, equipped with certain HSM NextGen 45\" 3PT school bus seats, part number GenQ3-45 LH.  There may be an insufficient number of bolts attaching the seat to the bus floor, allowing the seat to detach from the bus floor in the event of a crash.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "In the event of a crash, if the bus seat detaches from the floor, it can increase the risk of injury.",
+   "accepted": null
+  },
+  "18V875000": {
+   "date": "2018-12-07",
+   "make": "MICRO BIRD",
+   "component": "SEATS",
+   "text": "Corp. Micro Bird Inc (Micro Bird) is recalling certain 2015-2018 Micro Bird CT Series buses, equipped with Freedman GO-ES Foldaway Seats, part numbers 43705, 45467, 48923, and 75719.  When the back seat cushion is rotated from the stowed position to the upright position, the seat cushion may not remain locked into place when under load, such as in a crash or a sudden stop.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems,\" and number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "In the event of a crash, if the seat back moves, the seat occupant has an increased risk of injury.",
+   "accepted": null
+  },
+  "18V926000": {
+   "date": "2018-12-18",
+   "make": "ELDORADO",
+   "component": "SEATS",
+   "text": "Eldorado National-California, Inc is recalling certain 2017-2018 Arrivo, EZR Max BRT and Passport buses.  When the back seat cushion is rotated from the stowed position to the upright position, the seat cushion may not remain locked into place when under load, such as in a crash or a sudden stop.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems,\" and number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "In the event of a crash, if the seat back moves, the seat occupant has an increased risk of injury.",
+   "accepted": null
+  },
+  "19V023000": {
+   "date": "2019-01-02",
+   "make": "FORD",
+   "component": "SEATS",
+   "text": "Ford Motor Company (Ford) is recalling certain 2019 Ford EcoSport vehicles.  The front seat frames may have been improperly welded, resulting in the seat back being improperly secured.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems,\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "A loose seat back can increase the risk of injury in a crash.",
+   "accepted": null
+  },
+  "19V132000": {
+   "date": "2019-02-26",
+   "make": "MERCEDES-BENZ",
+   "component": "SEATS",
+   "text": "Mercedes-Benz USA, LLC (Mercedes) is recalling certain 2018-2019 GLA-250 and GLA250 4MATIC vehicles.  An incorrect rear seat back covering carpet could have been installed on the split-rear seat back.  As a result, the child seat anchorage point (top tether) on the center positon of the rear seat may be covered and inaccessible for use.  As such, these vehicles fail to comply to Federal Motor Safety Standard (FMVSS) number 225, \"Child Restraint Anchorage Systems.\"",
+   "consequence": "If the upper anchorage point is covered, the child seat will not be able to be secured as intended in the center position of the rear seat, increasing the risk of injury in the event of a crash.",
+   "accepted": null
+  },
+  "19V145000": {
+   "date": "2019-02-28",
+   "make": "DIAMOND COACH",
+   "component": "SEATS",
+   "text": "Diamond Coach Corporation (Diamond Coach) is recalling certain 2018 Transit MPV/VTUM and 2018 PT 2000 transit buses equipped with Freedman GO-ES Foldaway Seats.  When the back seat cushion is rotated from the stowed position to the upright position, the seat cushion may not remain locked into place when under load, such as in a crash or a sudden stop.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems,\" and number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "In the event of a crash, if the seat back moves, the seat occupant has an increased risk of injury.",
+   "accepted": null
+  },
+  "19V150000": {
+   "date": "2019-03-01",
+   "make": "ELKHART",
+   "component": "SEATS",
+   "text": "Forest River, Inc. (Forest River) is recalling certain 2016-2019 Elkhart ECE3 and ECE4 buses, equipped with Freedman GO-ES Foldaway Seats.  When the back seat cushion is rotated from the stowed position to the upright position, the seat cushion may not remain locked into place when under load, such as in a crash or a sudden stop.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems,\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "In the event of a crash, if the seat back moves, the seat occupant has an increased risk of injury.",
+   "accepted": null
+  },
+  "19V248000": {
+   "date": "2019-03-28",
+   "make": "JEEP",
+   "component": "SEATS",
+   "text": "Chrysler (FCA US LLC) is recalling certain 2019 Jeep Cherokee vehicles.  The front passenger seat mounting bolts may be loose. ",
+   "consequence": "In the event of a crash, the seat may move, increasing the risk of injury.",
+   "accepted": null
+  },
+  "19V415000": {
+   "date": "2019-06-05",
+   "make": "AUDI",
+   "component": "SEATS",
+   "text": "Volkswagen Group of America, Inc. (Audi) is recalling certain 2019 Audi A8 vehicles equipped with rear relaxation seats.  The front passenger seat track rivet may fail and cause the spindle bracket to separate.",
+   "consequence": "A failure of the seat track rivet increases the risk of injury during a crash. ",
+   "accepted": null
+  },
+  "19V450000": {
+   "date": "2019-06-13",
+   "make": "ROADTREK",
+   "component": "SEATS",
+   "text": "Erwin Hymer Group North America, Inc. (Erwin Hymer) is recalling 2013-2019 Roadtrek E-Trek, RS Adventurous, CS Adventurous, and TS Adventurous motorhomes built on Sprinter chassis and equipped with one or two second row captain's chairs, with integrated seat belts.  The seat pedestal base anchor brackets to the chassis fame may not have enough strength to prevent the seat and seat belt from moving in the event of a crash.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages\" and 207, \"Seating Systems.\"",
+   "consequence": "In the event of a crash, the second-row captain seats may not provide adequate protection for occupants, increasing their risk of injury. ",
+   "accepted": null
+  },
+  "19V542000": {
+   "date": "2019-07-24",
+   "make": "GLAVAL BUS",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Forest River, Inc. (Forest River) is recalling certain 2019 Glaval Concorde II, Entourage, Legacy, Primetime, Universal, Commute,  Startrans Candidate II, P/S2, Senator II, Senator II HD, Senator II MPV, and MFSAB buses.  The driver's upper seat belt restraint and bottom retractor anchor bolts may not have been fully tightened during manufacturing, and, as a result, the bolts may loosen. ",
+   "consequence": "If the bolts loosen, the seat belt assembly may fail to restrain the occupant in the event of a crash, increasing their risk of injury. ",
+   "accepted": null
+  },
+  "19V680000": {
+   "date": "2019-09-26",
+   "make": "JEEP",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Chrysler (FCA US LLC) is recalling certain 2011-2018 Jeep Wrangler right hand drive vehicles.  The driver's seat belt buckle mounting strap may fracture and separate from the seat frame.",
+   "consequence": "A separated or severed seat belt buckle strap will result in an inoperable seat belt, increasing the risk of injury in the event of a crash.",
+   "accepted": null
+  },
+  "19V759000": {
+   "date": "2019-10-24",
+   "make": "DODGE",
+   "component": "SEATS",
+   "text": "Chrysler (FCA US LLC) is recalling certain 2019 Dodge Grand Caravan vehicles.  The welds on the outboard rear seat strikers for the second row bench and second row bucket seats may fail during a front impact crash.  The front outboard seat strikers for the third row bench seats may fail in the event of a rear impact crash.  In addition, the second row bench and second row bucket seats may not withstand the required loads.",
+   "consequence": "If the seat strikers fail, the seat or seat belt may not adequately restrain the occupant, increasing the risk of injury.",
+   "accepted": null
+  },
+  "19V766000": {
+   "date": "2019-10-25",
+   "make": "FORD",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Ford Motor Company (Ford) is recalling certain 2019 Edge vehicles.  The driver-side seat belt pretensioner anchor may have been improperly crimped, possibly resulting in the seat belt webbing detaching from the anchor in the event of a crash.",
+   "consequence": "In the event of a crash, seat belt webbing that detaches from the anchor will not properly restrain the driver, increasing their risk of injury.",
+   "accepted": null
+  },
+  "20V053000": {
+   "date": "2020-01-30",
+   "make": "LAND ROVER",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Jaguar Land Rover North America, LLC (Land Rover) is recalling certain 2020 Discovery vehicles.  The second row seat frame assembly may be missing fasteners, resulting in a seat frame with insufficient strength.",
+   "consequence": "In the event of a crash, the seats may not properly secure the occupants, increasing their risk of injury. ",
+   "accepted": null
+  },
+  "20V082000": {
+   "date": "2020-02-13",
+   "make": "JAGUAR",
+   "component": "SEATS",
+   "text": "Jaguar Land Rover North America, LLC (Jaguar) is recalling one 2020 I-Pace vehicle.  The front passenger seat frame may be missing fasteners, resulting in a seat frame with insufficient strength.",
+   "consequence": "In the event of a crash, the seat may not properly secure the occupant, increasing their risk of injury. ",
+   "accepted": null
+  },
+  "20V333000": {
+   "date": "2020-06-09",
+   "make": "LION",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Lion Electric Company (Lion) is recalling certain 2012-2020 Lion C and Lion 360 hybrid electric school buses.  The driver's seat belt anchor may have been attached with incorrect hardware, possibly causing the seat belt to not be anchored properly.",
+   "consequence": "In the event of a crash, a seat belt that is not be properly anchored can increase the risk of injury.",
+   "accepted": null
+  },
+  "20V366000": {
+   "date": "2020-06-23",
+   "make": "FORD",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Ford Motor Company (Ford) is recalling certain 2020 Ford Expedition and Lincoln Navigator vehicles.  The attachment bracket for the driver's side second-row seat headrest may not have been sufficiently welded to the seat frame.  As such, these vehicles fail to comply with Federal Motor Vehicle Safety Standard number 202, \"Head Restraints.\"",
+   "consequence": "An improperly welded headrest bracket may have reduced strength and may not adequately restrain an occupant in a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "20V407000": {
+   "date": "2020-07-15",
+   "make": "BLUE BIRD",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Blue Bird Body Company (Blue Bird) is recalling certain 2019-2021 Vision and All-American transit buses.  The three-point seatbelt assembly may have been installed without reinforcing washers under the floor at the anchorage point, possibly preventing the assembly from remaining anchored in the event of a crash.  As such, these vehicles fail to comply with Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "In the event of a crash, seat belt anchorages that do not remain secured increase the risk of injury to those seat occupants.",
+   "accepted": null
+  },
+  "20V409000": {
+   "date": "2020-07-15",
+   "make": "BLUE BIRD",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Blue Bird Body Company (Blue Bird) is recalling certain 2018-2021 All-American and 2019-2021 Vision school buses.  The three-point seatbelt assembly may have been installed without reinforcing washers under the floor at the anchorage point, possibly preventing the assembly from remaining anchored in the event of a crash.  As such, these vehicles fail to comply with Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "In the event of a crash, seat belt anchorages that do not remain secured increase the risk of injury to those seat occupants.",
+   "accepted": null
+  },
+  "20V430000": {
+   "date": "2020-07-24",
+   "make": "MERCEDES-BENZ",
+   "component": "SEATS",
+   "text": "Mercedes-Benz USA, LLC. (MBUSA) is recalling one 2020 GLE 350 vehicle.  One of four bolts securing the driver's seat may not have been installed correctly and may fail.",
+   "consequence": "If a driver's seat fastener bolt fails, the seat may not be properly secured, increasing the risk of injury in a crash.",
+   "accepted": null
+  },
+  "20V458000": {
+   "date": "2020-08-05",
+   "make": "THOR MOTOR COACH",
+   "component": "SEATS",
+   "text": "Thor Motor Coach (TMC) is recalling certain 2020-2021 Daybreak 23DB, 2018-2021 Four Winds 23U, and 2018-2021 Chateau 23U motorhomes.  Bolts of the wrong size were used to secure the barrel chair pedestals, allowing the pedestal to separate from the floor in the event of a crash.  As such, these motorhomes fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 207, \"Seating Systems\" and number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "If the pedestal were to separate from the floor during a crash, the seat belt anchorages may fail, increasing the risk of injury.",
+   "accepted": null
+  },
+  "20V558000": {
+   "date": "2020-09-14",
+   "make": "MERCEDES-BENZ",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2020 GLB250 vehicles.  The second row seat may not be correctly aligned within the seat track on one side, possibly causing the seat to not lock properly into place.",
+   "consequence": "If the second row seat is not locked into place, there could be an increased risk of injury to the seat occupants in a crash.",
+   "accepted": null
+  },
+  "20V633000": {
+   "date": "2020-10-14",
+   "make": "TOYOTA",
+   "component": "SEATS",
+   "text": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020 Highlander and Highlander hybrid vehicles.  Incorrect seat trim covers on one or both of the front seats can prevent the seat-mounted side air bag from deploying properly.",
+   "consequence": "Improper deployment of the seat-mounted side air bag increases the risk of injury in the event of a crash.",
+   "accepted": null
+  },
+  "20V644000": {
+   "date": "2020-10-19",
+   "make": "AUDI",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Volkswagen Group of America, Inc. (Audi) is recalling one 2020 Audi Q3 vehicle.  The driver's seat frame may have incorrectly been bolted to the seat rail.",
+   "consequence": "The incorrect bolt connection could fail, increasing the risk of injury in the event of a crash.",
+   "accepted": null
+  },
+  "20V811000": {
+   "date": "2020-12-23",
+   "make": "CHEVROLET",
+   "component": "SEAT BELTS:CRITICAL FASTENERS",
+   "text": "General Motors, LLC (GM) is recalling certain 2020 Chevrolet Bolt EV and 2021 GMC Canyon and Sierra 1500, 2500 and 3500, Yukon, Yukon XL, Cadillac Escalade and Escalade ESV and Chevrolet Blazer, Camaro, Colorado, Equinox, Silverado 1500, 2500 and 3500, Suburban and Tahoe vehicles.  Incorrect bolts may have been used at one or more fastening locations to secure the seat belts to the vehicle.  If an incorrect bolt was used, the seat belt may not be properly attached to the vehicle.",
+   "consequence": "If a seat belt assembly is not properly attached to the vehicle, the seat belt may not properly restrain an occupant in the event of a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "21V038000": {
+   "date": "2021-02-01",
+   "make": "VOLKSWAGEN",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Volkswagen Group of America, Inc. (Volkswagen) is recalling certain 2021 Volkswagen Tiguan Long Wheelbase and Jetta vehicles.  Bolts may be missing from the front seat tracks.",
+   "consequence": "The seat can move front and back without restriction if bolts are missing, increasing the risk of injury during a crash.",
+   "accepted": null
+  },
+  "21V070000": {
+   "date": "2021-02-12",
+   "make": "BLUE BIRD",
+   "component": "SEAT BELTS:REAR/OTHER:ANCHORAGE",
+   "text": "Blue Bird Body Company (Blue Bird) is recalling certain 2020-2022 Vision and All American buses.  The seats with integrated 3-point seat belts may have been installed incorrectly.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "An incorrectly installed seat can increase the risk of injury in the event of a crash.",
+   "accepted": null
+  },
+  "21V183000": {
+   "date": "2021-03-17",
+   "make": "DEMERS AMBULANCES",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Braun Ambulances is recalling certain 2019 and 2021 MX170E Ford E-Series, and 2019-2020 MXP170E Dodge Ram 5500 Demers Ambulance vehicles equipped with a sliding attendant seat on the passenger-side of the ambulance patient compartment.  The locking pin assembly in the sliding attendant seat may fail under certain loading conditions.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 207, \"Seating Systems\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "If the locking pin fails, the occupant may not be sufficiently restrained during a crash, increasing the risk of an injury.",
+   "accepted": null
+  },
+  "21V388000": {
+   "date": "2021-05-25",
+   "make": "TESLA",
+   "component": "SEAT BELTS:CRITICAL FASTENERS",
+   "text": "Tesla, Inc. (Tesla) is recalling certain 2019-2021 Model Y vehicles.  One or both fasteners that secure the left and right second row seat belt retractors may not be properly attached. ",
+   "consequence": "Improperly attached fasteners may prevent the seat belt retention system from performing as designed, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "21V389000": {
+   "date": "2021-05-25",
+   "make": "TESLA",
+   "component": "SEAT BELTS:CRITICAL FASTENERS",
+   "text": "Tesla, Inc. (Tesla) is recalling certain 2018-2020 Model 3 and 2019-2021 Model Y vehicles.  One or both fasteners that secure the front seat shoulder belt to the b-pillar may not be properly attached.",
+   "consequence": "An improperly attached fastener may prevent the seat belt system from performing as designed, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "21V474000": {
+   "date": "2021-06-24",
+   "make": "NISSAN",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Nissan North America, Inc. (Nissan) is recalling certain 2021 Rogue vehicles.  The second-row upper tether wires may have been improperly welded to the seatback frame, preventing a child seat from being securely anchored.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 225, \"Child Restraint Anchorage Systems.\" ",
+   "consequence": "An insecurely anchored child seat can move during a sudden stop or crash, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "21V485000": {
+   "date": "2021-06-28",
+   "make": "PREVOST",
+   "component": "SEAT BELTS:CRITICAL FASTENERS",
+   "text": "Prevost Cars, Inc. (Prevost) is recalling certain 2021-2022 X3-45 Commuter Coach buses.  The passenger seats may have an attachment improperly clamped to the wall rail on the outboard side.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"   ",
+   "consequence": "Unsecured seats may not properly restrain occupants during a crash, increasing the risk of injury.  ",
+   "accepted": null
+  },
+  "21V649000": {
+   "date": "2021-08-20",
+   "make": "CADILLAC",
+   "component": "SEAT BELTS:CRITICAL FASTENERS",
+   "text": "General Motors, LLC (GM) is recalling certain 2016-2021 Chevrolet Malibu and 2019-2021 Cadillac XT4 vehicles.  The rear seat belt retractors may be improperly secured with loose or missing fasteners.",
+   "consequence": "An improperly secured seat belt retractor may not function properly in a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "21V680000": {
+   "date": "2021-11-05",
+   "make": "TIFFIN",
+   "component": "SEAT BELTS:REAR/OTHER:ANCHORAGE",
+   "text": "Tiffin Motorhomes, Inc. (Tiffin) is recalling certain 2018-2022 Allegro Breeze, Allegro Red, Allegro, Allegro Bus, Phaeton, and 2018-2021 Zephyr recreational vehicles.  The sofa seat belts may not have been installed correctly, which could result in unsecured passengers.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "Unsecured passengers have an increased risk of injury in the event of a crash.",
+   "accepted": null
+  },
+  "21V743000": {
+   "date": "2021-09-23",
+   "make": "NISSAN",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Nissan North America, Inc. (Nissan) is recalling certain 2022 Pathfinder vehicles.  The second-row seat back frames may have insufficient welds that could separate. ",
+   "consequence": "Seat backs with separated welds may fail to adequately restrain occupants during a crash, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "21V750000": {
+   "date": "2021-09-27",
+   "make": "MAZDA",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Mazda North American Operations (Mazda) is recalling certain 2020-2021 CX-9 vehicles equipped with 60/40 split bench second-row seats.  The left-side second-row seat may unexpectedly slide forward during a crash.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "A seat that slides forward during a crash can transfer excessive force onto a belted occupant, increasing their risk of injury.",
+   "accepted": null
+  },
+  "21V765000": {
+   "date": "2021-09-30",
+   "make": "FORD",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Ford Motor Company (Ford) is recalling certain 2020-2021 Ranger Super Cab vehicles equipped with rear seats containing fixed head restraints.  The fixed head restraints may interfere with proper installation of certain types of child seats.  Additionally, the child seat may not attach properly to the lower-rear anchors.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 225, \"Child Restraint Anchorage System.\"",
+   "consequence": "An improperly attached child seat can increase the risk of injury in a crash.",
+   "accepted": null
+  },
+  "21V958000": {
+   "date": "2021-12-09",
+   "make": "NISSAN",
+   "component": "SEAT BELTS:CRITICAL FASTENERS",
+   "text": "Nissan North America, Inc. (Nissan) is recalling certain 2022 Frontier vehicles.  The seat belt bracket mounting bolts on the left-rear seat may have been incorrectly tightened.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 207, \"Seating Systems,\" 209, \"Seatbelt Assemblies,\" and 210, \"Seat Belt Assembly Anchorages.\"  ",
+   "consequence": "During a crash, a loose seat belt bracket may break, causing a loss of seat belt restraint and increasing the risk of injury. ",
+   "accepted": null
+  },
+  "21V979000": {
+   "date": "2021-12-16",
+   "make": "FORD",
+   "component": "SEAT BELTS:REAR/OTHER:ANCHORAGE",
+   "text": "Ford Motor Company (Ford) is recalling certain 2021-2022 Mustang Mach-E and 2022 Maverick vehicles.  The rear seat belt buckles may not be properly attached to the rear floor assembly.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 208, \"Occupant Crash Protection,\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "Improperly attached seat belts may not adequately restrain an occupant in a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "22V084000": {
+   "date": "2022-02-16",
+   "make": "AUDI",
+   "component": "SEAT BELTS:REAR/OTHER:ANCHORAGE",
+   "text": "Volkswagen Group of America, Inc. (Audi) is recalling certain 2022 E-Tron GT vehicles.  The center seat belt buckle wiring harness may obstruct access to the right rear seat lower child seat anchors, preventing a child seat from being properly secured.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 225, \"Child Restraint Anchorage Systems.\" ",
+   "consequence": "An improperly secured child seat increases the risk of injury during a crash. ",
+   "accepted": null
+  },
+  "22V100000": {
+   "date": "2022-02-22",
+   "make": "PORSCHE",
+   "component": "SEAT BELTS:REAR/OTHER:ANCHORAGE",
+   "text": "Porsche Cars North America, Inc. (Porsche) is recalling certain 2020-2021 Taycan vehicles equipped with an optional rear center seat.  The center seat belt buckle wiring harness may obstruct access to the right rear seat lower child seat anchors, preventing a child seat from being properly secured.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 225, \"Child Restraint Anchorage Systems.\" ",
+   "consequence": "An improperly secured child seat increases the risk of injury during a crash. ",
+   "accepted": null
+  },
+  "22V111000": {
+   "date": "2022-02-24",
+   "make": "NISSAN",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Nissan North America, Inc. (Nissan) is recalling certain 2022 INFINITI QX60 and Nissan Pathfinder vehicles.  The second-row seat track may be missing a mounting bolt.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "A missing mounting bolt may allow the seat track to move during a crash, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "22V153000": {
+   "date": "2022-03-11",
+   "make": "THOMAS BUILT BUSES",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Daimler Trucks North America, LLC (DTNA) is recalling certain 2020-2023 Thomas Built Buses Saf-T-Liner EFX School Buses.   The passenger seat mounting bolts may break due to improperly placed mounting that allows contact with the chassis cross member bolts.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 210, \"Seat Belt Assembly Anchorage\" and 222, \"School Bus Passenger Seating and Crash Protection.\"",
+   "consequence": "A seat with broken mounting bolts may not properly restrain an occupant in a crash, increasing their risk of injury.",
+   "accepted": null
+  },
+  "22V180000": {
+   "date": "2022-03-24",
+   "make": "JEEP",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Chrysler (FCA US, LLC) is recalling certain 2021-2022 Jeep Grand Cherokee L vehicles.  These vehicles may have been built with a missing weld from the seat back frame to the child seat tether anchorage.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 225, \"Child Restraint Anchorage Systems.\"",
+   "consequence": "A missing weld may allow the child seat tether to separate from the seat frame during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "22V181000": {
+   "date": "2022-03-24",
+   "make": "CHRYSLER",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Chrysler (FCA US, LLC) is recalling certain 2021-2022 Pacifica and 2021 Voyager vehicles.  The second-row seat-to-floor mounting latch may bind and stick open, preventing the seat from properly securing to the floor.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 225, \"Child Restraint Anchorage Systems.\"",
+   "consequence": "An unsecured seat increases the risk of injury in a crash.",
+   "accepted": null
+  },
+  "22V234000": {
+   "date": "2022-04-11",
+   "make": "NEWMAR",
+   "component": "SEATS",
+   "text": "Newmar Corporation (Newmar) is recalling certain 2019-2022 Bay Star, Bay Star Sport, Ventana, Dutch Star, New Aire, Canyon Star, 2019 Ventana LE, 2020-2022 Kountry Star, 2019-2020 Mountain Aire, London Aire, Essex, and 2021 Super Star vehicles.  The wiring under the seats may be incorrectly secured, which can lead to a pinched wire in the seat adjustment mechanism and cause an electrical short circuit.",
+   "consequence": "A short circuit increases the risk of a fire.",
+   "accepted": null
+  },
+  "22V257000": {
+   "date": "2022-04-14",
+   "make": "BENTLEY",
+   "component": "SEATS",
+   "text": "Bentley Motors, Inc. (Bentley) is recalling certain 2021-2022 Bentayga vehicles.  The second row seats may be installed incorrectly, without being locked on all seat rails.",
+   "consequence": "An unlocked seat rail could move in the event of a crash, increasing the risk of injury to occupants.",
+   "accepted": null
+  },
+  "22V264000": {
+   "date": "2022-04-18",
+   "make": "TESLA",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Tesla, Inc. (Tesla) is recalling one 2022 Model X vehicle.  A body structure reinforcement bracket was not installed at the second-row seat.  As such, this vehicle fails to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 207, \"Seating Systems\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "The second-row seat may not properly restrain occupants during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "22V280000": {
+   "date": "2022-04-27",
+   "make": "MICRO BIRD",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Corp. Micro Bird, Inc. (Micro Bird) is recalling certain 2018-2020 MBII school buses.  The GenQ seats equipped with Type 2 seat belts may have been attached with insufficient hardware.  As such, these vehicles fail to comply with the requirements of the Federal Motor Vehicle Safety Standard numbers 207, \"Seating Systems\", and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "An insufficiently attached seat may detach during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "22V375000": {
+   "date": "2022-05-26",
+   "make": "GMC",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "General Motors, LLC (GM) is recalling certain 2022 GMC Canyon and Chevrolet Colorado vehicles equipped with a manual passenger seat.  The front passenger seat may have a hook attachment that was not properly welded, allowing it to separate from the inboard track of the seat frame.  ",
+   "consequence": "An improperly welded seat frame may not properly restrain the seat occupant, increasing the risk of injury in a crash.",
+   "accepted": null
+  },
+  "22V396000": {
+   "date": "2022-06-06",
+   "make": "MICRO BIRD",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Corp. Micro Bird Inc. (Micro Bird) is recalling certain 2017-2018 G5 school buses equipped with an elevated floor and electrically adjustable driver's seat.  An incorrect bracket may have been installed on the driver's seat and may interfere with the seat belt pretensioner. ",
+   "consequence": "An impaired seat belt pretensioner may not tighten the seat belt as intended, increasing the risks of injury during a crash. ",
+   "accepted": null
+  },
+  "22V495000": {
+   "date": "2022-07-11",
+   "make": "PREVOST",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Prevost Car (US) Inc. (Prevost) is recalling certain 2021 X3-45 commuter buses.  One bolt that secures the rear bench seat frame to the body of the vehicle was not installed during the manufacturing process.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "During a crash, the rear seats could separate from the vehicle, increasing the risk of an injury.",
+   "accepted": null
+  },
+  "22V496000": {
+   "date": "2022-07-11",
+   "make": "PREVOST",
+   "component": "SEATS",
+   "text": "Prevost Car (US) Inc. (Prevost) is recalling certain 2021-2023 X3-45 commuter buses.  The retention pin securing the passenger seat recline mechanism could fail, causing the mechanism to collapse, and result in a loose backrest.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "During a crash, the loose backrest and the seat belt may not properly restrain the occupant, increasing the risk of an injury. ",
+   "accepted": null
+  },
+  "22V653000": {
+   "date": "2022-08-29",
+   "make": "ROADTREK",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Roadtrek Inc. (Roadtrek) is recalling certain 2022 Zion, Zion SRT, Chase and Zion Slumber motorhomes.  The front seat mounting bolts may be improperly tightened.  As such, these vehicles fail to comply with the Federal Motor Vehicle Safety Standards (FMVSS) No. 207, \"Seating Systems.\"",
+   "consequence": "A seat with a loose mounting bolt may not properly restrain an occupant during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "22V724000": {
+   "date": "2022-09-29",
+   "make": "CHEVROLET",
+   "component": "SEATS",
+   "text": "General Motors, LLC (GM) is recalling certain 2022-2023 Chevrolet Equinox and 2022 GMC Terrain vehicles.  The driver's seat may have a stripped or loose bolt at the seat frame height-adjust pivot.",
+   "consequence": "A seat with a missing or loose bolt may not properly restrain the occupant in a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "22V798000": {
+   "date": "2022-10-21",
+   "make": "TESLA",
+   "component": "SEAT BELTS:REAR/OTHER:ANCHORAGE",
+   "text": "Tesla, Inc. (Tesla) is recalling certain 2017-2022 Model 3 vehicles.  The second-row left seat belt buckle and second-row center seat  belt anchor may have been incorrectly reassembled during vehicle service. ",
+   "consequence": "An incorrectly reassembled seat belt anchor can impair the performance of the seat belt during a crash, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "23V091000": {
+   "date": "2023-02-16",
+   "make": "JAYCO",
+   "component": "SEAT BELTS:CRITICAL FASTENERS",
+   "text": "Jayco, Inc. (Jayco) is recalling certain 2023 Redhawk SE motorhomes.  The dinette rear and forward-facing seat belts have the incorrect brackets installed, which can cause the brackets to loosen.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "During a crash, loose seat belt brackets may not restrain the passenger as intended, increasing the risk of injury.",
+   "accepted": null
+  },
+  "23V092000": {
+   "date": "2023-02-16",
+   "make": "HONDA",
+   "component": "SEATS:FRONT ASSEMBLY:RECLINER",
+   "text": "Honda (American Honda Motor Co.) is recalling certain 2023 CR-V vehicles.  The front passenger seat back frame may not have been welded properly, which can cause the seat back position to fail in the event of a crash.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 207, \"Seating Systems\" and 201, \"Occupant Protection in Interior Impact.\"",
+   "consequence": " A seat back position that fails may not adequately restrain the occupant during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "23V229000": {
+   "date": "2023-03-30",
+   "make": "HONDA",
+   "component": "SEATS",
+   "text": "Honda (American Honda Motor Co.) is recalling certain 2023 Civic Type R vehicles.  The driver's seat frame may not have been welded properly, which can cause the seat cushion frame to break.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 207, \"Seating Systems.\"",
+   "consequence": "A broken seat cushion frame may not adequately restrain the driver during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "23V268000": {
+   "date": "2023-04-13",
+   "make": "NISSAN",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Nissan North America, Inc. (Nissan) is recalling certain 2023 Rogue, Pathfinder, and Infiniti QX60 vehicles.  The driver's powered seat may not be fully secured to the seat frame, causing the seat frame welds to detach from the rear inboard seat bracket.",
+   "consequence": "An unsecured seat with broken welds may not properly restrain an occupant during a crash, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "23V271000": {
+   "date": "2023-04-17",
+   "make": "PREVOST",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Prevost Cars (US) Inc. (Prevost) is recalling certain 2021-2023 X3-45 Commuter busses.  The foldable passenger seat cushion bolts may be loose and could fall out, allowing the seat cushion to detach from the seat frame. ",
+   "consequence": "A detached passenger seat cushion may not adequately restrain the passenger, increasing the risk of injury during a crash. ",
+   "accepted": null
+  },
+  "23V272000": {
+   "date": "2023-04-17",
+   "make": "PREVOST",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Prevost Cars (US) Inc. (Prevost) is recalling certain 2021-2023 X3-45 Commuter buses.  The foldable passenger seat frames may have been improperly welded.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "An improperly welded seat frame may not adequately restrain the passenger, increasing the risk of injury during a crash. ",
+   "accepted": null
+  },
+  "23V365000": {
+   "date": "2023-05-24",
+   "make": "WINNEBAGO",
+   "component": "SEAT BELTS:CRITICAL FASTENERS",
+   "text": "Winnebago Industries, Inc. (Winnebago) is recalling certain 2020-2023 Winnebago Shell, 2021-2023 Winnebago Inspire, 2022-2023 Winnebago Vista, Adventurer, Forza, Journey and Itasca Sunstar motorhomes.  The seat belt attachment may have been improperly tightened.  As such these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "A loose seat belt attachment may not properly restrain the occupant in the event of a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "23V374000": {
+   "date": "2023-05-25",
+   "make": "NISSAN",
+   "component": "SEAT BELTS:CRITICAL FASTENERS",
+   "text": "Nissan North America, Inc. (Nissan) is recalling certain 2023 Nissan Rogue vehicles.  The fastener in the rear seat belt anchor attachment points may not have been tightened properly and can loosen over time.  ",
+   "consequence": "A loose rear seat belt anchor fastener may not properly restrain an occupant in the event of a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "23V386000": {
+   "date": "2023-05-31",
+   "make": "BENTLEY",
+   "component": "SEATS",
+   "text": "Bentley Motors, Inc. (Bentley) is recalling certain 2022-2023 Bentayga 5-seat vehicles.  The second-row seats may be installed incorrectly and not locked on all seat rails.",
+   "consequence": "An unlocked seat rail can move in the event of a crash, increasing the risk of injury to occupants. ",
+   "accepted": null
+  },
+  "23V469000": {
+   "date": "2023-07-07",
+   "make": "NEWMAR",
+   "component": "SEAT BELTS:REAR/OTHER:ANCHORAGE",
+   "text": "Newmar Corporation (Newmar) is recalling certain 2019-2023 Bay Star, 2020-2023 Bay Star Sport, and 2022-2023 Super Star motorhomes.  The seat belt brackets for the dinette seat belts were modified to avoid interference with the vehicle slide-out rollers in the floor.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 210, \"Seat belt Assembly Anchorages\" and 207, \"Seating Systems.\"",
+   "consequence": "Modified seat belt mounting brackets can fail to properly restrain an occupant in a crash, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "23V475000": {
+   "date": "2023-07-11",
+   "make": "PREVOST",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Prevost Car (US) Inc. (Prevost) is recalling certain 2021 and 2023 X3-45 Commuter buses.  The bolt securing the passenger seat recline mechanism may loosen and disengage, resulting in an unsecured seat back.",
+   "consequence": "An unsecured seat back and integrated seat belt may not properly restrain an occupant in the event of a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "23V606000": {
+   "date": "2023-08-30",
+   "make": "MICRO BIRD",
+   "component": "SEATS",
+   "text": "Corp. Micro Bird, Inc. (Micro Bird) is recalling certain 2018-2019 and 2021 G5 transit buses.  The seats located over the fuel filler and equipped with seat belts may detach.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "Seats that detach may not adequately restrain an occupant, increasing the risk of injury during a crash.",
+   "accepted": null
+  },
+  "23V728000": {
+   "date": "2023-10-27",
+   "make": "WINNEBAGO",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Winnebago Industries, Inc. (Winnebago) is recalling certain 2024 Solis motorhomes.  The fasteners that secure the sliding seat in the extended position are missing.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 207, \"Seating Systems.\"",
+   "consequence": "Missing fasteners may allow the seat to move during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "23V769000": {
+   "date": "2023-11-15",
+   "make": "VOLVO",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Volvo Trucks North America (Volvo Trucks) is recalling certain 2019-2024 VN and VHD vehicles.  The passenger side bench seat may be inadequately attached to the floor.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 207, \"Seating Systems\" and 210, \"Seatbelt Assembly Anchorage.\" ",
+   "consequence": "The attachment points may fail, allowing the bench seat to shift and increasing the risk of injury during a crash. ",
+   "accepted": null
+  },
+  "24V019000": {
+   "date": "2024-01-17",
+   "make": "NEWMAR",
+   "component": "SEATS",
+   "text": "Newmar Corporation (Newmar) is recalling certain 2022-2023 Dutch Star, Mountain Aire, London Aire, Essex, and 2016 London Aire motorhomes.  The pedestal mounting plate may be improperly welded, causing the plate to separate and the seat assembly to loosen or detach.  As such, these seat assemblies fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, Â“Seating Systems,\", and number 210, \"Seat belt assembly anchorages.\" ",
+   "consequence": "A loose or detached seat assembly increases the risk of injury. ",
+   "accepted": null
+  },
+  "24V026000": {
+   "date": "2024-01-18",
+   "make": "INTERNATIONAL",
+   "component": "SEAT BELTS:CRITICAL FASTENERS",
+   "text": "Navistar, Inc. (Navistar) is recalling certain 2024 International HV and International MV trucks.  The driver's seat belt tether bolt may not be properly seated in the anchor, causing a bind at the anchor point.",
+   "consequence": "An improperly anchored seat belt tether may not restrain an occupant as intended, increasing their risk of injury during a crash.",
+   "accepted": null
+  },
+  "24V036000": {
+   "date": "2024-01-23",
+   "make": "TIFFIN",
+   "component": "SEATS",
+   "text": "Tiffin Motorhomes, Inc. (Tiffin) is recalling certain 2022 Allegro Bus, Phaeton, Allegro Red 360, and Zephyr motorhomes.  The pedestal mounting plate on the driver's seat may be improperly welded, which can cause the plate to separate and the seat assembly to loosen or detach.",
+   "consequence": "A loose or detached seat assembly increases the risk of injury.",
+   "accepted": null
+  },
+  "24V061000": {
+   "date": "2024-02-01",
+   "make": "ENTEGRA",
+   "component": "SEATS",
+   "text": "Jayco, Inc. (Jayco) is recalling certain 2020-2023 Entegra Anthem, Aspire, Cornerstone, and Reatta XL motorhomes.  The pedestal mounting plate on the passenger's seat may be improperly welded, causing the plate to separate and the seat assembly to loosen or detach.  As such, these seat assemblies fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems\" and number 210, \"Seat belt assembly anchorages.\" ",
+   "consequence": "A loose or detached seat assembly increases the risk of injury. ",
+   "accepted": null
+  },
+  "24V078000": {
+   "date": "2024-02-07",
+   "make": "BLUE BIRD",
+   "component": "SEATS",
+   "text": "Blue Bird Body Company (Blue Bird) is recalling certain 2020-2024 Vision 2020-2023 All American school buses.  The convertible seats may have been incorrectly installed, which can result in an unsecured seat.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "An unsecured seat may not adequately restrain an occupant, increasing the risk of injury during a crash.",
+   "accepted": null
+  },
+  "24V079000": {
+   "date": "2024-02-07",
+   "make": "BLUE BIRD",
+   "component": "SEATS",
+   "text": "Blue Bird Body Company (Blue Bird) is recalling certain 2022-2023 Vision and 2021-2023 All American transit buses.  The convertible seats may have been incorrectly installed, which can result in an unsecured seat.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "An unsecured seat may not adequately restrain an occupant, increasing the risk of injury during a crash.",
+   "accepted": null
+  },
+  "24V128000": {
+   "date": "2024-02-21",
+   "make": "TOYOTA",
+   "component": "SEATS",
+   "text": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Camry and Camry Hybrid vehicles. The second-row center and right-side seats may have insufficiently welded head restraint brackets.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 202, \"Head Restraints.\"",
+   "consequence": "A head restraint bracket that is insufficiently welded may not properly restrain an occupant during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "24V317000": {
+   "date": "2024-05-06",
+   "make": "COACH AND EQUIPMENT",
+   "component": "SEATS",
+   "text": "Coach and Equipment Mfg. Corp. (Coach and Equipment) is recalling certain 2024 Phoenix shuttle buses, equipped with certain GO-ES Space Saver Foldaway Seats.  The recliner mechanism may not engage when the seat back is fully reclined.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "The seat back could release under the shoulder belt load, increasing the risk of injury during a crash. ",
+   "accepted": null
+  },
+  "24V323000": {
+   "date": "2024-05-10",
+   "make": "SPARTAN FIRE",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Spartan Fire, LLC (Spartan Fire) is recalling certain 2022-2024 Gladiator, Metro Star, and 2023-2024 FC-94 vehicles.  The seat mount fastener may be undersized and could break.  As such, these vehicles may fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems.\" ",
+   "consequence": "A broken fastener can allow the seat to move, increasing the risk of injury during a crash. ",
+   "accepted": null
+  },
+  "24V324000": {
+   "date": "2024-05-10",
+   "make": "GLAVAL BUS",
+   "component": "SEATS",
+   "text": "Forest River Bus, LLC. (Forest River) is recalling certain 2024 Glaval Universal and Mobility Trans Safetbus transit buses, equipped with certain GO-ES Space Saver Foldaway Seats.  The recliner mechanism may not engage when the seat back is fully reclined.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "The seat back could release under the shoulder belt load, increasing the risk of injury during a crash. ",
+   "accepted": null
+  },
+  "24V352000": {
+   "date": "2024-05-17",
+   "make": "BRAUNABILITY",
+   "component": "SEATS",
+   "text": "The Braun Corporation (Braun) is recalling certain 2023-2024 Chrysler Voyager vehicles, equipped with certain GO-ES Space Saver Foldaway Seats.  The recliner mechanism may not engage when the seat back is fully reclined.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "The seat back could release when force is applied to the shoulder belt, increasing the risk of injury during a crash.",
+   "accepted": null
+  },
+  "24V353000": {
+   "date": "2024-05-20",
+   "make": "FR CONVERSIONS",
+   "component": "SEATS",
+   "text": "FR Conversions is recalling certain 2023-2024 Ram Promaster vehicles, equipped with certain GO-ES Space Saver Foldaway Seats.  The recliner mechanism may not engage when the seat back is fully reclined.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "The seat back could release when force is applied to the shoulder belt, increasing the risk of injury during a crash.",
+   "accepted": null
+  },
+  "24V355000": {
+   "date": "2024-05-21",
+   "make": "PRIME-TIME",
+   "component": "SEATS",
+   "text": "Prime-Time Specialty Vehicles (Prime-Time) is recalling certain 2023-2024 Ford Transit vehicles, equipped with certain GO-ES Space Saver Foldaway Seats.  The recliner mechanism may not engage when the seat back is fully reclined.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "The seat back could release when force is applied to the shoulder belt, increasing the risk of injury during a crash.",
+   "accepted": null
+  },
+  "24V356000": {
+   "date": "2024-05-21",
+   "make": "TURTLE TOP",
+   "component": "SEATS",
+   "text": "Turtle Top is recalling certain 2024 Van Terra, Terra Transit, Odyssey, and Odyssey XL vehicles, equipped with certain GO-ES Space Saver Foldaway Seats.  The recliner mechanism may not engage when the seat back is fully reclined.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "The seat back could release when force is applied to the shoulder belt, increasing the risk of injury during a crash.",
+   "accepted": null
+  },
+  "24V360000": {
+   "date": "2024-05-22",
+   "make": "DIAMOND COACH",
+   "component": "SEATS",
+   "text": "Diamond Coach Corporation (Diamond Coach) is recalling certain 2023-2024 VIP 2200 transit buses, equipped with certain GO-ES Space Saver Foldaway Seats.  The recliner mechanism may not engage when the seat back is fully reclined.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "The seat back could release when force is applied to the shoulder belt, increasing the risk of injury during a crash.",
+   "accepted": null
+  },
+  "24V382000": {
+   "date": "2024-05-30",
+   "make": "DRIVERGE",
+   "component": "SEATS",
+   "text": "Driverge Vehicle Innovations (Driverge) is recalling certain 2023-2024 Ford T-350 vehicles, equipped with certain GO-ES Space Saver Foldaway Seats.  The recliner mechanism may not engage when the seat back is fully reclined.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "The seat back could release when force is applied to the shoulder belt, increasing the risk of injury during a crash. ",
+   "accepted": null
+  },
+  "24V431000": {
+   "date": "2024-06-12",
+   "make": "ENDERA",
+   "component": "SEAT BELTS:CRITICAL FASTENERS",
+   "text": "Endera Motors (Endera) is recalling certain 2021-2024 Endera school buses.  The seat assembly may have been installed without reinforcing washers on the floor anchorage bolt.  As such, these vehicles fail to comply with Federal Motor Vehicle Safety Standard number 222, \"School Bus Passenger Seating and Crash Protection.\" ",
+   "consequence": "Without reinforcement, the seat assembly anchorage can detach, allowing the seat to move during a crash and increasing the risk of injury. ",
+   "accepted": null
+  },
+  "24V434000": {
+   "date": "2024-06-13",
+   "make": "JEEP",
+   "component": "SEAT BELTS:CRITICAL FASTENERS",
+   "text": "Chrysler (FCA US, LLC) is recalling certain 2023 Jeep Grand Cherokee vehicles.  A bolt for the second-row seat belt buckle may not be tightened properly.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "An improperly secured seat belt buckle may not properly restrain occupants during a crash, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "24V448000": {
+   "date": "2024-06-17",
+   "make": "MICRO BIRD",
+   "component": "SEATS:MID/REAR ASSEMBLY",
+   "text": "Corp. Micro Bird, Inc. (Micro Bird) is recalling certain 2011-2025 Micro Bird G5 school buses, equipped with certain tracked 2-place seats with lap and shoulder seat belts.  The seats may be improperly attached.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "An improperly attached seat can detach in the event of a crash, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "24V776000": {
+   "date": "2024-10-18",
+   "make": "FOREST RIVER BUS",
+   "component": "SEATS",
+   "text": "Forest River Bus, LLC (Forest River) is recalling certain 2025-2026 Collins MFSAB, Collins CL9, 2025 Magellan and 2026 Mid Bus school buses.  The incorrect child seat latch bar was installed.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 225, \"Child Restraint Anchorage Systems.\" ",
+   "consequence": "The incorrect latch bar may make it difficult or impossible to correctly install a child seat, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "24V808000": {
+   "date": "2024-10-25",
+   "make": "MERCEDES-BENZ",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2023 GLC 300 and GLC 300 4MATIC vehicles.  The driver's and front passenger seat rail may have been incorrectly attached to the vehicle body.",
+   "consequence": "An incorrectly attached seat may not properly restrain the driver during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "24V849000": {
+   "date": "2024-11-08",
+   "make": "VANCRAFT",
+   "component": "SEAT BELTS:REAR/OTHER:ANCHORAGE",
+   "text": "Vancraft LLC (Vancraft) is recalling certain 2002-2006 Campervan vehicles.  Incorrect seat belt anchor hardware was used on the rear bench seats.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 209, \"Seat Belt Assemblies.\" ",
+   "consequence": "The incorrect hardware may fail, increasing the risk of injury during a crash. ",
+   "accepted": null
+  },
+  "24V855000": {
+   "date": "2024-11-08",
+   "make": "VANCRAFT",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "VANCRAFT LLC (VanCraft) is recalling certain 2014-2023 SWB, LWB, 2023 LWB Pro, 2023-2024 Rover, Rover XL and Alltrek campervans.  The reinforcement hardware, mounting hardware, and seat belt anchor bolts in the rear bench seating system may fail under load.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 207, \"Seating Systems\" and 209, \"Seat Belt Assemblies.\" ",
+   "consequence": "Hardware failure may prevent the seat and/or seatbelt from adequately restraining an occupant, increasing the risk of injury during a crash. ",
+   "accepted": null
+  },
+  "24V886000": {
+   "date": "2024-11-22",
+   "make": "TESLA",
+   "component": "SEATS:FRONT ASSEMBLY:RECLINER",
+   "text": "Tesla, Inc. (Tesla) is recalling certain 2024 Model Y vehicles.  The weld attaching the seat recliner mechanism to the front seat backs may fail. ",
+   "consequence": "The seat back frame may not properly restrain the occupant during a crash, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "24V919000": {
+   "date": "2024-12-10",
+   "make": "ROADTREK",
+   "component": "SEAT BELTS:CRITICAL FASTENERS",
+   "text": "Roadtrek Inc. (Roadtrek) is recalling certain 2024-2025 Westfalia Wave motorhomes.  The seat belt guide bracket may be missing from the second-row seats.  The seat belts' movement may be restricted without the bracket.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 207, \"Seating Systems\" and 209, \"Seat Belt Assemblies.\" ",
+   "consequence": "A seat belt that does not retract properly may be loose and will not adequately restrain an occupant, increasing the risk of injury during a crash. ",
+   "accepted": null
+  },
+  "24V962000": {
+   "date": "2024-12-20",
+   "make": "KIA",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Kia America, Inc. (Kia) is recalling certain 2024-2025 EV9 vehicles.  The second- and third-row seat mounting bolts may be missing. ",
+   "consequence": "Seats without mounting bolts may not properly restrain an occupant, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "25V070000": {
+   "date": "2025-02-07",
+   "make": "STORYTELLER OVERLAND",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Storyteller Overland, LLC (Storyteller) is recalling certain 2024-2025 MODE XO vehicles.  The seat assembly's floor mounting system may be improperly welded, which can cause the seat assembly to loosen or detach.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems.\" ",
+   "consequence": "A loose or detached seat assembly increases the risk of injury. ",
+   "accepted": null
+  },
+  "25V086000": {
+   "date": "2025-02-13",
+   "make": "TOYOTA",
+   "component": "SEATS:MID/REAR ASSEMBLY:RECLINER",
+   "text": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2021-2025 Sienna Hybrid vehicles.  The bolts for the seatbacks on the third-row seat assemblies may not be tightened properly.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 202, \"Head Restraints,\" 207, \"Seating Systems,\" and 225, \"Child Restraint Anchorage Systems.\"",
+   "consequence": "An improperly tightened seatback may not adequately restrain the occupant during a crash, increasing their risk of injury.",
+   "accepted": null
+  },
+  "25V144000": {
+   "date": "2025-03-05",
+   "make": "MERCEDES-BENZ",
+   "component": "SEATS",
+   "text": "Daimler Coaches North America (Daimler Coaches) is recalling certain 2022-2025 Mercedes Benz Tourrider Business and Premium transits buses.  The fixate stop bracket on the driver's seat backrest may not be installed.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 207, \"Seating Systems,\" and 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "Without a fixate stop bracket, the backrest may fold forward during a crash and increase the risk of injury.",
+   "accepted": null
+  },
+  "25V152000": {
+   "date": "2025-03-12",
+   "make": "UTILIMASTER",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Shyft Group (Shyft) is recalling certain 2025 Utilimaster Upfit vehicles.  The passenger jump seat mounting bolts may not have been properly tightened.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems.\" ",
+   "consequence": "A seat with loose bolts may not properly restrain an occupant during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "25V153000": {
+   "date": "2025-03-11",
+   "make": "NISSAN",
+   "component": "SEATS",
+   "text": "Nissan North America, Inc. (Nissan) is recalling certain 2025 Sentra vehicles.  The driver's seat frame may not be fully secured to the outer side of the seat track.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 207, \"Seating Systems,\" and 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "An unsecured driver's seat may not adequately restrain the driver during a crash, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "25V190000": {
+   "date": "2025-03-26",
+   "make": "MICRO BIRD",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Corp. Micro Bird, Inc. (Micro Bird) is recalling certain 2012, 2015-2019, and 2024 G5 school buses equipped with Type 2 seat belts.  The seat reinforcement supports may not have been installed.  As such, these vehicles fail to comply with Federal Motor Vehicle Safety Standard numbers 207, \"Seating Systems\" and 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "An insufficiently retained seat can detach during a crash, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "25V266000": {
+   "date": "2025-04-22",
+   "make": "IC BUS",
+   "component": "SEAT BELTS:CRITICAL FASTENERS",
+   "text": "International Motors, LLC (International) is recalling certain 2025-2026 IC CESB and 2025 EVSB school buses.  The driver's seat belt anchor bolt may come loose.",
+   "consequence": "A loose seat belt may not properly restrain the driver in a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "25V268000": {
+   "date": "2025-04-22",
+   "make": "UTILIMASTER",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Shyft Group (Shyft) is recalling certain 2022-2025 Utilimaster Aeromaster Upfit vehicles.  The suspension seat mounting fasteners may have been improperly tightened.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems.\" ",
+   "consequence": "A seat with loose fasteners may not properly restrain an occupant during a crash, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "25V289000": {
+   "date": "2025-05-06",
+   "make": "BLUE BIRD",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Blue Bird Body Company (Blue Bird) is recalling certain 2026 Vision and All American school buses equipped with a lap belt-ready or 3-pt seats.   The seat mounting fasteners may have been improperly tightened.  As such, these vehicles fail to comply with Federal Motor Vehicle Safety Standard numbers 207, \"Seating Systems,\" 210, \"Seat Belt Assembly Anchorages,\" and 222, \"School Bus Passenger Seating and Crash Protection.\"",
+   "consequence": "A seat with loose fasteners may not properly restrain an occupant during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "25V311000": {
+   "date": "2025-05-09",
+   "make": "FORD",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Ford Motor Company (Ford) is recalling certain 2025 Ranger and Bronco vehicles.  The bolts that secure the driver's seat frame to the body may be loose or missing.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 207, \"Seating Systems.\"",
+   "consequence": "A seat with loose or missing fasteners may not properly restrain an occupant during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "25V460000": {
+   "date": "2025-07-09",
+   "make": "PREVOST",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Prevost Car (US) Inc. (Prevost) is recalling certain 2025 X3-45 and 2025-2026 H3-45 coach buses. The fasteners securing the passenger seat back or the seat belt may be loose.",
+   "consequence": "An unsecured seat back or seat belt may not properly restrain an occupant in the event of a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "25V666000": {
+   "date": "2025-10-06",
+   "make": "MACK",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Mack Trucks, Inc. (Mack) is recalling certain 2020-2025 Mack MD, 2019-2025 Anthem, Granite, 2024 MD Electric, and 2025 Pinnacle trucks equipped with a passenger bench seat. The seat belt anchorage bracket may be improperly welded. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "An improperly welded seat belt anchorage bracket can detach during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "25V721000": {
+   "date": "2025-10-23",
+   "make": "FORD",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Ford Motor Company (Ford) is recalling certain 2021-2023 Bronco vehicles. The front seats may have a loose or dislodged seat frame height-adjust pivot bolt. ",
+   "consequence": "A seat with a dislodged bolt may not properly restrain an occupant in a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "25V738000": {
+   "date": "2025-10-29",
+   "make": "PREVOST",
+   "component": "SEAT BELTS:REAR/OTHER:ANCHORAGE",
+   "text": "Prevost Car (US) Inc. (Prevost) is recalling certain 2025 X3-45 Commuter buses. The wheelchair seat belt anchorage may have been improperly installed. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "An improperly installed seat belt anchorage can detach during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "25V753000": {
+   "date": "2025-11-03",
+   "make": "VOLVO",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Volvo Trucks North America (Volvo Trucks) is recalling certain 2019-2026 VAH trucks. The passenger seat belt anchor may fail due to inadequate floor reinforcement. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "A seat belt anchor that fails will not properly restrain an occupant in a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "25V812000": {
+   "date": "2025-11-24",
+   "make": "NEWELL",
+   "component": "SEATS",
+   "text": "Newell Coach Corp. (Newell) is recalling certain 2022 P50 coaches. The pedestal mounting plate may have been improperly welded, causing the plate to separate and the seat assembly to loosen or detach. As such, these seat assemblies fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 207, \"Seating Systems\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "A loose or detached seat assembly may not restrain the occupant as intended, increasing the risk of injury during a crash.",
+   "accepted": null
+  },
+  "25V813000": {
+   "date": "2025-11-24",
+   "make": "FORETRAVEL",
+   "component": "SEATS",
+   "text": "Foretravel, Inc. (Foretravel) is recalling certain 2020-2022 Realm and 2022 Realm 450 vehicles. The pedestal mounting plate may have been improperly welded, causing the plate to separate and the seat assembly to loosen or detach. As such, these seat assemblies fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 207, \"Seating Systems\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "A loose or detached seat assembly may not restrain the occupant as intended, increasing the risk of injury during a crash.",
+   "accepted": null
+  },
+  "25V818000": {
+   "date": "2025-11-25",
+   "make": "VOLVO",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Volvo Car USA, LLC (Volvo) is recalling certain 2026 XC60MHEV, 2018 and 2025 XC60 vehicles. The front seat bolts may have been improperly tightened, resulting in loose bolts.",
+   "consequence": "A seat with loose bolts may not properly restrain an occupant during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "25V872000": {
+   "date": "2025-12-17",
+   "make": "TOYOTA",
+   "component": "SEAT BELTS:REAR/OTHER:ANCHORAGE",
+   "text": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Highlander and Highlander Hybrid vehicles. The third row center seat belt roof anchor may have been installed at an incorrect angle, preventing the seat belt from properly restraining the occupant.",
+   "consequence": "A seat belt that does not properly restrain an occupant increases the risk of injury during a crash.",
+   "accepted": null
+  },
+  "26V037000": {
+   "date": "2026-01-23",
+   "make": "POLESTAR",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Polestar Automotive USA, Inc. (Polestar) is recalling certain 2025 Polestar 3 vehicles. The striker brackets that secure the rear seat backrest may be loose. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 207, \"Seating Systems.\"",
+   "consequence": "A loose rear seat backrest may fall forward and allow cargo to enter the cabin during a crash, increasing the risk of injury. ",
+   "accepted": null
+  },
+  "26V077000": {
+   "date": "2026-02-10",
+   "make": "NOVA BUS",
+   "component": "SEATS",
+   "text": "Nova Bus (US) Inc. (Nova Bus) is recalling certain 2013-2019 LFS and 2019-2020 LFS Artic transit buses equipped with Double Transversal seats. The passenger seat mounting rails may crack, causing the seat to detach and fall to the floor.",
+   "consequence": "A seat that falls unexpectedly increases the risk of injury to passengers in or near to the seat.",
+   "accepted": null
+  },
+  "26V098000": {
+   "date": "2026-02-20",
+   "make": "Demers Ambulances",
+   "component": "SEATS",
+   "text": "Braun Industries, Inc. (Braun Ambulances) is recalling certain 2025-2026 Demers FXP174 ambulances. The floor may have insufficient strength to secure the seats in position during a crash. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 207, \"Seating Systems\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "Structural failure may prevent the seat from properly restraining an occupant during a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "26V143000": {
+   "date": "2026-03-12",
+   "make": "ROLLS-ROYCE",
+   "component": "SEATS:MID/REAR ASSEMBLY:RECLINER",
+   "text": "BMW of North America, LLC (Rolls-Royce) is recalling certain 2020-2026 Rolls-Royce Cullinan vehicles. The fixing bolts may not have been properly tightened. The bolts may loosen and damage the left or right rear seat belt webbing or allow the backrest to move under pressure from items in the luggage compartment.",
+   "consequence": "A damaged seat belt or unsecured seat back may not adequately restrain the seat occupant, increasing the risk of 135/2,000 Safety Risk:   Crash  Fire  Death  Injury Consumer Advisories:   Do Not Drive  Park Outside Remedy Description:injury during a crash.",
+   "accepted": null
+  },
+  "26V145000": {
+   "date": "2026-03-13",
+   "make": "NISSAN",
+   "component": "SEATS",
+   "text": "Nissan North America, Inc. (Nissan) is recalling certain 2026 Kicks and Sentra vehicles. The hook bracket of the front seat frames may be insufficiently welded, which can cause the front seat frames to become loose. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 207, \"Seating Systems\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "A loose seat may not restrain the occupant as intended, increasing the risk of injury during a crash.",
+   "accepted": null
+  },
+  "26V153000": {
+   "date": "2026-03-16",
+   "make": "ORANGE EV",
+   "component": "SEATS",
+   "text": "Orange EV (OEV) is recalling certain 2022-2023 T-Series Pure Electric Terminal Trucks, 2023-2025 e-TRIEVER, and 2023-2026 HUSK-e terminal trucks. The optional foldaway training seat may fail. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 207, \"Seating Systems\" and 210, Seat Belt Assembly Anchorages.\"",
+   "consequence": "A seat that fails may not properly restrain an occupant during a crash, increasing risk of injury.",
+   "accepted": null
+  },
+  "26V192000": {
+   "date": "2026-03-26",
+   "make": "LUCID",
+   "component": "SEATS",
+   "text": "Lucid USA, Inc. (Lucid) is recalling certain 2025-2026 Gravity vehicles. The lap belt anchor brackets on the second row seats may have insufficient welds, which can cause bracket failure. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 207, â€œSeating Systemsâ€� and 210, â€œSeat Belt Assembly Anchorages.â€�",
+   "consequence": "Seat bracket failure can increase the risk of injury during a crash.",
+   "accepted": null
+  },
+  "26V218000": {
+   "date": "2026-04-06",
+   "make": "HYUNDAI",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Hyundai Motor America (Hyundai) is recalling certain 2023-2025 Hyundai Ioniq 6, 2023-2026 Genesis G90, 2024-2026 Hyundai Santa Fe, and Hyundai Santa Fe Hybrid vehicles. The driver and passenger seat belt anchors may detach.",
+   "consequence": "A detached seat belt anchor will not adequately restrain the seat occupant, increasing the risk of injury in a crash.  ",
+   "accepted": null
+  },
+  "26V250000": {
+   "date": "2026-04-20",
+   "make": "THOMAS BUILT BUSES",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Daimler Trucks North America, LLC (DTNA) is recalling certain 2026-2027 Thomas Built SAF-T-LINER HDX2 school buses. The driver seat belt anchor may have been installed with inadequate hardware. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "An improperly installed seat belt anchor may fail to properly restrain the driver in a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "26V251000": {
+   "date": "2026-04-20",
+   "make": "THOMAS BUILT BUSES",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Daimler Trucks North America, LLC (DTNA) is recalling certain 2026-2027 Thomas Built SAF-T-LINER HDX2 transit buses. The driver seat belt anchor may have been installed with inadequate hardware. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\" ",
+   "consequence": "An improperly installed seat belt anchor may fail to properly restrain the driver in a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "26V268000": {
+   "date": "2026-04-28",
+   "make": "FORD",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Ford Motor Company (Ford) is recalling certain 2024-2026 Ranger and Bronco vehicles. The front seats may have a loose or dislodged seat frame height-adjust pivot bolt. ",
+   "consequence": "A seat with a dislodged bolt may not properly restrain an occupant in a crash, increasing the risk of injury.",
+   "accepted": null
+  },
+  "26V416000": {
+   "date": "2026-06-30",
+   "make": "JAYCO",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "Jayco, Inc. (Jayco) is recalling certain 2027 Entegra Accolade and Jayco Seneca motorhomes. The front brackets may not have been installed, allowing the dinette to shift or detach. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems.\"",
+   "consequence": "A dinette that moves during transit may increase the risk of injury.",
+   "accepted": null
+  },
+  "26V495000": {
+   "date": "2026-07-30",
+   "make": "RAM",
+   "component": "SEAT BELTS:REAR/OTHER:ANCHORAGE",
+   "text": "Chrysler (FCA US, LLC) is recalling certain 2019-2026 Ram 1500 vehicles. The second-row center and left-side seat belt buckle anchors may have been improperly installed. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "An improperly installed seat belt buckle anchor may fail to properly restrain occupants, increasing the risk of injury during a crash.",
+   "accepted": null
+  },
+  "26V546000": {
+   "date": "2026-08-24",
+   "make": "THOMAS BUILT BUSES",
+   "component": "SEAT BELTS:FRONT:ANCHORAGE",
+   "text": "Daimler Trucks North America, LLC (DTNA) is recalling certain 2027 Thomas Built SAF-T-LINER HDX2 and Thomas Built SAF-T-LINER EFX2 school buses. The connector plates for the driver's seat belt anchor and an interior body joint seam may be missing, resulting in insufficient structural reinforcements. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 210, \"Seat Belt Assembly Anchorages,\" and 221, \"School Bus Body Joint Strength.\"",
+   "consequence": "A seat belt anchor with a missing connector plate may fail to properly restrain the driver and insufficient joint strength may not adequately protect passengers, increasing the risk of injury in a crash.",
+   "accepted": null
+  },
+  "26V754000": {
+   "date": "2026-11-17",
+   "make": "ARBOC SPECIALTY VEHICLES",
+   "component": "SEATS:CRITICAL FASTENERS",
+   "text": "ARBOC Specialty Vehicles, LLC (ARBOC) is recalling certain 2023-2024 Spirit of Mobility transit buses. Incorrectly tightened fasteners may cause the passenger seat frame to crack.",
+   "consequence": "A damaged seat may not adequately restrain someone during a crash, increasing the risk of injury.",
+   "accepted": null
+  }
+ }
+}

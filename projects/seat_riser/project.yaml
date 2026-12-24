@@ -1,0 +1,259 @@
+# One part: the driver-seat riser foot. Values come from the requirements file, by path.
+id: seat_riser
+name: Driver-seat riser foot
+family: formed_bolted_bracket
+family_version: 0.2.0
+requirements: inputs/srb_req_001.json
+requirement_wording: projects/seat_riser/requirement_wording.json   # text only, no value is read from it
+cae_sop: inputs/cae_sop.yaml
+concept_group: rear-inboard
+
+material:
+  source: material      # E_MPa, nu, density_kg_m3, min_yield_MPa and thickness_range_mm
+  deck_name: HSLA355
+
+parameters:
+  foot_position:
+    label: Foot position
+    choices: [rear_inboard, rear_outboard, front_inboard, front_outboard]
+    default: rear_inboard
+  height_mm: {label: Riser height, max: 100.0, aliases: [riser height]}
+  top_flange_length_mm: {aliases: [track flange]}
+  base_length_mm: {max: 140.0}
+  base_width_mm: {max: 90.0}
+
+load_path:
+  case: LC4
+  force: force_vector_N
+  envelope: assumptions.A17.rear_xyz_mm
+  load_at: [0.5, 1.0]            # fraction of width from the left, fraction of height from the base
+  supports:                      # columns of the 42-column grid, counted from the right when negative
+    - {columns: [2, 9], label: "Fixed: Rear Floor Pad"}
+    - {columns: [-8, -1], label: "Fixed: Front Floor Pad"}
+
+dfm:
+  thickness_requirement: SRB-MAT-008
+  envelope:
+    requirement: SRB-PKG-001
+    limit: assumptions.A17.rear_xyz_mm
+    limit_by:
+      foot_position:
+        front_inboard: assumptions.A17.front_xyz_mm
+        front_outboard: assumptions.A17.front_xyz_mm
+  mass_requirement: SRB-CST-001
+  mass_basis: " per foot"
+  weld_nuts:
+    track_mount_hole: {across_flats_mm: 17.0}   # M10 nut to DIN 929 (SRB-INT-004), 17 mm in a supplier's size table
+  rules:
+    bend_radius:
+      requirement: SRB-MFG-003
+      limit: dfm_rules.min_inside_bend_radius_factor_t
+      message: "Inside bend radius {value} mm < 1*t ({limit} mm)"
+    hole_diameter:
+      requirement: SRB-MFG-003
+      limit: dfm_rules.min_hole_diameter_factor_t
+      message: "Smallest hole {value} mm < t ({limit} mm)"
+    flange_flat:
+      requirement: SRB-MFG-003
+      limit: dfm_rules.min_flange_length_factor_t
+      message: "Flat flange {value} mm < 4*t ({limit} mm)"
+    hole_to_edge:
+      requirement: SRB-MFG-003
+      limit: dfm_rules.min_hole_to_edge_factor_t
+      message: "Hole-to-edge {value} mm < 2*t ({limit} mm)"
+    hole_to_bend:
+      requirement: SRB-MFG-003
+      limit: dfm_rules.min_hole_to_bend_line_rule
+      message: "Hole-to-bend {value} mm < 2.5*t+R ({limit} mm)"
+    weld_nut_to_edge:
+      requirement: SRB-MFG-006
+      message: "Weld nut corner to edge {value} mm < {limit} mm"
+    weld_length: {requirement: SRB-MFG-003}
+    tool_access:
+      requirement: KOZ-07 / SRB-ASM-003
+      limit: assumptions.A22.tool_access_cyl_dia_mm
+      message: "Bolt tool radial clearance {value} mm < {limit} mm"
+
+cad_review:
+  locating_features: [locating_hole_B, locating_slot_C]
+  missing_locators: "SRB-INT-008: Concept has no modeled B/C locating features."
+  locators_required: true  # upstream, 22 December 2026: a concept without them fails M4.
+  draft_locators: "SRB-INT-008: Draft locator centers and slot orientation need the vehicle mating drawing."
+  open_items:
+    - "SRB-CST-001: CAD mass covers the bracket solid. Verify the assembled foot and four-foot set."
+    - "SRB-PKG-004 / SRB-ASM-003: Full vehicle keep-outs and axial tool access need an assembly check."
+    - "SRB-MFG-003: Bend relief and prototype bend tolerance need separate verification."
+
+interfaces:
+  # 10 mm is the radius of an M10 washer (ISO 7089, 20 mm across). ASSUMPTION: the requirements give the bolt but not
+  # its head or washer. A flange bolt seats on 9.8 to 10.9 mm (DIN 6921). The first mode depends on this value.
+  - {id: track, role: loaded, region_tag: track_mount_hole, joint: weld_nut, clamp_face: track_face_datum_A, clamp_radius_mm: 10.0}
+  - {id: floor, role: fixed, region_tag: floor_mount_hole, joint: bolt, clamp_face: floor_pad_bottom, clamp_radius_mm: 10.0}
+  # The pad can lift off the floor, so it supports only the case that presses all of it down.
+  - {id: floor_pad, role: contact, region_tag: floor_pad_bottom, joint: face, bears_along: "-z", cases: [PER_WORK]}
+  - {id: locating_hole, role: datum, region_tag: locating_hole_B, joint: hole}
+  - {id: locating_slot, role: datum, region_tag: locating_slot_C, joint: hole}
+
+carried_mass:
+  id: seat
+  interface: track
+  mass_kg: assumptions.A5.seat_mass_kg
+  share: 0.25
+  height_mm: assumptions.A5.cg_height_mm
+  attach_note: Seat CG mass is attached at the specified CG while track interface remains at its datum
+  lump_note: Lumped 1/4 seat mass (A5) at seat CG; single-foot modal proxy
+
+deck:
+  thickness_note: CAD thickness; minimum manufacturing tolerance still requires evidence (SRB-MAT-008)
+  coupling_note: Floor bolt rigid-body coupling & track coupling (washer-clamped hole + pad, REF NODE + ROT NODE)
+  material_note: Material (SRB-MAT-002 / SRB-MAT-003)
+
+screening:
+  model: screening_model         # weights and mesh-sensitivity settings
+  mass_limit: assumptions.A23.max_mass_g_per_foot
+  stress_case: PER_WORK
+  checks:
+    - {name: Working stress, metric: stress, operator: "<", limit: material.min_yield_MPa, unit: MPa}
+    - {name: Vertical stiffness, metric: stiffness_z, operator: ">=", limit: load_cases.PER_STIFF.min_vertical_kN_mm, unit: kN/mm}
+    - {name: Fore-aft stiffness, metric: stiffness_x, operator: ">=", limit: load_cases.PER_STIFF.min_fore_aft_kN_mm, unit: kN/mm}
+    - {name: Single-foot first mode, metric: first_mode, operator: ">=", limit: load_cases.PER_MODAL.min_first_mode_Hz, unit: Hz}
+  method_note: Stress is a working-load estimate (PER_WORK). Stiffness and first mode are single-foot screens.
+
+workbench:
+  mass_label: CAD mass / foot limit
+  cases_title: Single-foot CAE cases
+  locating:
+    label: SRB-INT-008 locating features
+    draft_note: Ø8 mm locator and 8 × 10 mm slot. Confirm layout against the mating drawing.
+  case_notes:
+    DVP-06-MODAL: "Single-foot first-mode screen · {load_cases.PER_MODAL.min_first_mode_Hz:g} Hz target. See DVP-06-SEAT for installed lateral and fore-aft modes."
+  joint_labels: {floor: Floor bolt, track: Track bolt and weld nut}
+  assembly_confirmation: I reviewed the lower-gauge geometry, coupon material, bolt and weld-nut joints, fixture, retained clamp and seated measurement reference.
+  assistant_facts: [assumptions.A4, assumptions.A17, assumptions.A19, assumptions.A23]
+
+reference_concept: C7b_sloped_L_3p2   # C7, stiffened on 23 December 2026 when upstream asked to settle it for thin sheet
+# baseline/c5, baseline/c6 and baseline/general were saved on 22 December 2026 with these inputs.
+# A rebuild with them checks the software. It is not a result for the present design.
+saved_reference:
+  reference_concept: C5_gusseted_L_2p8
+  clamp_radius_mm: {track: 12.0, floor: 12.0}
+  leave_out_rules: [weld_nut_to_edge]
+  leave_out_modes: [DFMEA-11, DFMEA-12, DFMEA-13, DFMEA-14]
+  leave_out_concepts: [C7_located_L_3p2, C7b_sloped_L_3p2, C8_side_plates_3p2]
+  load_cases:
+    LC4:
+      force: load_cases.LC4.force_vector_N
+      modeling_limitations:
+      - Rev B section 5 / A4 estimates 13 kN. Equal X/Z split is a demo assumption. Seat inertia and belt-line angle
+        still need seat-system data.
+      - Rigid coupling idealization does not assess bolt preload, weld failure, contact, or separation.
+concepts:
+  - concept_id: C1_hat_rib_2p5
+    template_name: hat_with_rib
+    thickness_mm: 2.5
+    height_mm: 55.0
+    base_length_mm: 132.0
+    base_width_mm: 50.0
+    top_flange_length_mm: 48.0
+    side_flange_height_mm: 0.0
+    inside_bend_radius_mm: 3.0
+    rib_depth_mm: 5.0
+    rib_width_mm: 6.0
+  - concept_id: C2_hat_heavy_3p0
+    template_name: hat_with_rib
+    thickness_mm: 3.0
+    height_mm: 55.0
+    base_length_mm: 136.0
+    base_width_mm: 52.0
+    top_flange_length_mm: 50.0
+    side_flange_height_mm: 0.0
+    inside_bend_radius_mm: 3.5
+    rib_depth_mm: 4.0
+    rib_width_mm: 8.0
+  - concept_id: C3_flanged_L_2p5
+    template_name: flanged_L
+    thickness_mm: 2.5
+    height_mm: 55.0
+    base_length_mm: 84.0
+    base_width_mm: 56.0
+    top_flange_length_mm: 42.0
+    side_flange_height_mm: 18.0
+    inside_bend_radius_mm: 3.0
+  - concept_id: C4_u_channel_2p6
+    template_name: u_channel
+    thickness_mm: 2.6
+    height_mm: 55.0
+    base_length_mm: 84.0
+    base_width_mm: 58.0
+    top_flange_length_mm: 24.0
+    side_flange_height_mm: 55.0
+    inside_bend_radius_mm: 3.0
+  - concept_id: C5_gusseted_L_2p8
+    template_name: gusseted_L
+    thickness_mm: 2.8
+    height_mm: 55.0
+    base_length_mm: 76.0
+    base_width_mm: 50.0          # 55 mm left 0.04 Hz first-mode margin; 50 mm gives ~22.3 Hz
+    top_flange_length_mm: 38.0
+    side_flange_height_mm: 50.0
+    inside_bend_radius_mm: 3.0
+  # C5 with the locating hole and slot of SRB-INT-008, in thicker sheet. Their positions are a draft layout.
+  - concept_id: C6_located_L_3p0
+    template_name: gusseted_L_located
+    thickness_mm: 3.0
+    height_mm: 55.0
+    base_length_mm: 79.0
+    base_width_mm: 48.0
+    top_flange_length_mm: 34.0
+    side_flange_height_mm: 50.0
+    inside_bend_radius_mm: 3.0
+    bolt_from_web_mm: 20.5
+    locator_from_web_mm: 31.0
+    locator_offset_mm: 13.0
+  # The main concept until C7b replaced it, because its first mode is below 20 Hz in thin sheet. C6 in 3.2 mm sheet and 42 mm wide, because C6 falls below 20 Hz with a real washer size.
+  # The top flange is longer so that the weld nut clears the edge, and the locators sit clear of the washer.
+  - concept_id: C7_located_L_3p2
+    template_name: gusseted_L_located
+    thickness_mm: 3.2
+    height_mm: 55.0
+    base_length_mm: 82.8
+    base_width_mm: 42.0
+    top_flange_length_mm: 36.5
+    side_flange_height_mm: 50.0
+    inside_bend_radius_mm: 3.2
+    bolt_from_web_mm: 21.6
+    locator_from_web_mm: 33.2
+    locator_offset_mm: 10.5
+  # C7 made to hold 20 Hz in the thinnest sheet that IS 1852 allows (3.2 - 0.35 = 2.85 mm) and 300 g in the thickest (3.55 mm).
+  # The foot is narrower, so the side walls sit closer to the bolts, and longer. The side walls slope to save weight.
+  - concept_id: C7b_sloped_L_3p2
+    template_name: gusseted_L_sloped
+    thickness_mm: 3.2
+    height_mm: 55.0
+    base_length_mm: 104.0
+    base_width_mm: 38.6
+    top_flange_length_mm: 44.0
+    side_flange_height_mm: 45.0
+    side_flange_end_height_mm: 12.0
+    inside_bend_radius_mm: 3.2
+    bolt_from_web_mm: 21.5
+    locator_from_web_mm: 42.0
+    locator_offset_mm: 8.7
+  # C7b as a part that can be made from flat sheet: one strip with two bends and two flat plates welded to its sides.
+  # The strip is 32.2 mm wide, which leaves the 32 mm bolt tool 0.1 mm at each plate. The locators are in line, because
+  # side by side they are too close to the edge of the strip. Welded plates depart from SRB-MFG-001, a progressive die.
+  - concept_id: C8_side_plates_3p2
+    template_name: Z_side_plates
+    thickness_mm: 3.2
+    height_mm: 55.0
+    base_length_mm: 105.0
+    base_width_mm: 32.2
+    top_flange_length_mm: 44.0
+    side_flange_height_mm: 50.0
+    side_flange_end_height_mm: 8.0
+    side_plate_setback_mm: 2.0
+    inside_bend_radius_mm: 3.2
+    bolt_from_web_mm: 21.5
+    locator_from_web_mm: 37.0
+    locator_spacing_mm: 14.0
+    slot_length_mm: 10.0

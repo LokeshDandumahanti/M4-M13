@@ -1,0 +1,136 @@
+{
+  "run": "c7b-locator-tolerance-proposal",
+  "source_run": "c7b-full",
+  "checks": "PASS",
+  "source_preserved": true,
+  "process_and_interface_status": "PROPOSED_UNVALIDATED",
+  "requires_new_fea": true,
+  "all_reports_current": true,
+  "correct_nominal_pattern_fit": {
+    "fits": true,
+    "assignment": [
+      0,
+      1
+    ],
+    "incomplete_slot_geometry": false,
+    "best_assignment_margin_mm": 0.10000000000000009,
+    "margin_basis": "Smallest radial pin clearance under the best one-to-one assignment; negative indicates interference. Missing slot dimensions make margin provisional."
+  },
+  "baseline_orientation": {
+    "status": "FAIL",
+    "checks": [
+      {
+        "orientation": "rotated_180",
+        "status": "PASS",
+        "can_fit_nominal_pins": false,
+        "best_assignment_margin_mm": -40.9,
+        "feature_assignment": null,
+        "incomplete_slot_geometry": false
+      },
+      {
+        "orientation": "mirror_left_right",
+        "status": "FAIL",
+        "can_fit_nominal_pins": true,
+        "best_assignment_margin_mm": 0.10000000000000009,
+        "feature_assignment": [
+          "locating_slot_C",
+          "locating_hole_B"
+        ],
+        "incomplete_slot_geometry": false
+      }
+    ],
+    "pin_diameter_mm": 7.8,
+    "reference": "PROPOSED synthetic 7.8 mm nominal mating pins; customer interface and pin tolerance unvalidated",
+    "anchor_mm": [
+      21.5,
+      0.0,
+      1.6
+    ],
+    "note": "Rigid pattern tests about the floor-bolt anchor in the saved CAD frame: 180 degrees about Z and reflection across its XZ plane. Hole/slot assignment may swap. Full body/mating-part collision and production pin tolerances require separate review."
+  },
+  "candidate_orientation": {
+    "status": "PASS",
+    "checks": [
+      {
+        "orientation": "rotated_180",
+        "status": "PASS",
+        "can_fit_nominal_pins": false,
+        "best_assignment_margin_mm": -44.9,
+        "feature_assignment": null,
+        "incomplete_slot_geometry": false
+      },
+      {
+        "orientation": "mirror_left_right",
+        "status": "PASS",
+        "can_fit_nominal_pins": false,
+        "best_assignment_margin_mm": -3.9,
+        "feature_assignment": null,
+        "incomplete_slot_geometry": false
+      }
+    ],
+    "pin_diameter_mm": 7.8,
+    "reference": "PROPOSED synthetic 7.8 mm nominal mating pins; customer interface and pin tolerance unvalidated",
+    "anchor_mm": [
+      21.5,
+      0.0,
+      1.6
+    ],
+    "note": "Rigid pattern tests about the floor-bolt anchor in the saved CAD frame: 180 degrees about Z and reflection across its XZ plane. Hole/slot assignment may swap. Full body/mating-part collision and production pin tolerances require separate review."
+  },
+  "m13_final_hole_proposal": {
+    "status": "PROPOSED",
+    "pass_probability": 0.999935,
+    "confidence_95": [
+      0.9998887828981433,
+      0.9999620119677888
+    ],
+    "samples": 200000,
+    "limit_mm": 0.5,
+    "p95_mm": 0.27657884054109627,
+    "p9973_mm": 0.3875459067238451,
+    "maximum_sample_mm": 0.6336650131125089,
+    "tag": "track_mount_hole",
+    "position_diameter_mm": 0.5,
+    "required_probability": 0.9996645373720975,
+    "analytic_pass_probability": 0.9999426091112605,
+    "combined_transverse_sigma_mm": 0.0565685424949238,
+    "p99_radial_error_mm": 0.17094832438186372,
+    "process_validated": false,
+    "process_reference": "Proposed datum-located drilling requirement; no measured capability evidence",
+    "operation": "drill_from_solid_after_forming",
+    "assumed_fixture_sigma_mm": 0.04,
+    "route": [
+      "form",
+      "locate final A/B/C datums",
+      "drill final hole from solid",
+      "deburr and inspect",
+      "nut welding",
+      "coating"
+    ],
+    "assumed_machining_sigma_mm": 0.04,
+    "method": "Final hole drilled from solid after forming in a fixture locating on final A/B/C datums. Independent centred normal fixture and machining errors in two transverse directions.",
+    "limitations": [
+      "Proposed process capability, not measured capability.",
+      "Final hole position is generated after forming; original bend scatter is retained for part shape and coplanarity.",
+      "Actual A/B/C locating, access, hole-axis alignment, clamp distortion, size tolerance, burr control and capability trials require review.",
+      "Added fixture, drilling and inspection costs require a new costing review; prior optimization cost excludes this route change."
+    ],
+    "predicted_status": "PASS",
+    "baseline": {
+      "feature": "track_mount_hole",
+      "bends_between": [
+        "floor_bend",
+        "top_bend"
+      ],
+      "position_tolerance_dia_mm": 0.5,
+      "share_within_tolerance": 0.69724,
+      "flat_hole_share": 0.99966,
+      "radial_error_p99_mm": 0.606,
+      "status": "FAIL",
+      "bend_tolerance_needed_deg": 0.033,
+      "height_change_p99_mm": 0.342
+    }
+  },
+  "review_ready": false,
+  "engineering_approval": false
+}

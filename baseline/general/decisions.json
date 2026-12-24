@@ -1,0 +1,65 @@
+[
+ {
+  "date": "2026-12-22",
+  "decided_by": "upstream",
+  "reason": "Locating holes and slots count in the hole-to-bend check. In C4 they are 8.40 mm from the bend against 9.50 mm, so C4 fails and its structural screen is skipped. In C2, which failed before, the closest one is 9.75 mm against 11.00 mm. C5 has no locating holes and is unchanged.",
+  "values": {
+   "/m4/C2_hat_heavy_3p0/dfm/violations/0": "SRB-MFG-003: Hole-to-bend 9.75 mm < 2.5*t+R (11.00 mm)",
+   "/m4/C4_u_channel_2p6/dfm/passed": false,
+   "/m4/C4_u_channel_2p6/dfm/violations": [
+    "SRB-MFG-003: Hole-to-bend 8.40 mm < 2.5*t+R (9.50 mm)"
+   ],
+   "/m5/ranking": [
+    "C5_gusseted_L_2p8",
+    "C3_flanged_L_2p5",
+    "C1_hat_rib_2p5",
+    "C2_hat_heavy_3p0",
+    "C4_u_channel_2p6"
+   ],
+   "/m5/scores/C2_hat_heavy_3p0/dfm_violations/0": "SRB-MFG-003: Hole-to-bend 9.75 mm < 2.5*t+R (11.00 mm)",
+   "/m5/scores/C2_hat_heavy_3p0/gate_notes/0": "SRB-MFG-003: Hole-to-bend 9.75 mm < 2.5*t+R (11.00 mm)",
+   "/m5/scores/C4_u_channel_2p6/ai_rationale": "DFM: fail; CAD mass: pass; Working stress: not evaluated; Vertical stiffness: not evaluated; Fore-aft stiffness: not evaluated; Single-foot first mode: not evaluated",
+   "/m5/scores/C4_u_channel_2p6/coarse_analysis_method": "skipped_preliminary_gate",
+   "/m5/scores/C4_u_channel_2p6/coarse_first_mode_Hz": null,
+   "/m5/scores/C4_u_channel_2p6/coarse_fore_aft_stiffness_kN_mm": null,
+   "/m5/scores/C4_u_channel_2p6/coarse_max_von_mises_MPa": null,
+   "/m5/scores/C4_u_channel_2p6/coarse_vertical_stiffness_kN_mm": null,
+   "/m5/scores/C4_u_channel_2p6/weighted_score": null,
+   "/m5/scores/C4_u_channel_2p6/dfm_pass": false,
+   "/m5/scores/C4_u_channel_2p6/dfm_violations": [
+    "SRB-MFG-003: Hole-to-bend 8.40 mm < 2.5*t+R (9.50 mm)"
+   ],
+   "/m5/scores/C4_u_channel_2p6/gate_checks/0/status": "FAIL",
+   "/m5/scores/C4_u_channel_2p6/gate_checks/2/margin": null,
+   "/m5/scores/C4_u_channel_2p6/gate_checks/2/value": null,
+   "/m5/scores/C4_u_channel_2p6/gate_checks/2/status": "NOT_EVALUATED",
+   "/m5/scores/C4_u_channel_2p6/gate_checks/3/margin": null,
+   "/m5/scores/C4_u_channel_2p6/gate_checks/3/value": null,
+   "/m5/scores/C4_u_channel_2p6/gate_checks/3/status": "NOT_EVALUATED",
+   "/m5/scores/C4_u_channel_2p6/gate_checks/4/margin": null,
+   "/m5/scores/C4_u_channel_2p6/gate_checks/4/value": null,
+   "/m5/scores/C4_u_channel_2p6/gate_checks/4/status": "NOT_EVALUATED",
+   "/m5/scores/C4_u_channel_2p6/gate_checks/5/margin": null,
+   "/m5/scores/C4_u_channel_2p6/gate_checks/5/value": null,
+   "/m5/scores/C4_u_channel_2p6/gate_checks/5/status": "NOT_EVALUATED",
+   "/m5/scores/C4_u_channel_2p6/gate_notes": [
+    "SRB-MFG-003: Hole-to-bend 8.40 mm < 2.5*t+R (9.50 mm)",
+    "Structural screening skipped because a preliminary gate did not clear."
+   ],
+   "/m4/C4_u_channel_2p6/dfm/warnings": [
+    "SRB-CST-001: CAD mass covers the bracket solid. Verify the assembled foot and four-foot set.",
+    "SRB-PKG-004 / SRB-ASM-003: Full vehicle keep-outs and axial tool access need an assembly check.",
+    "SRB-MFG-003: Bend relief and prototype bend tolerance need separate verification."
+   ]
+  }
+ },
+ {
+  "date": "2026-12-22",
+  "decided_by": "upstream",
+  "reason": "Suggested priorities follow the published AIAG and VDA table instead of the demonstration formula, so the note in the DFMEA method file changed. No rating or result changed.",
+  "file": "c5_run_files.json",
+  "values": {
+   "/sha256/m6_dfmea~1C5_gusseted_L_2p8_dfmea_method.json": "dfc3e6cddfa3b55950830ef5aaa187b3252369e07751d42907f2958830061025"
+  }
+ }
+]

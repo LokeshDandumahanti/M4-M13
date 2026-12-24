@@ -1,0 +1,168 @@
+{
+  "schema_name": "vaiper.m12_report",
+  "schema_version": "0.1.0",
+  "run": "c7b-locator-tolerance-proposal",
+  "concept_id": "C7b_sloped_L_3p2",
+  "assembly_file": "C:/Users/dumdu/Desktop/VAIPER-Project-Package/outputs/M4-M8-General/studies/seat_riser_assembly.yaml",
+  "tool_access": [
+    {
+      "hole": "track_mount_hole",
+      "approach": [
+        0,
+        0,
+        1
+      ],
+      "tool_diameter_mm": 32.0,
+      "tool_length_mm": 100.0,
+      "interference_mm3": 0.0,
+      "largest_clear_diameter_mm": 32.0,
+      "status": "PASS"
+    },
+    {
+      "hole": "floor_mount_hole",
+      "approach": [
+        0,
+        0,
+        1
+      ],
+      "tool_diameter_mm": 32.0,
+      "tool_length_mm": 100.0,
+      "interference_mm3": 0.0,
+      "largest_clear_diameter_mm": 32.0,
+      "status": "PASS"
+    }
+  ],
+  "weld_nuts": [
+    {
+      "hole": "track_mount_hole",
+      "across_flats_mm": 17.0,
+      "rules": [
+        {
+          "rule": "weld_nut_to_edge",
+          "label": "Weld nut to edge distance",
+          "requirement": "SRB-MFG-006",
+          "feature": "track_mount_hole",
+          "kind": "bolt_hole",
+          "value_mm": 9.485,
+          "limit_mm": 3.0,
+          "bound": "at_least",
+          "margin_mm": 6.485,
+          "status": "PASS",
+          "reason": null
+        }
+      ],
+      "status": "PASS",
+      "reason": null
+    }
+  ],
+  "mistake_proofing": {
+    "status": "PASS",
+    "pattern": [
+      {
+        "hole": "floor_mount_hole",
+        "kind": "bolt_hole",
+        "xy_mm": [
+          21.5,
+          0.0
+        ],
+        "size_mm": 11.0
+      },
+      {
+        "hole": "locating_hole_B",
+        "kind": "locating_hole",
+        "xy_mm": [
+          42.0,
+          -8.7
+        ],
+        "size_mm": 8.0
+      },
+      {
+        "hole": "locating_slot_C",
+        "kind": "slot",
+        "xy_mm": [
+          46.0,
+          8.7
+        ],
+        "size_mm": 8.0
+      }
+    ],
+    "turned_fits": false,
+    "mirror_fits": false,
+    "findings": [],
+    "fix": null
+  },
+  "sequence": [
+    {
+      "hole": "track_mount_hole",
+      "approach": [
+        0,
+        0,
+        1
+      ],
+      "joint": "weld_nut",
+      "step": 1,
+      "by": "Seat supplier",
+      "into": "Seat-track rail"
+    },
+    {
+      "hole": "floor_mount_hole",
+      "approach": [
+        0,
+        0,
+        1
+      ],
+      "joint": "bolt",
+      "step": 2,
+      "by": "Vehicle final assembly",
+      "into": "Floor pan nut"
+    }
+  ],
+  "instruction_sheet": "m12_assembly_instructions.md",
+  "operator_note": {
+    "text": "",
+    "source": "rules",
+    "model": "llama3.1:8b",
+    "checked": true,
+    "reason": "No local model answered, so the rule-based text is shown."
+  },
+  "requirements": [
+    {
+      "req_id": "SRB-ASM-003",
+      "module": "M12",
+      "status": "PASS",
+      "evidence": "track_mount_hole: \u00d832 tool PASS; floor_mount_hole: \u00d832 tool PASS"
+    },
+    {
+      "req_id": "SRB-INT-003",
+      "module": "M12",
+      "status": "PASS",
+      "evidence": "M4 weld-nut rules"
+    },
+    {
+      "req_id": "SRB-ASM-002",
+      "module": "M12",
+      "status": "PASS",
+      "evidence": "Locating pattern does not fit turned or mirrored."
+    },
+    {
+      "req_id": "SRB-ASM-001",
+      "module": "M12",
+      "status": "DRAFTED",
+      "evidence": "m12_assembly_instructions.md"
+    },
+    {
+      "req_id": "SRB-INT-006",
+      "module": "M12",
+      "status": "DRAFTED",
+      "evidence": "m12_assembly_instructions.md"
+    }
+  ],
+  "not_checked": [
+    "Clearance to Floor pan nut, Seat-track rail: no mating CAD in the run.",
+    "Weld-nut height and weld projections: no nut catalogue in the run."
+  ],
+  "engineer_gate": {
+    "status": "PENDING",
+    "decision": "Approve the sequence and any fix; corrected CAD goes through M11 apply."
+  }
+}

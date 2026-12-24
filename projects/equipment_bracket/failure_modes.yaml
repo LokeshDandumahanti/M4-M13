@@ -1,0 +1,18 @@
+# ASSUMPTION project. The modes come from the family pack and have no ratings, so every one stays open.
+modes:
+  - {from: yield, item_id: EQB-FM-01, function_and_req_ids: [EQB-STR-001], failure_effect: The unit moves or comes loose, linked_dvp_id: EQB-DVP-07-STATIC}
+  - {from: bend_fatigue, item_id: EQB-FM-02, function_and_req_ids: [EQB-VIB-001], failure_effect: The bracket cracks and drops the unit, linked_dvp_id: EQB-DVP-05-VIB}
+  - {from: resonance, item_id: EQB-FM-03, function_and_req_ids: [EQB-VIB-001, EQB-DYN-001], failure_effect: Higher load on the bracket and the unit, linked_dvp_id: EQB-DVP-05-VIB}
+  - {from: bolt_loosening, item_id: EQB-FM-04, function_and_req_ids: [EQB-VIB-001], failure_effect: The bracket rattles or comes loose, linked_dvp_id: EQB-DVP-05-VIB}
+  - {from: edge_tear, item_id: EQB-FM-05, function_and_req_ids: [EQB-STR-001], failure_effect: The bracket comes off a bolt, linked_dvp_id: EQB-DVP-06-SHOCK}
+  - {from: hole_distortion, item_id: EQB-FM-06, function_and_req_ids: [EQB-DIM-001], failure_effect: A bolt does not fit or sit flat, linked_dvp_id: EQB-DVP-08-FAI}
+  - {from: bend_crack, item_id: EQB-FM-07, function_and_req_ids: [EQB-MAT-001], failure_effect: The bracket is weak at the bend, linked_dvp_id: EQB-DVP-09-COUPON}
+  - {from: springback, item_id: EQB-FM-08, function_and_req_ids: [EQB-DIM-001], failure_effect: The unit does not line up with its fixing points, linked_dvp_id: EQB-DVP-08-FAI}
+  # Used only when the selected concept has welds.
+  - {from: weld_crack, item_id: EQB-FM-09, function_and_req_ids: [EQB-VIB-001], failure_effect: The gusset comes loose and the bracket flexes until it cracks, linked_dvp_id: EQB-DVP-05-VIB}
+  - {from: weld_fusion, item_id: EQB-FM-10, function_and_req_ids: [EQB-STR-001], failure_effect: The bracket is weaker and less stiff than the analysis shows, linked_dvp_id: EQB-DVP-10-WELD}
+  - {from: weld_distortion, item_id: EQB-FM-11, function_and_req_ids: [EQB-DIM-001], failure_effect: The unit does not line up with its fixing points, linked_dvp_id: EQB-DVP-08-FAI}
+  # Used only when the selected concept has a rib or emboss.
+  - {from: pressed_split, item_id: EQB-FM-12, function_and_req_ids: [EQB-STR-001], failure_effect: The bracket cracks from the rib under load, linked_dvp_id: EQB-DVP-11-PRESSED}
+  - {from: pressed_shallow, item_id: EQB-FM-13, function_and_req_ids: [EQB-MFG-001], failure_effect: The bracket is less stiff than the analysis shows, linked_dvp_id: EQB-DVP-11-PRESSED}
+  - {from: pressed_warp, item_id: EQB-FM-14, function_and_req_ids: [EQB-DIM-001], failure_effect: The bracket does not sit flat or the unit does not line up, linked_dvp_id: EQB-DVP-08-FAI}

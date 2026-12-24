@@ -1,0 +1,129 @@
+{
+  "scores": [
+    {
+      "concept_id": "C7b_sloped_L_3p2_m10_25",
+      "mass_g": 213.02,
+      "dfm_pass": true,
+      "dfm_violations": [],
+      "coarse_max_von_mises_MPa": 26.50204924857797,
+      "coarse_first_mode_Hz": 19.54026351289415,
+      "coarse_vertical_stiffness_kN_mm": 7.195754333590244,
+      "coarse_fore_aft_stiffness_kN_mm": 4.222543226578876,
+      "coarse_analysis_method": "coarse_c3d10_fea_7020elems",
+      "coarse_stress_statistic": "99.5th percentile von Mises",
+      "weighted_score": 86.52,
+      "gate_status": "FLAGGED",
+      "gate_checks": [
+        {
+          "name": "DFM",
+          "status": "PASS",
+          "value": null,
+          "operator": null,
+          "limit": null,
+          "unit": "",
+          "margin": null
+        },
+        {
+          "name": "CAD mass",
+          "status": "PASS",
+          "value": 213.02,
+          "operator": "<=",
+          "limit": 300.0,
+          "unit": "g",
+          "margin": 86.97999999999999
+        },
+        {
+          "name": "Working stress",
+          "status": "PASS",
+          "value": 26.50204924857797,
+          "operator": "<",
+          "limit": 355.0,
+          "unit": "MPa",
+          "margin": 328.497950751422
+        },
+        {
+          "name": "Vertical stiffness",
+          "status": "PASS",
+          "value": 7.195754333590244,
+          "operator": ">=",
+          "limit": 5.0,
+          "unit": "kN/mm",
+          "margin": 2.1957543335902443
+        },
+        {
+          "name": "Fore-aft stiffness",
+          "status": "PASS",
+          "value": 4.222543226578876,
+          "operator": ">=",
+          "limit": 2.0,
+          "unit": "kN/mm",
+          "margin": 2.2225432265788756
+        },
+        {
+          "name": "Single-foot first mode",
+          "status": "FAIL",
+          "value": 19.54026351289415,
+          "operator": ">=",
+          "limit": 20.0,
+          "unit": "Hz",
+          "margin": -0.45973648710585024
+        }
+      ],
+      "gate_notes": [],
+      "mesh_sensitivity": {
+        "comparison_mesh_size_mm": 3.6,
+        "status": "UNCHANGED",
+        "analysis_method": "coarse_c3d10_fea_8305elems",
+        "checks": [
+          {
+            "name": "Working stress",
+            "status": "PASS",
+            "value": 24.128541336183797,
+            "operator": "<",
+            "limit": 355.0,
+            "unit": "MPa",
+            "margin": 330.8714586638162
+          },
+          {
+            "name": "Vertical stiffness",
+            "status": "PASS",
+            "value": 7.812157479074537,
+            "operator": ">=",
+            "limit": 5.0,
+            "unit": "kN/mm",
+            "margin": 2.8121574790745374
+          },
+          {
+            "name": "Fore-aft stiffness",
+            "status": "PASS",
+            "value": 4.638359312161785,
+            "operator": ">=",
+            "limit": 2.0,
+            "unit": "kN/mm",
+            "margin": 2.6383593121617848
+          },
+          {
+            "name": "Single-foot first mode",
+            "status": "FAIL",
+            "value": 19.30904118367118,
+            "operator": ">=",
+            "limit": 20.0,
+            "unit": "Hz",
+            "margin": -0.6909588163288198
+          }
+        ],
+        "changed_checks": []
+      },
+      "ai_rationale": "DFM: pass; CAD mass: pass; Working stress: pass; Vertical stiffness: pass; Fore-aft stiffness: pass; Single-foot first mode: fail"
+    }
+  ],
+  "recommended_concept_id": null,
+  "selected_concept_id": null,
+  "selection_rationale": "No concept cleared every screening gate. Revise the designs or record an engineer override.",
+  "methodology_notes": [
+    "Screening weights are loaded from inputs\\srb_req_001.json.",
+    "Mandatory screening checks determine eligibility before weighted ranking. A missing analysis has no score.",
+    "Stress is a working-load estimate (PER_WORK). Stiffness and first mode are single-foot screens.",
+    "The comparison mesh reports sensitivity of near-limit structural checks. Baseline results determine the ranking."
+  ]
+}

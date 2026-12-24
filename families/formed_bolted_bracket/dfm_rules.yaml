@@ -1,0 +1,168 @@
+# Forming rules for bent sheet. A project chooses which ones apply, gives the requirement each
+# one answers, and can point to its own limit. t is thickness, R inside bend radius, d hole diameter.
+# Distances to an edge or a bend run from the rim of the hole. A template measures "bend_mm" to the
+# start of the bend at the inside radius, unless its own comment says otherwise.
+rules:
+  bend_radius:
+    label: Inside bend radius
+    kinds: [bend]
+    measure: size_mm
+    limit_is: factor_t
+    default: 1.0*t
+    message: "Inside bend radius {value} mm at {feature} < {limit} mm"
+    metric: min_bend_radius_req_mm
+  hole_diameter:
+    label: Minimum hole diameter
+    kinds: [bolt_hole, locating_hole, slot]
+    measure: size_mm
+    limit_is: factor_t
+    default: 1.0*t
+    message: "Hole {feature} {value} mm < {limit} mm"
+  flange_flat:
+    label: Minimum flange flat length
+    kinds: [flange]
+    measure: size_mm
+    limit_is: factor_t
+    default: 4.0*t
+    message: "Flat length {value} mm of {feature} < {limit} mm"
+    metric: min_flange_req_mm
+  hole_to_edge:
+    label: Hole-to-edge distance
+    kinds: [bolt_hole, locating_hole, slot]
+    measure: edge_mm
+    limit_is: factor_t
+    default: 2.0*t
+    message: "Hole-to-edge {value} mm at {feature} < {limit} mm"
+    metric: min_hole_to_edge_req_mm
+  hole_to_bend:
+    label: Hole-to-bend distance
+    kinds: [bolt_hole, locating_hole, slot]
+    measure: bend_mm
+    default: 2.5*t + R
+    message: "Hole-to-bend {value} mm at {feature} < {limit} mm"
+    metric: min_hole_to_bend_req_mm
+  relief_width:
+    label: Bend relief width
+    kinds: [relief]
+    measure: size_mm
+    limit_is: factor_t
+    default: 1.5*t
+    message: "Width {value} mm of {feature} < {limit} mm"
+    note: Published advice runs from 0.5t to 1.5t. The larger value covers all of it.
+  relief_depth:
+    label: Bend relief depth
+    kinds: [relief]
+    measure: depth_mm
+    default: 1.0*t + R
+    message: "Depth {value} mm of {feature} < {limit} mm"
+    note: Measured from the start of the bend. Advice that measures from the bend line asks for less.
+  weld_length:
+    label: Weld length
+    kinds: [weld]
+    measure: size_mm
+    limit_is: mm
+    default: 30.0
+    message: "Length {value} mm of {feature} < {limit} mm"
+    note: >-
+      EN 1993-1-8 gives no load to a fillet weld shorter than 30 mm or 6 throats. This checks the length only,
+      not the strength of the weld.
+  pressed_depth:
+    label: Depth of a pressed rib or emboss
+    kinds: [pressed]
+    measure: depth_mm
+    bound: at_most
+    default: 3.0*t
+    message: "Depth {value} mm of {feature} > {limit} mm"
+    note: Shop advice for embosses. It is not for one steel grade, so a strong steel can split at less.
+  pressed_to_edge:
+    label: Pressed shape to edge distance
+    kinds: [pressed]
+    measure: edge_mm
+    only_if_measured: true
+    default: 3.0*t
+    message: "Distance {value} mm from {feature} to an edge < {limit} mm"
+    note: Published advice runs from 2t to 3t from the rim of the shape, with a few larger values.
+  pressed_to_bend:
+    label: Pressed shape to bend distance
+    kinds: [pressed]
+    measure: bend_mm
+    only_if_measured: true
+    default: 3.0*t + R
+    message: "Distance {value} mm from {feature} to a bend < {limit} mm"
+  pressed_to_hole:
+    label: Pressed shape to hole distance
+    kinds: [pressed]
+    measure: hole_mm
+    only_if_measured: true
+    default: 3.0*t
+    message: "Distance {value} mm from {feature} to a hole < {limit} mm"
+  pressed_spacing:
+    label: Distance between pressed shapes
+    kinds: [pressed]
+    measure: pressed_mm
+    only_if_measured: true
+    default: 3.0*t
+    message: "Distance {value} mm from {feature} to the next pressed shape < {limit} mm"
+    note: Engineering judgement. It uses the same distance as a hole.
+  bend_rib_reach:
+    label: Reach of a rib across a bend
+    kinds: [bend_rib]
+    measure: reach_mm
+    bound: at_most
+    default: 4.0*t
+    message: "Reach {value} mm of {feature} > {limit} mm"
+    note: Shop advice for a 45 degree gusset, read as the length of its flat side. Measured from the end of the bend.
+  bend_rib_to_hole:
+    label: Rib across a bend to hole distance
+    kinds: [bend_rib]
+    measure: hole_mm
+    only_if_measured: true
+    default: 8.0*t
+    message: "Distance {value} mm from {feature} to a hole < {limit} mm"
+  bend_rib_to_edge:
+    label: Rib across a bend to edge distance
+    kinds: [bend_rib]
+    measure: edge_mm
+    only_if_measured: true
+    default: 8.0*t + R
+    message: "Distance {value} mm from {feature} to an edge < {limit} mm"
+  bend_rib_spacing:
+    label: Rib across a bend to the next pressed shape
+    kinds: [bend_rib]
+    measure: pressed_mm
+    only_if_measured: true
+    default: 8.0*t
+    message: "Distance {value} mm from {feature} to the next pressed shape < {limit} mm"
+    note: Engineering judgement. It uses the same distance as a hole.
+  tool_access:
+    label: Tool access clearance
+    kinds: [bolt_hole]
+    measure: tool_mm
+    limit_is: diameter_mm      # the project gives the tool diameter; there is no general value
+    message: "Bolt tool radial clearance {value} mm at {feature} < {limit} mm"
+    limit_decimals: 1
+  bolt_edge_distance:
+    label: Bolt centre to edge
+    kinds: [bolt_hole]
+    measure: centre_to_edge_mm
+    default: 1.2*d
+    message: "Bolt centre to edge {value} mm at {feature} < {limit} mm"
+    note: Minimum end and edge distance for bolts in EN 1993-1-8.
+  weld_nut_to_edge:
+    label: Weld nut to edge distance
+    kinds: [bolt_hole]
+    measure: nut_to_edge_mm
+    only_if_measured: true       # only a hole whose weld nut the project describes
+    limit_is: mm
+    default: 3.0
+    message: "Distance {value} mm from the weld nut at {feature} to an edge < {limit} mm"
+    note: >-
+      Room for the welding electrode, from one published welding guide, which asks for more than 3 mm. Measured from the
+      corner of the nut, because its direction is not fixed. The vehicle maker's weld standard replaces this.
+  bolt_spacing:
+    label: Bolt spacing
+    kinds: [bolt_hole]
+    measure: spacing_mm
+    default: 2.4*d
+    message: "Bolt spacing {value} mm at {feature} < {limit} mm"
+    note: EN 1993-1-8 gives 2.2*d along the load and 2.4*d across it. The larger value covers both.

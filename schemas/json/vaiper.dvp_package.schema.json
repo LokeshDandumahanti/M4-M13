@@ -1,0 +1,529 @@
+{
+  "$defs": {
+    "AcceptanceCheck": {
+      "properties": {
+        "limit": {
+          "title": "Limit",
+          "type": "number"
+        },
+        "metric": {
+          "description": "Name of the probe that this check reads",
+          "title": "Metric",
+          "type": "string"
+        },
+        "operator": {
+          "enum": [
+            "<",
+            "<=",
+            ">",
+            ">="
+          ],
+          "title": "Operator",
+          "type": "string"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        }
+      },
+      "required": [
+        "metric",
+        "operator",
+        "limit",
+        "unit"
+      ],
+      "title": "AcceptanceCheck",
+      "type": "object"
+    },
+    "DvpLoadCase": {
+      "description": "Machine-readable CAE load case or physical test procedure linked to RTM.",
+      "properties": {
+        "acceptance_checks": {
+          "items": {
+            "$ref": "#/$defs/AcceptanceCheck"
+          },
+          "title": "Acceptance Checks",
+          "type": "array"
+        },
+        "acceptance_criterion": {
+          "title": "Acceptance Criterion",
+          "type": "string"
+        },
+        "acceptance_status": {
+          "default": "INCOMPLETE",
+          "enum": [
+            "DEFINED",
+            "PARTIAL",
+            "INCOMPLETE"
+          ],
+          "title": "Acceptance Status",
+          "type": "string"
+        },
+        "analysis_type": {
+          "enum": [
+            "linear_static",
+            "nonlinear_static",
+            "modal",
+            "fatigue_post",
+            "rig_test"
+          ],
+          "title": "Analysis Type",
+          "type": "string"
+        },
+        "dvp_id": {
+          "title": "Dvp Id",
+          "type": "string"
+        },
+        "fixture_tags": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Fixture Tags",
+          "type": "array"
+        },
+        "force_vector_N": {
+          "default": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Force Vector N",
+          "type": "array"
+        },
+        "instrumentation": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Instrumentation",
+          "type": "array"
+        },
+        "load_case_id": {
+          "title": "Load Case Id",
+          "type": "string"
+        },
+        "load_target_tag": {
+          "title": "Load Target Tag",
+          "type": "string"
+        },
+        "modeling_limitations": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Modeling Limitations",
+          "type": "array"
+        },
+        "moment_vector_Nm": {
+          "default": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Moment Vector Nm",
+          "type": "array"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "probes": {
+          "items": {
+            "$ref": "#/$defs/Probe"
+          },
+          "title": "Probes",
+          "type": "array"
+        },
+        "report_criteria": {
+          "items": {
+            "$ref": "#/$defs/ReportCriterion"
+          },
+          "title": "Report Criteria",
+          "type": "array"
+        },
+        "req_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Req Ids",
+          "type": "array"
+        },
+        "sample_size": {
+          "default": 0,
+          "title": "Sample Size",
+          "type": "integer"
+        },
+        "unload_after_load": {
+          "default": false,
+          "title": "Unload After Load",
+          "type": "boolean"
+        },
+        "verification_type": {
+          "enum": [
+            "CAE",
+            "PHYSICAL_TEST"
+          ],
+          "title": "Verification Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dvp_id",
+        "load_case_id",
+        "name",
+        "verification_type",
+        "analysis_type",
+        "req_ids",
+        "fixture_tags",
+        "load_target_tag",
+        "acceptance_criterion"
+      ],
+      "title": "DvpLoadCase",
+      "type": "object"
+    },
+    "Interface": {
+      "additionalProperties": false,
+      "description": "One connection between the bracket and its surroundings.",
+      "properties": {
+        "bears_along": {
+          "anyOf": [
+            {
+              "enum": [
+                "+x",
+                "-x",
+                "+y",
+                "-y",
+                "+z",
+                "-z"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Bears Along"
+        },
+        "cases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Cases",
+          "type": "array"
+        },
+        "clamp_face": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Clamp Face"
+        },
+        "clamp_radius_mm": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Clamp Radius Mm"
+        },
+        "id": {
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "joint": {
+          "title": "Joint",
+          "type": "string"
+        },
+        "region_tag": {
+          "title": "Region Tag",
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "fixed",
+            "loaded",
+            "contact",
+            "datum",
+            "keep_out"
+          ],
+          "title": "Role",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "role",
+        "region_tag",
+        "joint"
+      ],
+      "title": "Interface",
+      "type": "object"
+    },
+    "PlannedVerification": {
+      "properties": {
+        "acceptance_criterion": {
+          "title": "Acceptance Criterion",
+          "type": "string"
+        },
+        "dvp_id": {
+          "title": "Dvp Id",
+          "type": "string"
+        },
+        "evidence_status": {
+          "default": "PLANNED",
+          "title": "Evidence Status",
+          "type": "string"
+        },
+        "load_case_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Load Case Ids",
+          "type": "array"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "req_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Req Ids",
+          "type": "array"
+        },
+        "sample_plan": {
+          "default": "To be confirmed if applicable",
+          "title": "Sample Plan",
+          "type": "string"
+        },
+        "scope": {
+          "title": "Scope",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dvp_id",
+        "name",
+        "scope",
+        "acceptance_criterion",
+        "req_ids"
+      ],
+      "title": "PlannedVerification",
+      "type": "object"
+    },
+    "Probe": {
+      "additionalProperties": false,
+      "description": "One named result: what is read, at which interface and in which direction.",
+      "properties": {
+        "direction": {
+          "anyOf": [
+            {
+              "enum": [
+                "x",
+                "y",
+                "z",
+                "magnitude"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Direction"
+        },
+        "interface": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Interface"
+        },
+        "kind": {
+          "enum": [
+            "peak_von_mises",
+            "displacement",
+            "residual_displacement",
+            "stiffness",
+            "first_frequency",
+            "plastic_strain"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "name": {
+          "pattern": "^\\w+$",
+          "title": "Name",
+          "type": "string"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "kind",
+        "unit"
+      ],
+      "title": "Probe",
+      "type": "object"
+    },
+    "ReportCriterion": {
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "requirement_id": {
+          "title": "Requirement Id",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "requirement_id",
+        "text"
+      ],
+      "title": "ReportCriterion",
+      "type": "object"
+    }
+  },
+  "$id": "vaiper.dvp_package/1.1.0",
+  "properties": {
+    "cae_load_cases": {
+      "items": {
+        "$ref": "#/$defs/DvpLoadCase"
+      },
+      "title": "Cae Load Cases",
+      "type": "array"
+    },
+    "dfmea_links": {
+      "additionalProperties": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "title": "Dfmea Links",
+      "type": "object"
+    },
+    "document_id": {
+      "title": "Document Id",
+      "type": "string"
+    },
+    "interfaces": {
+      "items": {
+        "$ref": "#/$defs/Interface"
+      },
+      "title": "Interfaces",
+      "type": "array"
+    },
+    "physical_tests": {
+      "items": {
+        "$ref": "#/$defs/DvpLoadCase"
+      },
+      "title": "Physical Tests",
+      "type": "array"
+    },
+    "planned_verification": {
+      "items": {
+        "$ref": "#/$defs/PlannedVerification"
+      },
+      "title": "Planned Verification",
+      "type": "array"
+    },
+    "requirements": {
+      "additionalProperties": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Requirements",
+      "type": "object"
+    },
+    "rtm_links": {
+      "additionalProperties": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "title": "Rtm Links",
+      "type": "object"
+    },
+    "schema_name": {
+      "const": "vaiper.dvp_package",
+      "default": "vaiper.dvp_package",
+      "title": "Schema Name",
+      "type": "string"
+    },
+    "schema_version": {
+      "default": "1.1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "source_revision": {
+      "default": "",
+      "title": "Source Revision",
+      "type": "string"
+    }
+  },
+  "required": [
+    "document_id",
+    "cae_load_cases",
+    "physical_tests",
+    "planned_verification",
+    "requirements",
+    "dfmea_links",
+    "rtm_links"
+  ],
+  "title": "vaiper.dvp_package 1.1.0",
+  "type": "object"
+}

@@ -1,0 +1,26 @@
+{
+  "DVP-04-STIFF-X.dat": {
+    "evidence_id": "a68674dc559946cf884d4ab0c5ace004",
+    "kept": "All lines except stress rows. Of those, only the row with the highest von Mises stress.",
+    "source": "a68674dc559946cf884d4ab0c5ace004.dat",
+    "source_sha256": "71a651911faf3d5415dfd2f42e7878eaa73d9f702cb455f0a8d8d5050b230cf2"
+  },
+  "DVP-04-STIFF-Z.dat": {
+    "evidence_id": "7484bbfa83d74c22bce7be5a41b99aff",
+    "kept": "All lines except stress rows. Of those, only the row with the highest von Mises stress.",
+    "source": "7484bbfa83d74c22bce7be5a41b99aff.dat",
+    "source_sha256": "8aa9f42fd750bcb2e470bbc46ad9e74d7420b0cfcb0b682c3bcf4ca118e03ff5"
+  },
+  "DVP-04-WORK.dat": {
+    "evidence_id": "3ba4c0ceb76943f19bec444df46112f2",
+    "kept": "All lines except stress rows. Of those, only the row with the highest von Mises stress.",
+    "source": "3ba4c0ceb76943f19bec444df46112f2.dat",
+    "source_sha256": "43d8d3d4098a285165b3f08035d7b4315fd1430c077616b3a1ee1f4bdaf6c6d1"
+  },
+  "DVP-06-MODAL.dat": {
+    "evidence_id": "b7fbe6cf5d264be1af9fd708607d8d74",
+    "kept": "All lines except stress rows. Of those, only the row with the highest von Mises stress.",
+    "source": "b7fbe6cf5d264be1af9fd708607d8d74.dat",
+    "source_sha256": "796e7d9df2d8cc13ed54820646d61d1dc2b094acbaab9be861ef373bed2e3a76"
+  }
+}

@@ -1,0 +1,236 @@
+{
+ "reason": "dvp_package 1.1.0 adds the interface list and named probes. upstream approved this on 22 December 2026 with the phase 1 build plan.",
+ "additions": {
+  "/schema_version": "1.1.0",
+  "/interfaces": [
+   {
+    "id": "track",
+    "role": "loaded",
+    "region_tag": "track_mount_hole",
+    "joint": "weld_nut",
+    "clamp_face": "track_face_datum_A",
+    "clamp_radius_mm": 12.0,
+    "bears_along": null,
+    "cases": []
+   },
+   {
+    "id": "floor",
+    "role": "fixed",
+    "region_tag": "floor_mount_hole",
+    "joint": "bolt",
+    "clamp_face": "floor_pad_bottom",
+    "clamp_radius_mm": 12.0,
+    "bears_along": null,
+    "cases": []
+   },
+   {
+    "id": "floor_pad",
+    "role": "contact",
+    "region_tag": "floor_pad_bottom",
+    "joint": "face",
+    "clamp_face": null,
+    "clamp_radius_mm": null,
+    "bears_along": "-z",
+    "cases": [
+     "PER_WORK"
+    ]
+   },
+   {
+    "id": "locating_hole",
+    "role": "datum",
+    "region_tag": "locating_hole_B",
+    "joint": "hole",
+    "clamp_face": null,
+    "clamp_radius_mm": null,
+    "bears_along": null,
+    "cases": []
+   },
+   {
+    "id": "locating_slot",
+    "role": "datum",
+    "region_tag": "locating_slot_C",
+    "joint": "hole",
+    "clamp_face": null,
+    "clamp_radius_mm": null,
+    "bears_along": null,
+    "cases": []
+   }
+  ],
+  "/cae_load_cases/0/probes": [
+   {
+    "name": "max_von_mises_MPa",
+    "kind": "peak_von_mises",
+    "interface": null,
+    "direction": null,
+    "unit": "MPa"
+   },
+   {
+    "name": "max_displacement_mm",
+    "kind": "displacement",
+    "interface": "track",
+    "direction": "magnitude",
+    "unit": "mm"
+   },
+   {
+    "name": "residual_displacement_mm",
+    "kind": "residual_displacement",
+    "interface": "track",
+    "direction": "magnitude",
+    "unit": "mm"
+   }
+  ],
+  "/cae_load_cases/1/probes": [
+   {
+    "name": "max_von_mises_MPa",
+    "kind": "peak_von_mises",
+    "interface": null,
+    "direction": null,
+    "unit": "MPa"
+   },
+   {
+    "name": "max_displacement_mm",
+    "kind": "displacement",
+    "interface": "track",
+    "direction": "magnitude",
+    "unit": "mm"
+   },
+   {
+    "name": "vertical_stiffness_kN_mm",
+    "kind": "stiffness",
+    "interface": "track",
+    "direction": "z",
+    "unit": "kN/mm"
+   }
+  ],
+  "/cae_load_cases/2/probes": [
+   {
+    "name": "max_von_mises_MPa",
+    "kind": "peak_von_mises",
+    "interface": null,
+    "direction": null,
+    "unit": "MPa"
+   },
+   {
+    "name": "max_displacement_mm",
+    "kind": "displacement",
+    "interface": "track",
+    "direction": "magnitude",
+    "unit": "mm"
+   },
+   {
+    "name": "fore_aft_stiffness_kN_mm",
+    "kind": "stiffness",
+    "interface": "track",
+    "direction": "x",
+    "unit": "kN/mm"
+   }
+  ],
+  "/cae_load_cases/3/probes": [
+   {
+    "name": "max_von_mises_MPa",
+    "kind": "peak_von_mises",
+    "interface": null,
+    "direction": null,
+    "unit": "MPa"
+   },
+   {
+    "name": "max_displacement_mm",
+    "kind": "displacement",
+    "interface": "track",
+    "direction": "magnitude",
+    "unit": "mm"
+   },
+   {
+    "name": "max_plastic_strain",
+    "kind": "plastic_strain",
+    "interface": null,
+    "direction": null,
+    "unit": "mm/mm"
+   }
+  ],
+  "/cae_load_cases/4/probes": [
+   {
+    "name": "max_von_mises_MPa",
+    "kind": "peak_von_mises",
+    "interface": null,
+    "direction": null,
+    "unit": "MPa"
+   },
+   {
+    "name": "max_displacement_mm",
+    "kind": "displacement",
+    "interface": "track",
+    "direction": "magnitude",
+    "unit": "mm"
+   },
+   {
+    "name": "max_plastic_strain",
+    "kind": "plastic_strain",
+    "interface": null,
+    "direction": null,
+    "unit": "mm/mm"
+   }
+  ],
+  "/cae_load_cases/5/probes": [
+   {
+    "name": "max_von_mises_MPa",
+    "kind": "peak_von_mises",
+    "interface": null,
+    "direction": null,
+    "unit": "MPa"
+   },
+   {
+    "name": "max_displacement_mm",
+    "kind": "displacement",
+    "interface": "track",
+    "direction": "magnitude",
+    "unit": "mm"
+   },
+   {
+    "name": "max_plastic_strain",
+    "kind": "plastic_strain",
+    "interface": null,
+    "direction": null,
+    "unit": "mm/mm"
+   }
+  ],
+  "/cae_load_cases/6/probes": [
+   {
+    "name": "max_von_mises_MPa",
+    "kind": "peak_von_mises",
+    "interface": null,
+    "direction": null,
+    "unit": "MPa"
+   },
+   {
+    "name": "max_displacement_mm",
+    "kind": "displacement",
+    "interface": "track",
+    "direction": "magnitude",
+    "unit": "mm"
+   },
+   {
+    "name": "max_plastic_strain",
+    "kind": "plastic_strain",
+    "interface": null,
+    "direction": null,
+    "unit": "mm/mm"
+   }
+  ],
+  "/cae_load_cases/7/probes": [
+   {
+    "name": "first_frequency_Hz",
+    "kind": "first_frequency",
+    "interface": null,
+    "direction": null,
+    "unit": "Hz"
+   }
+  ],
+  "/physical_tests/0/probes": [],
+  "/physical_tests/1/probes": [],
+  "/physical_tests/2/probes": [],
+  "/physical_tests/3/probes": [],
+  "/physical_tests/4/probes": [],
+  "/physical_tests/5/probes": []
+ }
+}

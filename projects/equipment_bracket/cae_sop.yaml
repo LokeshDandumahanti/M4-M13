@@ -1,0 +1,26 @@
+# CAE procedure for the second bracket. ASSUMPTION: mesh rules copied from the seat riser procedure.
+mesh:
+  strategy: "3d_solid_second_order"
+  calculix_element_type: "C3D10"
+  global_size_mm:
+    coarse_m5: 4.0
+    detailed_m8: 2.0
+  local_refinement:
+    hole_perimeter_min_elements: 16
+    fillet_min_elements_across_arc: 3
+    min_elements_through_thickness: 2
+  quality_limits:
+    min_jacobian_ratio: 0.2
+    max_aspect_ratio: 10.0
+
+solver:
+  nonlinear_static: "PARDISO"
+
+material_model:
+  E_MPa: 210000.0
+  nu: 0.3
+  density_tonne_mm3: 7.85e-9
+  yield_MPa: 355.0
+  plastic_curve_source: "not supplied (ASSUMPTION project)"
+  plastic_curve_validated: false
+  plastic_curve_true_stress_MPa_plastic_strain: []

@@ -1,0 +1,27 @@
+
+                        S T E P       1
+
+
+                                INCREMENT     1
+
+
+ displacements (vx,vy,vz) for set NSET_TRACK_REF and time  0.1000000E+01
+
+    900002 -2.450868E-03 -3.506119E-07 -5.590172E-03
+
+ stresses (elem, integ.pnt.,sxx,syy,szz,sxy,sxz,syz) for set EALL and time  0.1000000E+01
+
+    164819   3 -3.312059E+01 -7.349380E+01 -4.604361E+01  4.446505E+00 -6.748441E-01  2.686138E+01
+
+                        S T E P       2
+
+
+                                INCREMENT     1
+
+
+ stresses (elem, integ.pnt.,sxx,syy,szz,sxy,sxz,syz) for set EALL and time  0.2000000E+01
+
+
+ displacements (vx,vy,vz) for set NSET_TRACK_UNLOAD_REF and time  0.2000000E+01
+
+    900002  0.000000E+00  0.000000E+00  0.000000E+00

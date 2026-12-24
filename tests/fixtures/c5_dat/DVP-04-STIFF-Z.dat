@@ -1,0 +1,14 @@
+
+                        S T E P       1
+
+
+                                INCREMENT     1
+
+
+ displacements (vx,vy,vz) for set NSET_TRACK_REF and time  0.1000000E+01
+
+    900002  1.295122E-01 -2.867173E-04  9.429871E-02
+
+ stresses (elem, integ.pnt.,sxx,syy,szz,sxy,sxz,syz) for set EALL and time  0.1000000E+01
+
+    171409   1  6.079686E+02  2.687310E+02  3.323634E+02 -7.325783E+01 -2.297348E+02  1.139762E+02

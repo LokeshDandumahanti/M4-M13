@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>M9–M13 · VAIPER</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/downstream.css">
+  <script src="/static/downstream.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="/">VAIPER<span>Engineering workbench</span></a>
+  <nav aria-label="Pages"><a href="/">M4–M8 workbench</a><a href="/basis">Sources</a><a href="/downstream" aria-current="page">Review &amp; release</a><a href="/verify">M9–M13</a></nav>
+  <label class="run-picker">Source run <select id="run-select" aria-label="Source run"><option>Loading runs…</option></select></label>
+</header>
+<main id="main">
+  <section class="intro">
+    <div><p class="eyebrow">DESIGN TO MAKE-READY</p><h1>Evidence into engineering decisions.</h1><p>Assess, explore, prepare and review the selected design. Every output stays linked to its source run.</p></div>
+    <div id="overall-status" class="overall"><span class="status-dot"></span><span>Connecting to the local workbench</span></div>
+  </section>
+  <div class="result-callout"><strong>Integrated engineering workflows.</strong> <a href="/verify">Open M9–M13 studies</a> or use the configurable review modules below. All workflows share this app and its saved run folders.</div>
+  <div id="alert" class="alert" role="alert" hidden><span id="alert-text"></span><button id="alert-close" aria-label="Dismiss notification">×</button></div>
+  <nav id="stage-tabs" class="stage-tabs" aria-label="Downstream stages"></nav>
+  <section class="stage-heading"><div><p id="stage-kicker" class="eyebrow"></p><h2 id="stage-title"></h2><p id="stage-description"></p></div><span id="stage-status" class="pill neutral">Not generated</span></section>
+  <div class="layout">
+    <div class="primary-column">
+      <section class="panel report-panel" aria-labelledby="report-title">
+        <div class="panel-heading"><h3 id="report-title">Engineering results</h3><span id="report-time" class="muted small"></span></div>
+        <div id="report-body"><div class="empty">Select a run to inspect its saved reports.</div></div>
+      </section>
+      <section id="findings-panel" class="panel" aria-labelledby="findings-title" hidden><div class="panel-heading"><h3 id="findings-title">Open checks</h3><span id="findings-count" class="pill amber"></span></div><p class="muted small">These checks stay open until the supporting inputs and review are available.</p><ul id="findings"></ul></section>
+      <section class="panel" aria-labelledby="artifacts-title"><div class="panel-heading"><h3 id="artifacts-title">Report files</h3><span id="artifact-count" class="muted small"></span></div><div id="artifacts" class="file-list"><p class="muted">Files appear after generation.</p></div></section>
+      <details class="panel job-panel" id="job-panel"><summary><span>Worker activity</span><span id="job-status" class="muted small">Idle</span></summary><p id="job-error" class="job-error" hidden></p><pre id="job-log" tabindex="0">No downstream job has run yet.</pre></details>
+    </div>
+    <aside class="side-column">
+      <section class="panel setup-panel" aria-labelledby="settings-title">
+        <div class="panel-heading"><h3 id="settings-title">Stage inputs</h3><span id="settings-dirty" class="small dirty" hidden>Unsaved edits</span></div>
+        <p id="settings-intro" class="muted small"></p>
+        <form id="settings-form" novalidate>
+          <div id="settings-fields"></div>
+          <label id="solve-option" class="check-row" hidden><input id="solve-all" type="checkbox"><span>Run all CalculiX cases before assessment<small>Exploratory solves can take time and create large raw result files.</small></span></label>
+          <div class="action-row"><button type="submit" id="generate" class="primary">Generate report</button><button type="button" id="save-settings">Save inputs</button></div>
+        </form>
+        <details id="advanced-settings" class="advanced"><summary>All inputs and approved corrections</summary><p class="muted small">Edit the complete run settings as JSON. Parameter corrections require an engineer and approval reference. Unspecified engineering inputs remain open.</p><label class="sr-only" for="settings-json">Complete run settings JSON</label><textarea id="settings-json" rows="16" spellcheck="false"></textarea><button id="apply-json" type="button">Apply JSON to form</button></details>
+      </section>
+      <section class="panel review-panel" aria-labelledby="review-title"><div class="panel-heading"><h3 id="review-title">Engineer gate</h3><span id="review-status" class="pill neutral">Pending</span></div><p id="review-help" class="muted small">Generate a current report, resolve its open checks, and record the engineer’s decision.</p><div id="review-record" class="review-record" hidden></div><form id="review-form"><label>Engineer<input id="review-engineer" autocomplete="name" required placeholder="Name"></label><label>Review / release reference<input id="review-reference" required placeholder="Drawing, review or decision reference"></label><label>Review notes<textarea id="review-notes" rows="3" placeholder="Decision rationale and remaining actions"></textarea></label><div class="action-row"><button type="submit" id="approve" class="primary" disabled>Approve stage</button><button type="button" id="needs-changes" disabled>Needs changes</button></div><button id="release" type="button" class="release" hidden disabled>Release drawing package</button></form><p id="release-state" class="small" hidden></p></section>
+      <p class="side-note">Numerical acceptance, engineering approval and physical validation are separate. Changing source inputs invalidates the affected saved reports and reviews.</p>
+    </aside>
+  </div>
+  <footer><span>Local VAIPER workbench</span><span>Source geometry · explicit units · recorded review</span></footer>
+</main>
+</body>
+</html>

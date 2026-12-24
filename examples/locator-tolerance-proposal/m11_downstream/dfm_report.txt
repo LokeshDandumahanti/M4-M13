@@ -1,0 +1,13 @@
+M11 sheet-metal review
+Run: c7b-locator-tolerance-proposal
+Concept: C7b_sloped_L_3p2
+Status: DRAFT
+
+OPEN: This solid template has no validated sheet feature tree. A production flat pattern cannot be derived from its projection.
+OPEN: Stocked sheet dimensions are missing.
+OPEN: Shop capability and K-factor source reference is missing.
+OPEN: Calculated springback is a provisional strip estimate; a reviewed model/material and shop bend-trial reference is required.
+OPEN: Formability, reliefs and any rib/emboss draw-in require a reviewed process reference.
+
+Springback is a supplied bend-trial allowance or an explicitly provisional elastic-plastic strip calculation, not a forming simulation.
+DXF CUT contours use polygonal circle/slot approximation; review CAM tolerances and kerf.

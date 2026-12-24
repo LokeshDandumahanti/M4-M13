@@ -1,0 +1,26 @@
+# M12 inputs for the seat riser. Values are read from the requirements file by path where it has them.
+project: seat_riser
+tool:
+  diameter_mm: assumptions.A22.tool_access_cyl_dia_mm     # KOZ-07, SRB-ASM-003
+  length_mm: assumptions.A22.tool_access_cyl_len_mm
+torque:
+  nominal_Nm: assumptions.A18.torque_Nm                   # SRB-INT-006
+  tolerance_Nm: assumptions.A18.torque_tol_Nm
+bolt: assumptions.A18.bolt
+# The side each socket comes from. ASSUMPTION from SRB-ASM-001: both bolts are driven from above, the track bolt
+# down through the rail into the weld nut, the floor bolt down through the pad. Mating parts are not modelled.
+fasteners:
+  - {hole: track_mount_hole, approach: [0, 0, 1], joint: weld_nut, step: 1, by: Seat supplier, into: Seat-track rail}
+  - {hole: floor_mount_hole, approach: [0, 0, 1], joint: bolt, step: 2, by: Vehicle final assembly, into: Floor pan nut}
+# Holes that position the foot on the floor pins (SRB-INT-008, datums B and C).
+locators: [floor_mount_hole, locating_hole_B, locating_slot_C]
+requirements:
+  tool_access: [SRB-ASM-003]
+  weld_nut: [SRB-INT-003]
+  mistake_proofing: [SRB-ASM-002]
+  sequence: [SRB-ASM-001, SRB-INT-006]
+instruction_notes:
+  check: Torque audit after installation (SRB-ASM-003)
+  before:
+    - Check the hand and position marking on the foot (SRB-ASM-002, SRB-MFG-008).
+    - Check the weld nut is present and its thread is clear of e-coat and spatter (SRB-MFG-007).

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>VAIPER Workbench</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/workbench.css">
+  <link rel="stylesheet" href="/static/simulation.css">
+  <link rel="stylesheet" href="/static/verification-tools.css">
+  <link rel="stylesheet" href="/static/stage-visuals.css">
+  <link rel="stylesheet" href="/static/full-refinement.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="workbench">
+    <header class="wb-header">
+      <h1>VAIPER</h1>
+      <nav class="wb-pages" aria-label="Pages">
+        <a href="/" id="workbench-home" aria-current="page">Workbench</a>
+        <a href="/basis" id="basis-link">Sources</a>
+        <a href="/drafts">AI drafts</a>
+      </nav>
+      <div class="wb-run">
+        <label for="run-select">Run</label><select id="run-select"></select>
+        <span id="run-status" role="status">Loading saved runs…</span>
+      </div>
+      <div class="wb-actions">
+        <button id="help-open">Guide</button>
+        <button id="chat-toggle" aria-expanded="false" aria-controls="chat">Assistant</button>
+        <button class="wb-solve" id="run-new" disabled>Run M4–M8…</button>
+      </div>
+    </header>
+    <nav id="stage-nav" aria-label="Pipeline stages"></nav>
+    <div class="wb-notice" id="notice" hidden>
+      <span id="message" role="status"></span><button id="notice-close" aria-label="Dismiss message">Dismiss</button>
+    </div>
+    <div id="body">
+      <main id="main" tabindex="-1">
+        <div id="workspace">
+          <div class="wb-side">
+            <section class="wb-sliders" aria-labelledby="dimensions-title">
+              <h2 id="dimensions-title">Shape</h2>
+              <div id="core-panel"></div>
+              <div id="draft-bar" class="wb-draft" hidden></div>
+            </section>
+            <section class="wb-open" id="open-items" aria-labelledby="open-title" hidden></section>
+          </div>
+          <section class="wb-preview" aria-labelledby="preview-title">
+            <header class="wb-preview-head"><h2 id="preview-title">Preview</h2><span id="viewport-label"></span></header>
+            <div class="wb-preview-tools" role="group" aria-label="Preview controls">
+              <div class="wb-segment">
+                <button data-display="cad" aria-pressed="true">Model</button><button data-display="topology" aria-pressed="false">Load path</button>
+              </div>
+              <button id="fit">Fit</button>
+              <button data-stage="M9">Simulation results</button>
+              <details id="camera-menu" class="wb-camera">
+                <summary>View from</summary>
+                <div class="wb-views" role="group" aria-label="Camera views">
+                  <button data-view="front" aria-pressed="false">Front</button><button data-view="back" aria-pressed="false">Back</button>
+                  <button data-view="left" aria-pressed="false">Left</button><button data-view="right" aria-pressed="false">Right</button>
+                  <button data-view="top" aria-pressed="false">Top</button><button data-view="bottom" aria-pressed="false">Bottom</button>
+                  <button data-view="iso" aria-pressed="true">Corner</button>
+                </div>
+              </details>
+              <button id="wireframe" aria-pressed="false">Wireframe</button>
+              <button id="register" aria-pressed="false" title="Keeps an outline of the shape as it is now, so you can see what a dimension change moves">Compare outline</button>
+              <span id="step-link"></span>
+            </div>
+            <div id="cad-stage">
+              <div id="cad-canvas"></div>
+              <div class="view-empty" id="cad-message" role="status">Loading saved runs…</div>
+              <div id="topology-view" hidden></div>
+              <p id="cad-hint" hidden>Drag to turn, scroll to zoom, click a hole or face to name it.</p>
+              <span id="feature-caption" class="wb-feature" role="status" hidden></span>
+            </div>
+          </section>
+          <section class="wb-panel" aria-labelledby="results-title">
+            <h2 id="results-title">Results</h2>
+            <div id="concept-metrics"></div>
+            <div id="inspector"></div>
+          </section>
+        </div>
+        <section id="design-pane" aria-labelledby="stage-title" hidden>
+          <header class="stage-head"><h2 id="stage-title" tabindex="-1"></h2><p id="stage-intro"></p></header>
+          <section id="full-refinement-panel" hidden></section>
+          <section id="simulation-panel" hidden></section>
+          <section id="verification-tools" hidden></section>
+          <div id="stage-body">
+            <div id="stage-content"></div>
+            <div id="stage-review"></div>
+          </div>
+          <section id="downstream-review" hidden>
+            <details class="card">
+              <summary>Inputs and engineer review</summary>
+              <p>Configure additional checks, inspect the saved review report and record the engineering decision for this run.</p>
+              <div id="review-settings-panel"></div>
+            </details>
+          </section>
+          <div id="stage-next"></div>
+        </section>
+      </main>
+      <section class="wb-chat" id="chat" aria-label="VAIPER assistant" hidden>
+        <header class="wb-chat-head"><h2>Assistant</h2><span id="chat-provider"></span><button id="chat-close" aria-label="Close assistant">Close</button></header>
+        <div id="chat-trace" class="wb-agent" role="status" hidden></div>
+        <div class="wb-chat-log" id="chat-log" role="log" aria-label="Conversation" aria-live="polite">
+          <div id="chat-start">
+            <p>Ask about the run you are viewing, or ask for a dimension change. A change is only a preview until you run it. Check answers against the stage pages, because the assistant can be wrong.</p>
+            <button data-prompt="How much does this bracket weigh?">How much does this bracket weigh?</button>
+            <button data-prompt="What does the mesh and solver evidence show?">What does the mesh and solver evidence show?</button>
+            <button data-prompt="What does the verification plan cover?">What does the verification plan cover?</button>
+          </div>
+        </div>
+        <form class="wb-chat-row" id="chat-form">
+          <textarea class="wb-chat-input" id="chat-input" placeholder="For example: raise height to 62 mm" aria-label="Ask about the bracket" rows="2" required maxlength="1500"></textarea>
+          <button class="wb-chat-send" type="submit">Send</button>
+        </form>
+      </section>
+    </div>
+  </div>
+
+  <dialog id="run-dialog" aria-labelledby="run-dialog-title">
+    <form id="run-form" class="inspector-form">
+      <h2 id="run-dialog-title">Run M4–M8</h2>
+      <p>This makes a new run with concepts, screening, risks, a test plan and solver files. It usually takes a few minutes. It does not start CalculiX, and saved runs stay as they are.</p>
+      <div id="run-changes" hidden></div>
+      <label id="project-field">Part<select id="project-select"></select></label>
+      <fieldset>
+        <legend>Reviews</legend>
+        <label class="choice"><input type="radio" name="mode" value="demo" checked><span><strong>Go straight through</strong><small>No stops. You can record reviews afterwards.</small></span></label>
+        <label class="choice"><input type="radio" name="mode" value="gated"><span><strong>Stop after each stage</strong><small>The run waits for an engineer to review M4, M5 and so on.</small></span></label>
+      </fieldset>
+      <p id="run-error" class="field-error" role="alert" hidden></p>
+      <div class="dialog-actions"><button type="button" data-close-dialog>Cancel</button><button class="wb-solve" type="submit">Start run</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="help-dialog" aria-labelledby="help-title">
+    <h2 id="help-title">How to read this workbench</h2>
+    <p>Each run takes one part from M4 concepts through M13 tolerancing and drawings. Use the stage bar to inspect evidence or run the next check without changing workbenches.</p>
+    <dl id="help-stages"></dl>
+    <h3>What the labels mean</h3>
+    <dl>
+      <div><dt><span class="pill good">Meets limit</span></dt><dd>The number is on the right side of its limit. It does not sign off the requirement.</dd></div>
+      <div><dt><span class="pill bad">Misses limit</span></dt><dd>The number breaks its limit.</dd></div>
+      <div><dt><span class="pill warn">Not evaluated</span></dt><dd>No answer exists yet. It never counts as a pass.</dd></div>
+      <div><dt><span class="pill warn">Screening only</span></dt><dd>A rough check to compare shapes. Its stress is not a strength result.</dd></div>
+      <div><dt><span class="pill warn">Exploratory</span></dt><dd>Solved with material or joint data that nobody has approved yet.</dd></div>
+      <div><dt><span class="pill info">Evaluated</span></dt><dd>A result is on record for a requirement. An engineer still has to sign it off.</dd></div>
+      <div><dt><span class="pill">Planned</span></dt><dd>A test or simulation is planned, and nothing is on record yet.</dd></div>
+    </dl>
+    <div class="dialog-actions"><button type="button" data-close-dialog>Close</button></div>
+  </dialog>
+  <script type="module" src="/static/workbench.js"></script>
+</body>
+</html>

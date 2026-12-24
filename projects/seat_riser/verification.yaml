@@ -1,0 +1,119 @@
+# Physical tests of the seat riser. planned is a path to the other planned activities in the requirements file.
+# working_load lists what the detailed working-load model needs before it can count as evidence.
+planned: planned_verification
+tests:
+- dvp_id: DVP-05-LC3
+  load_case_id: LC3
+  name: '{load_cases.LC3.name} (physical/system-level verification)'
+  req_ids: [load_cases.LC3.req_ids]
+  fixture_tags: [floor_mount_hole]
+  load_target_tag: seat_back_R_point
+  acceptance_criterion: Apply {load_cases.LC3.moment_Nm} N·m {load_cases.LC3.direction} at the seat R-point with
+    no failure. Confirm fixture, positions and procedure with the test agency.
+  instrumentation: [Calibrated moment actuator, Load cell, Displacement measurement]
+
+- dvp_id: DVP-09-WELDNUT
+  load_case_id: PHYS_WELDNUT
+  name: Weld-nut push-out and torque-out destructive test
+  req_ids: [SRB-INT-004, SRB-INT-005, SRB-MFG-006]
+  fixture_tags: [track_face_datum_A]
+  load_target_tag: track_mount_hole
+  acceptance_criterion: Nut proof load >= bolt minimum ultimate tensile load or bolt breaks before nut thread strip.
+    All projections fused and push-out/torque-out meet OEM limits, pending OEM specification.
+  sample_size: 5
+  instrumentation: [UTM push-out fixture, Digital torque wrench]
+
+- dvp_id: DVP-10-CMM
+  load_case_id: PHYS_DIM
+  name: First-article dimensional inspection (CMM / 3D scan)
+  req_ids: [SRB-INT-008, SRB-INT-009, SRB-INT-010, SRB-INT-011, SRB-QUA-009]
+  fixture_tags: [track_face_datum_A, locating_hole_B, locating_slot_C]
+  load_target_tag: floor_mount_hole
+  acceptance_criterion: Datum A flatness <= 0.3 mm, weld-nut axis within 1 degree, hole position within diameter
+    0.5 mm, and coplanarity <= 1.0 mm on four mounted feet. Verify locator sizes and drawing tolerances.
+  sample_size: 5
+  instrumentation: [CMM or structured-light 3D scanner]
+
+- dvp_id: DVP-11-UTM-RIG
+  load_case_id: PHYS_STATIC_RIG
+  name: Static working-load, misuse and stiffness rig test
+  req_ids: [load_cases.PER_WORK.req_ids, load_cases.PER_MISUSE.req_ids, load_cases.PER_STIFF.req_ids]
+  fixture_tags: [floor_mount_hole, floor_pad_bottom]
+  load_target_tag: track_mount_hole
+  report_criteria:
+  - id: working_residual
+    requirement_id: SRB-PER-001
+    text: Physical residual set <= {load_cases.PER_WORK.residual_set_max_mm:g} mm after unloading {load_cases.PER_WORK.vertical_N_per_foot:g}
+      N.
+  - id: misuse_residual
+    requirement_id: SRB-PER-004
+    text: Physical residual set <= {load_cases.PER_MISUSE.residual_set_max_mm:g} mm after the specified misuse loads.
+  - id: rig_vertical_stiffness
+    requirement_id: SRB-PER-005
+    text: Physical vertical stiffness >= {load_cases.PER_STIFF.min_vertical_kN_mm:g} kN/mm.
+  - id: rig_fore_aft_stiffness
+    requirement_id: SRB-PER-005
+    text: Physical fore-aft stiffness >= {load_cases.PER_STIFF.min_fore_aft_kN_mm:g} kN/mm.
+  acceptance_criterion: Apply {load_cases.PER_WORK.vertical_N_per_foot:g} N down per foot and verify residual set
+    <= {load_cases.PER_WORK.residual_set_max_mm:g} mm after unloading. Apply {load_cases.PER_MISUSE.cushion_front_down_N:g}
+    N down at cushion front and {load_cases.PER_MISUSE.seat_back_top_rearward_N:g} N rearward at seat-back top with
+    a representative seat setup and verify residual set <= {load_cases.PER_MISUSE.residual_set_max_mm:g} mm. Verify
+    vertical/fore-aft stiffness >= {load_cases.PER_STIFF.min_vertical_kN_mm:g}/{load_cases.PER_STIFF.min_fore_aft_kN_mm:g}
+    kN/mm.
+  sample_size: 3
+  instrumentation: [UTM load cell, LVDT / DIC, Strain gauges at bend hot spots]
+
+- dvp_id: DVP-12-FATIGUE
+  load_case_id: PHYS_FATIGUE
+  name: 100,000-cycle fatigue rig test + NDT crack check
+  req_ids: [load_cases.PER_FATIGUE.req_ids]
+  fixture_tags: [floor_mount_hole, floor_pad_bottom]
+  load_target_tag: track_mount_hole
+  report_criteria:
+  - id: fatigue_crack_inspection
+    requirement_id: SRB-PER-002
+    text: No crack detected after {load_cases.PER_FATIGUE.cycles:,} specified cycles with 0.5 mm inspection sensitivity.
+  - id: fatigue_retained_torque
+    requirement_id: SRB-PER-003
+    text: Retain at least 80% of installation torque after cycling.
+  acceptance_criterion: Apply vertical {load_cases.PER_FATIGUE.vertical_N} N and fore-aft {load_cases.PER_FATIGUE.fore_aft_N}
+    N in phase for {load_cases.PER_FATIGUE.cycles} cycles. No detected crack with NDT capable of detecting a 0.5
+    mm surface crack. Retain >= 80% installation torque.
+  sample_size: 3
+  instrumentation: [Servo-hydraulic actuator, Dye penetrant / MPI, Torque audit]
+
+- from: weld_inspection      # used only when the selected concept has structural welds
+  dvp_id: DVP-20-WELD
+  load_case_id: PHYS_WELD
+  req_ids: [SRB-SAF-002]
+  load_target_tag: track_mount_hole
+  acceptance_criterion: "ASSUMPTION: check every weld by eye and cut sample welds to measure length, size and fusion. The weld size, the ISO 5817 quality level and the sample count are not yet agreed."
+
+- dvp_id: DVP-M18-CORRELATION
+  load_case_id: PHYS_LC4_CORRELATION
+  name: Prototype bracket static strength and CAE correlation
+  req_ids: [SRB-SAF-003, SRB-SAF-007]
+  fixture_tags: [floor_mount_hole, floor_pad_bottom]
+  load_target_tag: track_mount_hole
+  acceptance_criterion: Agree rig load vector, sample count and correlation tolerances with the lab before testing.
+    Record load–displacement, strain and observed failure mode against the matching fixture CAE model.
+  instrumentation: [Calibrated UTM, Displacement measurement, Strain gauges or DIC]
+working_load:
+  rig_test: DVP-11-UTM-RIG
+  rig_criterion: working_residual
+  references:
+    floor_joint:
+      drawing_reference: Installed floor bolt, washer or head, grip and floor stack drawing.
+      preload_reference: Floor bolt clamp force basis from joint calculation or measurement.
+    track_joint:
+      drawing_reference: Track bolt, washer or head, grip, projection weld-nut and engagement drawing.
+      preload_reference: Track bolt clamp force basis from joint calculation or measurement.
+      weld_attachment_reference: Weld projection pattern and approved joint attachment model or calibrated stiffness.
+    fixture:
+      assembly_reference: Test fixture and track/floor surrogate geometry with mounting datums.
+      contact_and_support_reference: Reviewed contact pairs, friction and restraint definitions.
+      measurement_reference: Load and displacement locations, directions and preload-seated measurement datum.
+  sheet:
+    fasteners: Record the floor and track fasteners, weld-nut details and approved installation and clamp procedure.
+    datum: track displacement datum
+    load: vertically downward per foot at the approved track loading point

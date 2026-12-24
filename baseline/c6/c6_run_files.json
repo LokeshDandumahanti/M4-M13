@@ -1,0 +1,36 @@
+{
+ "platform": "Windows",
+ "mesh_report": {
+  "concept_id": "C6_located_L_3p0",
+  "element_type": "C3D10",
+  "node_count": 216317,
+  "element_count": 127221,
+  "min_jacobian": 0.356,
+  "max_aspect_ratio": 3.93,
+  "sop_compliant": true,
+  "sop_deviations": [],
+  "local_refinement_evidence": {
+   "hole_perimeter_min_elements": 38.0,
+   "fillet_min_elements_across_arc": 5.0,
+   "estimated_elements_through_thickness": 2.0
+  },
+  "ai_deviation_explanation": "All mesh quality and node-set checks comply with cae_sop.yaml."
+ },
+ "sha256": {
+  "m4_concepts/load_path.png": "042a78448defdb2824df3289f8937ecb40bc291390f7b151477ee6137884479b",
+  "m6_dfmea/C6_located_L_3p0_dfmea.csv": "e52ef5de7aa852b5a2155909fd0415ba8b25766ba33f464c9c788d4d1d5adf01",
+  "m6_dfmea/C6_located_L_3p0_dfmea.json": "57676ee6c264e2b87b6d7a68f9504b97f83235b9af1f72a97c0136ccfb0be36a",
+  "m6_dfmea/C6_located_L_3p0_dfmea_method.json": "cb991fba6b481e8cfd6f5517907b9f51def28163bb9896bf32e0099b7d7b0fd3",
+  "m7_dvp/rtm_v1.sdoc": "def1f9487b20c6bf64b70c17503735cc0c5de0c0d7a53b1f9be381fb13732ab1",
+  "m8_cae/C6_located_L_3p0_mesh.inp": "d293b567ab6af7e65ce416571a5ca63d205c94717d8054b295e2ae7c9bd04790",
+  "m8_cae/C6_located_L_3p0_sets.inp": "3462dc38ac4d6b0ea6fea64bccdc436ce8b312efcffb51f53bb280726291f489",
+  "m8_cae/C6_located_L_3p0_LC1.inp": "c03feef817e59a48de232abce958fd72e35c589f994299ff0be5ea200f85dc01",
+  "m8_cae/C6_located_L_3p0_LC2.inp": "52b8be9e13072e0cb4fa552c9dd75d829207e73cec9fe37355f437a68431e953",
+  "m8_cae/C6_located_L_3p0_LC4.inp": "147a7cd93ba35228a94c00465df20ccafc22af0e1cc35b69f1b5cdc4bfb0622f",
+  "m8_cae/C6_located_L_3p0_LC7.inp": "5913e66c4097e22d021fcadb00ec878bd17c9114d9515dab4415b98f3170f56e",
+  "m8_cae/C6_located_L_3p0_PER_MODAL.inp": "f4dd1814b2f4044103b58ec405efb9e3274f8ddce9083b4a3943615fcf2bf21e",
+  "m8_cae/C6_located_L_3p0_PER_STIFF_X.inp": "018f1ed9dc7a65c4a2090580c2f293e08aad9d80a4180cda2412380409bba9d3",
+  "m8_cae/C6_located_L_3p0_PER_STIFF_Z.inp": "84c1c29313fb3bde2ca6aef247256ed4c9f3a45cbe6b406a66e8caf6b93596d4",
+  "m8_cae/C6_located_L_3p0_PER_WORK.inp": "d2dabaeb945a8f0188c2bfbd8d43767cd4971caa839ac34537d02684adc9a588"
+ }
+}

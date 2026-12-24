@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>AI drafts · VAIPER</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/workbench.css">
+</head>
+<body class="drafts">
+  <a class="skip-link" href="#draft">Skip to content</a>
+  <header class="wb-header">
+    <h1>VAIPER</h1>
+    <nav class="wb-pages" aria-label="Pages">
+      <a href="/" id="workbench-link">Workbench</a>
+      <a href="/basis">Sources</a>
+      <a href="/drafts" aria-current="page">AI drafts</a>
+    </nav>
+    <div class="wb-run"><span id="counts" role="status">Loading</span>
+      <label for="draft-select" class="sr-only">Choose a draft</label><select id="draft-select"></select>
+      <label class="draft-engineer">Engineer <input id="engineer" maxlength="100" autocomplete="name"></label></div>
+  </header>
+  <div class="wb-notice bad" id="message" role="status" hidden></div>
+  <main id="draft" tabindex="-1" aria-label="Drafted lines"></main>
+  <script type="module" src="/static/drafts.js"></script>
+</body>
+</html>

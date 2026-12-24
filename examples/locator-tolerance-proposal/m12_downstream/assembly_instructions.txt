@@ -1,0 +1,21 @@
+M12 assembly instructions - DRAFT - c7b-locator-tolerance-proposal
+
+1. Verify drawing revision, material lot, hole pattern, coating and part orientation.
+2. Locate and projection-weld the nuts using the reviewed weld schedule; inspect location and attachment.
+3. Place the bracket against the approved floor datums and engage the locator/slot.
+4. Insert the fixed-interface and loaded-interface fasteners loosely; verify fit without forcing.
+5. Tighten in the approved order to the sourced torque values; record tool and torque trace.
+6. Inspect seating, orientation, clearances and coating damage; record the assembly review.
+
+Fastener register:
+{'id': 'track', 'role': 'loaded', 'region_tag': 'track_mount_hole', 'joint': 'weld_nut', 'clamp_face': 'track_face_datum_A', 'clamp_radius_mm': 10.0, 'bears_along': None, 'cases': [], 'feature': {'tag': 'track_mount_hole', 'kind': 'bolt_hole', 'position_mm': [-21.5, 0.0, 53.4], 'axis': [0.0, 0.0, 1.0], 'size_mm': 10.5, 'measures': {'edge_mm': 14.05, 'bend_mm': 11.45, 'tool_mm': 16.1}}, 'fastener': None}
+{'id': 'floor', 'role': 'fixed', 'region_tag': 'floor_mount_hole', 'joint': 'bolt', 'clamp_face': 'floor_pad_bottom', 'clamp_radius_mm': 10.0, 'bears_along': None, 'cases': [], 'feature': {'tag': 'floor_mount_hole', 'kind': 'bolt_hole', 'position_mm': [21.5, 0.0, 1.6], 'axis': [0.0, 0.0, 1.0], 'size_mm': 11.0, 'measures': {'edge_mm': 13.8, 'bend_mm': 11.2, 'tool_mm': 16.1}}, 'fastener': None}
+
+Orientation checks:
+{'status': 'PASS', 'checks': [{'orientation': 'rotated_180', 'status': 'PASS', 'can_fit_nominal_pins': False, 'best_assignment_margin_mm': -44.9, 'feature_assignment': None, 'incomplete_slot_geometry': False}, {'orientation': 'mirror_left_right', 'status': 'PASS', 'can_fit_nominal_pins': False, 'best_assignment_margin_mm': -3.9, 'feature_assignment': None, 'incomplete_slot_geometry': False}], 'pin_diameter_mm': 7.8, 'reference': 'PROPOSED synthetic 7.8 mm nominal mating pins; customer interface and pin tolerance unvalidated', 'anchor_mm': [21.5, 0.0, 1.6], 'note': 'Rigid pattern tests about the floor-bolt anchor in the saved CAD frame: 180 degrees about Z and reflection across its XZ plane. Hole/slot assignment may swap. Full body/mating-part collision and production pin tolerances require separate review.'}
+
+OPEN: track: fastener catalogue, socket radius/reach and torque are required.
+OPEN: floor: fastener catalogue, socket radius/reach and torque are required.
+OPEN: Supply aligned mating STEP geometry for installed tool clearance.
+OPEN: Assembly-line constraints and interface approval reference are missing.
+OPEN: Reversed fit and left/right interchange require an installed-assembly mistake-proofing review.

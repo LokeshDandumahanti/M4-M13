@@ -1,0 +1,289 @@
+{
+  "concept_id": "C7b_sloped_L_3p2_m10_01",
+  "units": "mm",
+  "features": [
+    {
+      "tag": "floor_mount_hole",
+      "kind": "bolt_hole",
+      "position_mm": [
+        19.52,
+        0.0,
+        1.4445
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "size_mm": 11.0,
+      "measures": {
+        "edge_mm": 13.8,
+        "bend_mm": 9.375499999999999,
+        "tool_mm": 16.411
+      }
+    },
+    {
+      "tag": "track_mount_hole",
+      "kind": "bolt_hole",
+      "position_mm": [
+        -19.52,
+        0.0,
+        53.5555
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "size_mm": 10.5,
+      "measures": {
+        "edge_mm": 14.05,
+        "bend_mm": 9.625499999999999,
+        "tool_mm": 16.411
+      }
+    },
+    {
+      "tag": "floor_bend",
+      "kind": "bend",
+      "position_mm": [
+        0.0,
+        0.0,
+        1.4445
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "size_mm": 3.2,
+      "measures": {}
+    },
+    {
+      "tag": "top_bend",
+      "kind": "bend",
+      "position_mm": [
+        0.0,
+        0.0,
+        53.5555
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "size_mm": 3.2,
+      "measures": {}
+    },
+    {
+      "tag": "floor_flange",
+      "kind": "flange",
+      "position_mm": [
+        29.27775,
+        0.0,
+        1.4445
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "size_mm": 55.3555,
+      "measures": {}
+    },
+    {
+      "tag": "top_flange",
+      "kind": "flange",
+      "position_mm": [
+        -21.27775,
+        0.0,
+        53.5555
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "size_mm": 39.3555,
+      "measures": {}
+    },
+    {
+      "tag": "locating_hole_B",
+      "kind": "locating_hole",
+      "position_mm": [
+        42.0,
+        -8.7,
+        1.4445
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "size_mm": 8.0,
+      "measures": {
+        "edge_mm": 6.600000000000001,
+        "bend_mm": 33.3555
+      }
+    },
+    {
+      "tag": "locating_slot_C",
+      "kind": "slot",
+      "position_mm": [
+        42.0,
+        8.7,
+        1.4445
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "size_mm": 8.0,
+      "measures": {
+        "edge_mm": 6.600000000000001,
+        "bend_mm": 32.3555
+      }
+    }
+  ],
+  "rules": [
+    {
+      "rule": "bend_radius",
+      "label": "Inside bend radius",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_bend",
+      "value_mm": 3.2,
+      "limit_mm": 2.889,
+      "checked": [
+        "floor_bend",
+        "top_bend"
+      ],
+      "not_checked": {},
+      "message": null
+    },
+    {
+      "rule": "hole_diameter",
+      "label": "Minimum hole diameter",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "locating_hole_B",
+      "value_mm": 8.0,
+      "limit_mm": 2.889,
+      "checked": [
+        "floor_mount_hole",
+        "track_mount_hole",
+        "locating_hole_B",
+        "locating_slot_C"
+      ],
+      "not_checked": {},
+      "message": null
+    },
+    {
+      "rule": "flange_flat",
+      "label": "Minimum flange flat length",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "top_flange",
+      "value_mm": 39.3555,
+      "limit_mm": 11.556,
+      "checked": [
+        "floor_flange",
+        "top_flange"
+      ],
+      "not_checked": {},
+      "message": null
+    },
+    {
+      "rule": "hole_to_edge",
+      "label": "Hole-to-edge distance",
+      "status": "PASS",
+      "requirement": "SRB-MFG-003",
+      "feature": "locating_hole_B",
+      "value_mm": 6.6,
+      "limit_mm": 5.778,
+      "checked": [
+        "floor_mount_hole",
+        "track_mount_hole",
+        "locating_hole_B",
+        "locating_slot_C"
+      ],
+      "not_checked": {},
+      "message": null
+    },
+    {
+      "rule": "hole_to_bend",
+      "label": "Hole-to-bend distance",
+      "status": "FAIL",
+      "requirement": "SRB-MFG-003",
+      "feature": "floor_mount_hole",
+      "value_mm": 9.3755,
+      "limit_mm": 10.4225,
+      "checked": [
+        "floor_mount_hole",
+        "track_mount_hole",
+        "locating_hole_B",
+        "locating_slot_C"
+      ],
+      "not_checked": {},
+      "message": "SRB-MFG-003: Hole-to-bend 9.38 mm < 2.5*t+R (10.42 mm)"
+    },
+    {
+      "rule": "weld_length",
+      "label": "Weld length",
+      "status": "NOT_APPLICABLE",
+      "requirement": "SRB-MFG-003",
+      "feature": null,
+      "value_mm": null,
+      "limit_mm": null,
+      "checked": [],
+      "not_checked": {},
+      "message": null
+    },
+    {
+      "rule": "tool_access",
+      "label": "Tool access clearance",
+      "status": "PASS",
+      "requirement": "KOZ-07 / SRB-ASM-003",
+      "feature": "floor_mount_hole",
+      "value_mm": 16.411,
+      "limit_mm": 16.0,
+      "checked": [
+        "floor_mount_hole",
+        "track_mount_hole"
+      ],
+      "not_checked": {},
+      "message": null
+    },
+    {
+      "rule": "weld_nut_to_edge",
+      "label": "Weld nut to edge distance",
+      "status": "PASS",
+      "requirement": "SRB-MFG-006",
+      "feature": "track_mount_hole",
+      "value_mm": 9.485,
+      "limit_mm": 3.0,
+      "checked": [
+        "track_mount_hole"
+      ],
+      "not_checked": {
+        "floor_mount_hole": "Nothing to measure to on this panel."
+      },
+      "message": null
+    }
+  ],
+  "rules_not_used": [
+    "relief_width",
+    "relief_depth",
+    "pressed_depth",
+    "pressed_to_edge",
+    "pressed_to_bend",
+    "pressed_to_hole",
+    "pressed_spacing",
+    "bend_rib_reach",
+    "bend_rib_to_hole",
+    "bend_rib_to_edge",
+    "bend_rib_spacing",
+    "bolt_edge_distance",
+    "bolt_spacing"
+  ]
+}

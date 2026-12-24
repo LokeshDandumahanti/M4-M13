@@ -1,0 +1,11 @@
+[
+ {
+  "date": "2026-12-22",
+  "decided_by": "upstream",
+  "reason": "Suggested priorities follow the published AIAG and VDA table instead of the demonstration formula, so the note in the DFMEA method file changed. No rating or result changed.",
+  "file": "c6_run_files.json",
+  "values": {
+   "/sha256/m6_dfmea~1C6_located_L_3p0_dfmea_method.json": "dfc3e6cddfa3b55950830ef5aaa187b3252369e07751d42907f2958830061025"
+  }
+ }
+]

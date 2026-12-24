@@ -1,0 +1,471 @@
+{
+  "scores": [
+    {
+      "concept_id": "C6_located_L_3p0",
+      "mass_g": 281.23,
+      "dfm_pass": true,
+      "dfm_violations": [],
+      "coarse_max_von_mises_MPa": 23.199929768759336,
+      "coarse_first_mode_Hz": 23.767573614858996,
+      "coarse_vertical_stiffness_kN_mm": 10.06548171173336,
+      "coarse_fore_aft_stiffness_kN_mm": 5.052180557104193,
+      "coarse_analysis_method": "coarse_c3d10_fea_7960elems",
+      "coarse_stress_statistic": "99.5th percentile von Mises",
+      "weighted_score": 72.66,
+      "gate_status": "ELIGIBLE",
+      "gate_checks": [
+        {
+          "name": "DFM",
+          "status": "PASS",
+          "value": null,
+          "operator": null,
+          "limit": null,
+          "unit": "",
+          "margin": null
+        },
+        {
+          "name": "CAD mass",
+          "status": "PASS",
+          "value": 281.23,
+          "operator": "<=",
+          "limit": 300.0,
+          "unit": "g",
+          "margin": 18.769999999999982
+        },
+        {
+          "name": "Working stress",
+          "status": "PASS",
+          "value": 23.199929768759336,
+          "operator": "<",
+          "limit": 355.0,
+          "unit": "MPa",
+          "margin": 331.8000702312407
+        },
+        {
+          "name": "Vertical stiffness",
+          "status": "PASS",
+          "value": 10.06548171173336,
+          "operator": ">=",
+          "limit": 5.0,
+          "unit": "kN/mm",
+          "margin": 5.06548171173336
+        },
+        {
+          "name": "Fore-aft stiffness",
+          "status": "PASS",
+          "value": 5.052180557104193,
+          "operator": ">=",
+          "limit": 2.0,
+          "unit": "kN/mm",
+          "margin": 3.052180557104193
+        },
+        {
+          "name": "Single-foot first mode",
+          "status": "PASS",
+          "value": 23.767573614858996,
+          "operator": ">=",
+          "limit": 20.0,
+          "unit": "Hz",
+          "margin": 3.7675736148589962
+        }
+      ],
+      "gate_notes": [],
+      "mesh_sensitivity": null,
+      "ai_rationale": "DFM: pass; CAD mass: pass; Working stress: pass; Vertical stiffness: pass; Fore-aft stiffness: pass; Single-foot first mode: pass"
+    },
+    {
+      "concept_id": "C1_hat_rib_2p5",
+      "mass_g": 240.42,
+      "dfm_pass": true,
+      "dfm_violations": [],
+      "coarse_max_von_mises_MPa": 110.3453715160243,
+      "coarse_first_mode_Hz": 5.031474244747829,
+      "coarse_vertical_stiffness_kN_mm": 0.41432280586924725,
+      "coarse_fore_aft_stiffness_kN_mm": 0.36048565312093545,
+      "coarse_analysis_method": "coarse_c3d10_fea_9164elems",
+      "coarse_stress_statistic": "99.5th percentile von Mises",
+      "weighted_score": 50.98,
+      "gate_status": "FLAGGED",
+      "gate_checks": [
+        {
+          "name": "DFM",
+          "status": "PASS",
+          "value": null,
+          "operator": null,
+          "limit": null,
+          "unit": "",
+          "margin": null
+        },
+        {
+          "name": "CAD mass",
+          "status": "PASS",
+          "value": 240.42,
+          "operator": "<=",
+          "limit": 300.0,
+          "unit": "g",
+          "margin": 59.58000000000001
+        },
+        {
+          "name": "Working stress",
+          "status": "PASS",
+          "value": 110.3453715160243,
+          "operator": "<",
+          "limit": 355.0,
+          "unit": "MPa",
+          "margin": 244.6546284839757
+        },
+        {
+          "name": "Vertical stiffness",
+          "status": "FAIL",
+          "value": 0.41432280586924725,
+          "operator": ">=",
+          "limit": 5.0,
+          "unit": "kN/mm",
+          "margin": -4.585677194130753
+        },
+        {
+          "name": "Fore-aft stiffness",
+          "status": "FAIL",
+          "value": 0.36048565312093545,
+          "operator": ">=",
+          "limit": 2.0,
+          "unit": "kN/mm",
+          "margin": -1.6395143468790645
+        },
+        {
+          "name": "Single-foot first mode",
+          "status": "FAIL",
+          "value": 5.031474244747829,
+          "operator": ">=",
+          "limit": 20.0,
+          "unit": "Hz",
+          "margin": -14.96852575525217
+        }
+      ],
+      "gate_notes": [],
+      "mesh_sensitivity": null,
+      "ai_rationale": "DFM: pass; CAD mass: pass; Working stress: pass; Vertical stiffness: fail; Fore-aft stiffness: fail; Single-foot first mode: fail"
+    },
+    {
+      "concept_id": "C2_hat_heavy_3p0",
+      "mass_g": 294.19,
+      "dfm_pass": false,
+      "dfm_violations": [
+        "SRB-MFG-003: Hole-to-bend 9.75 mm < 2.5*t+R (11.00 mm)"
+      ],
+      "coarse_max_von_mises_MPa": null,
+      "coarse_first_mode_Hz": null,
+      "coarse_vertical_stiffness_kN_mm": null,
+      "coarse_fore_aft_stiffness_kN_mm": null,
+      "coarse_analysis_method": "skipped_preliminary_gate",
+      "coarse_stress_statistic": "99.5th percentile von Mises",
+      "weighted_score": null,
+      "gate_status": "FLAGGED",
+      "gate_checks": [
+        {
+          "name": "DFM",
+          "status": "FAIL",
+          "value": null,
+          "operator": null,
+          "limit": null,
+          "unit": "",
+          "margin": null
+        },
+        {
+          "name": "CAD mass",
+          "status": "PASS",
+          "value": 294.19,
+          "operator": "<=",
+          "limit": 300.0,
+          "unit": "g",
+          "margin": 5.810000000000002
+        },
+        {
+          "name": "Working stress",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": "<",
+          "limit": 355.0,
+          "unit": "MPa",
+          "margin": null
+        },
+        {
+          "name": "Vertical stiffness",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": ">=",
+          "limit": 5.0,
+          "unit": "kN/mm",
+          "margin": null
+        },
+        {
+          "name": "Fore-aft stiffness",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": ">=",
+          "limit": 2.0,
+          "unit": "kN/mm",
+          "margin": null
+        },
+        {
+          "name": "Single-foot first mode",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": ">=",
+          "limit": 20.0,
+          "unit": "Hz",
+          "margin": null
+        }
+      ],
+      "gate_notes": [
+        "SRB-MFG-003: Hole-to-bend 9.75 mm < 2.5*t+R (11.00 mm)",
+        "Structural screening skipped because a preliminary gate did not clear."
+      ],
+      "mesh_sensitivity": null,
+      "ai_rationale": "DFM: fail; CAD mass: pass; Working stress: not evaluated; Vertical stiffness: not evaluated; Fore-aft stiffness: not evaluated; Single-foot first mode: not evaluated"
+    },
+    {
+      "concept_id": "C3_flanged_L_2p5",
+      "mass_g": 141.85,
+      "dfm_pass": false,
+      "dfm_violations": [
+        "SRB-INT-008: Concept has no modeled B/C locating features."
+      ],
+      "coarse_max_von_mises_MPa": null,
+      "coarse_first_mode_Hz": null,
+      "coarse_vertical_stiffness_kN_mm": null,
+      "coarse_fore_aft_stiffness_kN_mm": null,
+      "coarse_analysis_method": "skipped_preliminary_gate",
+      "coarse_stress_statistic": "99.5th percentile von Mises",
+      "weighted_score": null,
+      "gate_status": "FLAGGED",
+      "gate_checks": [
+        {
+          "name": "DFM",
+          "status": "FAIL",
+          "value": null,
+          "operator": null,
+          "limit": null,
+          "unit": "",
+          "margin": null
+        },
+        {
+          "name": "CAD mass",
+          "status": "PASS",
+          "value": 141.85,
+          "operator": "<=",
+          "limit": 300.0,
+          "unit": "g",
+          "margin": 158.15
+        },
+        {
+          "name": "Working stress",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": "<",
+          "limit": 355.0,
+          "unit": "MPa",
+          "margin": null
+        },
+        {
+          "name": "Vertical stiffness",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": ">=",
+          "limit": 5.0,
+          "unit": "kN/mm",
+          "margin": null
+        },
+        {
+          "name": "Fore-aft stiffness",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": ">=",
+          "limit": 2.0,
+          "unit": "kN/mm",
+          "margin": null
+        },
+        {
+          "name": "Single-foot first mode",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": ">=",
+          "limit": 20.0,
+          "unit": "Hz",
+          "margin": null
+        }
+      ],
+      "gate_notes": [
+        "SRB-INT-008: Concept has no modeled B/C locating features.",
+        "Structural screening skipped because a preliminary gate did not clear."
+      ],
+      "mesh_sensitivity": null,
+      "ai_rationale": "DFM: fail; CAD mass: pass; Working stress: not evaluated; Vertical stiffness: not evaluated; Fore-aft stiffness: not evaluated; Single-foot first mode: not evaluated"
+    },
+    {
+      "concept_id": "C4_u_channel_2p6",
+      "mass_g": 286.77,
+      "dfm_pass": false,
+      "dfm_violations": [
+        "SRB-MFG-003: Hole-to-bend 8.40 mm < 2.5*t+R (9.50 mm)"
+      ],
+      "coarse_max_von_mises_MPa": null,
+      "coarse_first_mode_Hz": null,
+      "coarse_vertical_stiffness_kN_mm": null,
+      "coarse_fore_aft_stiffness_kN_mm": null,
+      "coarse_analysis_method": "skipped_preliminary_gate",
+      "coarse_stress_statistic": "99.5th percentile von Mises",
+      "weighted_score": null,
+      "gate_status": "FLAGGED",
+      "gate_checks": [
+        {
+          "name": "DFM",
+          "status": "FAIL",
+          "value": null,
+          "operator": null,
+          "limit": null,
+          "unit": "",
+          "margin": null
+        },
+        {
+          "name": "CAD mass",
+          "status": "PASS",
+          "value": 286.77,
+          "operator": "<=",
+          "limit": 300.0,
+          "unit": "g",
+          "margin": 13.230000000000018
+        },
+        {
+          "name": "Working stress",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": "<",
+          "limit": 355.0,
+          "unit": "MPa",
+          "margin": null
+        },
+        {
+          "name": "Vertical stiffness",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": ">=",
+          "limit": 5.0,
+          "unit": "kN/mm",
+          "margin": null
+        },
+        {
+          "name": "Fore-aft stiffness",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": ">=",
+          "limit": 2.0,
+          "unit": "kN/mm",
+          "margin": null
+        },
+        {
+          "name": "Single-foot first mode",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": ">=",
+          "limit": 20.0,
+          "unit": "Hz",
+          "margin": null
+        }
+      ],
+      "gate_notes": [
+        "SRB-MFG-003: Hole-to-bend 8.40 mm < 2.5*t+R (9.50 mm)",
+        "Structural screening skipped because a preliminary gate did not clear."
+      ],
+      "mesh_sensitivity": null,
+      "ai_rationale": "DFM: fail; CAD mass: pass; Working stress: not evaluated; Vertical stiffness: not evaluated; Fore-aft stiffness: not evaluated; Single-foot first mode: not evaluated"
+    },
+    {
+      "concept_id": "C5_gusseted_L_2p8",
+      "mass_g": 263.61,
+      "dfm_pass": false,
+      "dfm_violations": [
+        "SRB-INT-008: Concept has no modeled B/C locating features."
+      ],
+      "coarse_max_von_mises_MPa": null,
+      "coarse_first_mode_Hz": null,
+      "coarse_vertical_stiffness_kN_mm": null,
+      "coarse_fore_aft_stiffness_kN_mm": null,
+      "coarse_analysis_method": "skipped_preliminary_gate",
+      "coarse_stress_statistic": "99.5th percentile von Mises",
+      "weighted_score": null,
+      "gate_status": "FLAGGED",
+      "gate_checks": [
+        {
+          "name": "DFM",
+          "status": "FAIL",
+          "value": null,
+          "operator": null,
+          "limit": null,
+          "unit": "",
+          "margin": null
+        },
+        {
+          "name": "CAD mass",
+          "status": "PASS",
+          "value": 263.61,
+          "operator": "<=",
+          "limit": 300.0,
+          "unit": "g",
+          "margin": 36.389999999999986
+        },
+        {
+          "name": "Working stress",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": "<",
+          "limit": 355.0,
+          "unit": "MPa",
+          "margin": null
+        },
+        {
+          "name": "Vertical stiffness",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": ">=",
+          "limit": 5.0,
+          "unit": "kN/mm",
+          "margin": null
+        },
+        {
+          "name": "Fore-aft stiffness",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": ">=",
+          "limit": 2.0,
+          "unit": "kN/mm",
+          "margin": null
+        },
+        {
+          "name": "Single-foot first mode",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": ">=",
+          "limit": 20.0,
+          "unit": "Hz",
+          "margin": null
+        }
+      ],
+      "gate_notes": [
+        "SRB-INT-008: Concept has no modeled B/C locating features.",
+        "Structural screening skipped because a preliminary gate did not clear."
+      ],
+      "mesh_sensitivity": null,
+      "ai_rationale": "DFM: fail; CAD mass: pass; Working stress: not evaluated; Vertical stiffness: not evaluated; Fore-aft stiffness: not evaluated; Single-foot first mode: not evaluated"
+    }
+  ],
+  "recommended_concept_id": "C6_located_L_3p0",
+  "selected_concept_id": "C6_located_L_3p0",
+  "selection_rationale": "Recommended C6_located_L_3p0 because it cleared the configured screening gates and had the highest weighted score among eligible concepts.",
+  "methodology_notes": [
+    "Screening weights are loaded from inputs\\srb_req_001.json.",
+    "Mandatory screening checks determine eligibility before weighted ranking. A missing analysis has no score.",
+    "Stress is a working-load estimate (PER_WORK). Stiffness and first mode are single-foot screens.",
+    "The comparison mesh reports sensitivity of near-limit structural checks. Baseline results determine the ranking."
+  ]
+}

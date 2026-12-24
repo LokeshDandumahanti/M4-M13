@@ -1,0 +1,261 @@
+{
+  "$defs": {
+    "M9CaseReport": {
+      "description": "Assessment of one planned CAE case, keeping its four statuses separate.",
+      "properties": {
+        "acceptance_outcome": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "INCOMPLETE",
+            "NOT_EVALUATED",
+            "NOT_CONFIGURED"
+          ],
+          "title": "Acceptance Outcome",
+          "type": "string"
+        },
+        "analysis_type": {
+          "title": "Analysis Type",
+          "type": "string"
+        },
+        "criteria": {
+          "items": {
+            "$ref": "#/$defs/M9CriterionResult"
+          },
+          "title": "Criteria",
+          "type": "array"
+        },
+        "dvp_id": {
+          "title": "Dvp Id",
+          "type": "string"
+        },
+        "engineering_validity": {
+          "default": "NOT_ASSESSED",
+          "title": "Engineering Validity",
+          "type": "string"
+        },
+        "evidence_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Evidence Id"
+        },
+        "load_case_id": {
+          "title": "Load Case Id",
+          "type": "string"
+        },
+        "model_currency": {
+          "enum": [
+            "CURRENT",
+            "STALE_MODEL",
+            "STALE_PLAN",
+            "NO_EVIDENCE"
+          ],
+          "title": "Model Currency",
+          "type": "string"
+        },
+        "notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        },
+        "numeric_results": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": "Numeric Results",
+          "type": "object"
+        },
+        "numeric_units": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Numeric Units",
+          "type": "object"
+        },
+        "req_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Req Ids",
+          "type": "array"
+        },
+        "screening_only": {
+          "title": "Screening Only",
+          "type": "boolean"
+        },
+        "solver_status": {
+          "enum": [
+            "COMPLETED",
+            "NOT_RUN",
+            "BLOCKED",
+            "FAILED",
+            "TIMED_OUT",
+            "CANCELLED"
+          ],
+          "title": "Solver Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dvp_id",
+        "load_case_id",
+        "analysis_type",
+        "req_ids",
+        "screening_only",
+        "solver_status",
+        "model_currency",
+        "acceptance_outcome"
+      ],
+      "title": "M9CaseReport",
+      "type": "object"
+    },
+    "M9CriterionResult": {
+      "description": "Outcome of one acceptance check for one CAE case.",
+      "properties": {
+        "limit": {
+          "title": "Limit",
+          "type": "number"
+        },
+        "metric": {
+          "title": "Metric",
+          "type": "string"
+        },
+        "operator": {
+          "title": "Operator",
+          "type": "string"
+        },
+        "reason": {
+          "default": "",
+          "title": "Reason",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "NOT_AVAILABLE",
+            "NOT_EVALUATED"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        }
+      },
+      "required": [
+        "metric",
+        "operator",
+        "limit",
+        "unit",
+        "status"
+      ],
+      "title": "M9CriterionResult",
+      "type": "object"
+    }
+  },
+  "$id": "vaiper.m9_case_report/1.0.0",
+  "description": "M9 output contract: criterion-level status for every planned CAE case.",
+  "properties": {
+    "cases": {
+      "items": {
+        "$ref": "#/$defs/M9CaseReport"
+      },
+      "title": "Cases",
+      "type": "array"
+    },
+    "concept_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Concept Id"
+    },
+    "created_at": {
+      "format": "date-time",
+      "title": "Created At",
+      "type": "string"
+    },
+    "deck_manifest_sha256": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Deck Manifest Sha256"
+    },
+    "plan_sha256": {
+      "title": "Plan Sha256",
+      "type": "string"
+    },
+    "run_id": {
+      "title": "Run Id",
+      "type": "string"
+    },
+    "schema_name": {
+      "const": "vaiper.m9_case_report",
+      "default": "vaiper.m9_case_report",
+      "title": "Schema Name",
+      "type": "string"
+    },
+    "schema_version": {
+      "default": "1.0.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "summary": {
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "title": "Summary",
+      "type": "object"
+    }
+  },
+  "required": [
+    "run_id",
+    "concept_id",
+    "created_at",
+    "plan_sha256",
+    "summary",
+    "cases"
+  ],
+  "title": "vaiper.m9_case_report 1.0.0",
+  "type": "object"
+}

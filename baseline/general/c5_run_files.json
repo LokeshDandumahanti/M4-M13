@@ -1,0 +1,36 @@
+{
+ "platform": "Windows",
+ "mesh_report": {
+  "concept_id": "C5_gusseted_L_2p8",
+  "element_type": "C3D10",
+  "node_count": 228272,
+  "element_count": 133772,
+  "min_jacobian": 0.2892,
+  "max_aspect_ratio": 4.7,
+  "sop_compliant": true,
+  "sop_deviations": [],
+  "local_refinement_evidence": {
+   "hole_perimeter_min_elements": 53.0,
+   "fillet_min_elements_across_arc": 4.0,
+   "estimated_elements_through_thickness": 2.0
+  },
+  "ai_deviation_explanation": "All mesh quality and node-set checks comply with cae_sop.yaml."
+ },
+ "sha256": {
+  "m4_concepts/load_path.png": "042a78448defdb2824df3289f8937ecb40bc291390f7b151477ee6137884479b",
+  "m6_dfmea/C5_gusseted_L_2p8_dfmea.csv": "8b2bc2298cbfbd081854176653bd5662252eeb27b5674489c6fa2d50b21d5de2",
+  "m6_dfmea/C5_gusseted_L_2p8_dfmea.json": "79b65236f92b8ca6507acc17f38ef197110cc629d6ea9a9854a2c6bd05ac7fe8",
+  "m6_dfmea/C5_gusseted_L_2p8_dfmea_method.json": "cb991fba6b481e8cfd6f5517907b9f51def28163bb9896bf32e0099b7d7b0fd3",
+  "m7_dvp/rtm_v1.sdoc": "def1f9487b20c6bf64b70c17503735cc0c5de0c0d7a53b1f9be381fb13732ab1",
+  "m8_cae/C5_gusseted_L_2p8_mesh.inp": "08544505e1d34212948270a1f3f94cb2f92abab9c69a0c94e9e24869e5086f64",
+  "m8_cae/C5_gusseted_L_2p8_sets.inp": "2358afe3a23770469411067f70eaf0afc468ade6589a33e7bf1b2e7884759ecd",
+  "m8_cae/C5_gusseted_L_2p8_LC1.inp": "c13745a57948cc88a09de5211b9dd13bb8b44b9ba379b626da91f72d2c4e33db",
+  "m8_cae/C5_gusseted_L_2p8_LC2.inp": "edf57b16a168ce919c1852ac654e2009a3f91cdfb8c75e054e0ecd7077a63134",
+  "m8_cae/C5_gusseted_L_2p8_LC4.inp": "e3b790e8789626dd2b39617fb7a49f00d5d371c3175fda20a0702251f57c662f",
+  "m8_cae/C5_gusseted_L_2p8_LC7.inp": "5b2aac3e602aaa3b88991d450e02be3850487e0255d2bb060e47791c33ea8369",
+  "m8_cae/C5_gusseted_L_2p8_PER_MODAL.inp": "fbdbc068bafa9f53dca76be3f70d94bab305d022b06924876775f1951e5e3229",
+  "m8_cae/C5_gusseted_L_2p8_PER_STIFF_X.inp": "62b119000f714c9c577b481089b93fde70fa7f05ba0dd61f5b579ec3e3126e0e",
+  "m8_cae/C5_gusseted_L_2p8_PER_STIFF_Z.inp": "095c50eee339fd0fd9622fb242680737edf45fd332b930674ba154bcde702169",
+  "m8_cae/C5_gusseted_L_2p8_PER_WORK.inp": "01438622b0b9236f5e5ab91f7a955d3a67719172ddff919c4f6cd5b1b780d971"
+ }
+}

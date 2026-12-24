@@ -1,0 +1,30 @@
+# M10 design study for the seat riser. base_concept is the default; the workbench passes the concept of the run.
+# Variables are those the pipeline modules document names for M10: thickness, flange heights, rib depth and hole
+# positions. C7b has no rib, so rib depth is not a variable here.
+project: seat_riser
+base_concept: C7b_sloped_L_3p2
+objective: lowest_mass            # the cost objective waits for the M3 cost model
+points: 40
+seed: 7
+variables:
+  # Sheet range of the pack (2.0 to 3.2 mm). The study covers 2.1 mm so that the thinnest sheet of any candidate
+  # down to 2.45 mm nominal stays inside the data the surrogate was trained on.
+  thickness_mm: {low: 2.1, high: 3.2}
+  side_flange_height_mm: {low: 35.0, high: 50.0}
+  side_flange_end_height_mm: {low: 8.0, high: 20.0}
+  bolt_from_web_mm: {low: 19.5, high: 24.0}
+# Requirement each M5 gate stands for. The limits come from these load cases and the mass rule in the project file.
+requirements:
+  CAD mass: [SRB-CST-001]
+  Working stress: [SRB-PER-001]
+  Vertical stiffness: [SRB-PER-005]
+  Fore-aft stiffness: [SRB-PER-005]
+  Single-foot first mode: [SRB-PER-006]
+  DFM: [SRB-MFG-003]
+robustness:
+  # ASSUMPTION, as in HANDOFF section 16: IS 1852:1985 clause 8.2.2, coil width unknown, so 0.35 mm either way.
+  thickness_tolerance_mm: 0.35
+  # No yield scatter is supplied, so stress is checked against the specified minimum yield, the worst case.
+  # With mill-certificate or coupon data, give it as {mean: <MPa>, sd: <MPa>} and the report adds a pass probability.
+  yield_MPa: null
+  samples: 4000

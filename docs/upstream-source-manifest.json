@@ -1,0 +1,108 @@
+{
+  "repository": "source-reference-omitted",
+  "branch": "m10-m13",
+  "commit": "4aa683a59baa1ef6e5ec4018007e17da556cc9b3",
+  "credit": "A upstream and upstream contributors; imported for local integration and testing. Subsequent local modifications are tracked in the working tree.",
+  "files": [
+    {
+      "path": "modules/m10_optimisation/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "modules/m10_optimisation/__main__.py",
+      "sha256": "76d01b776c879da506bcee71c66353fa260eba1fc92992f390974014d76909f4"
+    },
+    {
+      "path": "modules/m10_optimisation/study.py",
+      "sha256": "b93f9f1f94075e3da78357a957f909923e09b3f6a42836569e4e24b8cbc5d6c2"
+    },
+    {
+      "path": "modules/m11_dfm/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "modules/m11_dfm/__main__.py",
+      "sha256": "7c9d787d41d5e2186275740ed6eb16a0dbebf4d519007d79af437e36395fd0ff"
+    },
+    {
+      "path": "modules/m11_dfm/check.py",
+      "sha256": "7f644b7922ad8c593a23d6b0c2ca4bb6eb3686bc85ecd7c85f2aa66b737a23a8"
+    },
+    {
+      "path": "modules/m12_dfa/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "modules/m12_dfa/__main__.py",
+      "sha256": "74a0307ffbea4b61b47e41853ae861e9c7396b66f07e60f9bd1f58873b7f53ae"
+    },
+    {
+      "path": "modules/m12_dfa/check.py",
+      "sha256": "49b6d1507b260768f5007d519e03ca4ae627eb3297f124303ba289773d1b2b3c"
+    },
+    {
+      "path": "modules/m13_tolerancing/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "modules/m13_tolerancing/__main__.py",
+      "sha256": "4e4619f965bf72bc9bb90f9f19dd04b5ae278e24a7491f2294b1ee0b66f586d6"
+    },
+    {
+      "path": "modules/m13_tolerancing/stack.py",
+      "sha256": "2a8bfd1c8d60b94038145b4605b6659d54cdffe98336a735a6a78b139f57e23a"
+    },
+    {
+      "path": "modules/ai_layer.py",
+      "sha256": "cbf7a0da1c805c2643c0abaae096abd6097e98ef32e22af2ea3ab76a00fff247"
+    },
+    {
+      "path": "modules/ai_summary.py",
+      "sha256": "040f84242d0ac40a728f0c5147dd582d074e8fb3b296f77c1d2d630e47547390"
+    },
+    {
+      "path": "modules/m9_results/assess.py",
+      "sha256": "fca0b86b0994b3e5789c4f62ee50a89d50833b7b7a181e6d3120e84c3aec2a5c"
+    },
+    {
+      "path": "studies/seat_riser_assembly.yaml",
+      "sha256": "a1bd2699d730cc49d236e24dea33b88f12d2a8d0d39655406343d479c0818444"
+    },
+    {
+      "path": "studies/seat_riser_dfm.yaml",
+      "sha256": "3d74ffbbcb117c7e908517b5368ab3a333e20030adf5397613afde117b2472e1"
+    },
+    {
+      "path": "studies/seat_riser_m10.yaml",
+      "sha256": "7da3159c3ebdf563e03e0b317fe02a9d3252b1cb3fc8a1ac3172eea96a3bdab9"
+    },
+    {
+      "path": "studies/seat_riser_tolerancing.yaml",
+      "sha256": "d9cef636f404abf1df4f14d852d39561a59f0e28ae72a6f632bad33c14ec1f2f"
+    },
+    {
+      "path": "scripts/requirement_status.py",
+      "sha256": "1167f593e3b64cde67029c47401d9d7641b4040caff295e62502d4a0436aae9c"
+    },
+    {
+      "path": "workbench/downstream_view.py",
+      "sha256": "84524f7d8121d081c96e430bb3fb0e795cb9f984a0aecdce705914a5f5367b22"
+    },
+    {
+      "path": "workbench/static/verify.html",
+      "sha256": "2e6a6cec088ab7791eab8415856775c1723822a10b2b76a93b5c3df40751efd7"
+    },
+    {
+      "path": "workbench/static/verify.js",
+      "sha256": "1768780d59b788ad16fdcefb5031edfb2e9cbd79be328cc08bcd69e96eedc2f9"
+    },
+    {
+      "path": "tests/test_m10_m13.py",
+      "sha256": "dfe6afe1ce802af6bc499f92f8f2896b88912db73e1697b3317ad582f751b8a3"
+    },
+    {
+      "path": "tests/test_ai_layer.py",
+      "sha256": "55d7f028902b8ba5ab3d1d93306ddeb7df4176f711f328edf02d90a47da8ad88"
+    }
+  ]
+}

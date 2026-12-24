@@ -1,0 +1,5 @@
+# Solver-deck conventions shared by the family. Mesh sizes and limits stay in each project's CAE SOP.
+coupling: rigid_body           # hole wall and clamp ring follow one reference and one rotation node
+first_reference_node: 900001   # mesh node IDs must stay below this
+mass_element: 990001           # mesh element IDs must stay below this
+modes: 10

@@ -1,0 +1,5 @@
+# Twelve requirements that are clear cases, for the model trial. None is used by an existing failure mode.
+# part_risk: the part can physically fail to do it. paperwork: only documents, reviews or management are asked for.
+# Written and committed before any model was run.
+part_risk: [SRB-SAF-006, SRB-PER-007, SRB-PER-008, SRB-MAT-004, SRB-ENV-004, SRB-ASM-002]
+paperwork: [SRB-REG-007, SRB-MAT-006, SRB-QUA-001, SRB-QUA-002, SRB-QUA-008, SRB-SUS-002]

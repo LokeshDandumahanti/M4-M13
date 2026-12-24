@@ -1,0 +1,11 @@
+# Common CAE cases for the family. A project adds the load, the requirement and every limit.
+library:
+  static_strength:
+    analysis_type: linear_static
+    modeling_limitations:
+      - The bolts are rigid clamps. Stress at the edge of a clamp is not reliable, and preload and slip are not modelled.
+      - The model is linear elastic. It cannot show permanent set or fracture.
+  first_mode:
+    analysis_type: modal
+    modeling_limitations:
+      - Rigid clamps make the bracket stiffer than a real bolted joint, so the frequency is optimistic.

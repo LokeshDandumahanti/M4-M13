@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Sources · VAIPER</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/workbench.css">
+</head>
+<body class="drafts">
+  <a class="skip-link" href="#basis">Skip to content</a>
+  <header class="wb-header">
+    <h1>VAIPER</h1>
+    <nav class="wb-pages" aria-label="Pages">
+      <a href="/" id="workbench-link">Workbench</a>
+      <a href="/basis" aria-current="page">Sources</a>
+      <a href="/drafts">AI drafts</a>
+    </nav>
+    <div class="wb-run"><label for="basis-select">Sources for</label><select id="basis-select"></select></div>
+  </header>
+  <div class="wb-notice bad" id="message" role="status" hidden></div>
+  <main id="basis" tabindex="-1" aria-label="Where each input comes from"></main>
+  <script type="module" src="/static/basis.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+# Failure modes of formed, bolted sheet brackets. A project picks the ones its features can suffer:
+#   - {from: yield, item_id: ..., function_and_req_ids: [...], failure_effect: ..., linked_dvp_id: ...}
+# No entry here has a rating. Severity, occurrence and detection belong to the engineer.
+# Sources are listed in docs/general/PACK_SOURCES.md.
+library:
+  yield:                       # every bracket
+    failure_mode: Yields or keeps a permanent set at a bend or a bolt
+    failure_cause: Section too thin or lever arm too long for the peak load
+    prevention_control: Inside bend radius, hole-to-bend and hole-to-edge rules, with a static strength case
+    detection_control: Static load case, then a load and unload test
+  bend_fatigue:                # a bend under vibration
+    failure_mode: Fatigue crack starts at the inside of a bend
+    failure_cause: Repeated bending stress at a tight radius or a burred edge
+    prevention_control: Inside bend radius rule and burr kept on the inside of the bend
+    detection_control: Vibration test with crack inspection afterwards
+  resonance:                   # a carried mass
+    failure_mode: First mode falls in the excitation range and raises the load
+    failure_cause: Low stiffness for the mass carried
+    prevention_control: Modal case during concept screening
+    detection_control: Modal case, then a vibration sweep on the assembly
+  bolt_loosening:              # bolted joints
+    failure_mode: Bolt loosens after the joint slips sideways
+    failure_cause: Clamp force too low for the side load, or settling of the joint
+    prevention_control: Slip check of the joint at the specified tightening torque
+    detection_control: Torque audit after the vibration test
+  edge_tear:                   # bolted holes
+    failure_mode: Sheet tears from a bolt hole to the edge
+    failure_cause: Hole too close to the sheet edge
+    prevention_control: Hole-to-edge and bolt centre-to-edge rules
+    detection_control: Strength test to failure
+  hole_distortion:             # holes near a bend
+    failure_mode: Hole distorts when the nearby bend is formed
+    failure_cause: Hole too close to the bend
+    prevention_control: Hole-to-bend rule
+    detection_control: First-article measurement of the holes
+  bend_crack:                  # tight bends
+    failure_mode: Bend cracks during forming
+    failure_cause: Radius too tight for the steel, or a burr on the outside of the bend
+    prevention_control: Inside bend radius rule and burr direction on the drawing
+    detection_control: Bend coupon and visual check of the first parts
+  springback:                  # every bend
+    failure_mode: Springback moves the loaded face out of position
+    failure_cause: Variation in sheet strength, thickness or bend tooling
+    prevention_control: Overbend compensation in the tool
+    detection_control: First-article measurement of the bend angle and loaded face
+  edge_corrosion:              # coated steel
+    failure_mode: Corrosion starts at cut edges
+    failure_cause: Thin or missing coating at sheared edges
+    prevention_control: Coating specified for the cut edges
+    detection_control: Coating check and corrosion test
+  wrong_part:                  # look-alike brackets, or one that fits in more than one way
+    failure_mode: Wrong bracket is fitted, or it is fitted in the wrong position
+    failure_cause: Left, right, front and rear brackets look alike and fit each other's holes
+    prevention_control: Locating features that fit in one position only, and a visible mark for each position
+    detection_control: Try every bracket in every position during the fit-up trial
+  weld_nut:                    # weld nuts only
+    failure_mode: Weld nut pushes out or spins
+    failure_cause: Incomplete projection fusion
+    prevention_control: Locked weld schedule for the sheet and nut pair
+    detection_control: Push-out and torque test
+  weld_crack:                  # the three weld modes apply only to a concept with welds
+    needs: weld
+    failure_mode: Fatigue crack starts at the end or toe of a weld
+    failure_cause: Repeated stress at the weld end, made worse by undercut or a short weld
+    prevention_control: Weld length rule, and weld ends kept away from the highest stress
+    detection_control: Vibration test with crack inspection of every weld afterwards
+  weld_fusion:
+    needs: weld
+    failure_mode: Weld is missing, short or not fully fused
+    failure_cause: Wrong heat input, a gap between the parts, or a skipped weld
+    prevention_control: Qualified weld procedure, with weld size and largest fit-up gap on the drawing
+    detection_control: Visual check of every weld and cross-sections of sample welds
+  weld_distortion:
+    needs: weld
+    failure_mode: Weld heat pulls the loaded face out of position
+    failure_cause: Shrinkage of the weld, or parts not held while they cool
+    prevention_control: Weld fixture and a fixed weld sequence
+    detection_control: First-article measurement after welding
+  pressed_split:               # the three modes below apply only to a concept with a rib or emboss
+    needs: pressed
+    failure_mode: Sheet splits or thins too much at a rib or emboss
+    failure_cause: Shape too deep, or its radii too tight, for the steel
+    prevention_control: Depth and distance rules, then a forming trial or simulation
+    detection_control: Crack check and thickness measured on cut sections of the first parts
+  pressed_shallow:
+    needs: pressed
+    failure_mode: Rib or emboss is shallower than drawn, so the part is less stiff
+    failure_cause: Springback, a worn tool or too little press force
+    prevention_control: Depth tolerance on the drawing and a tool that bottoms out
+    detection_control: Depth measured on the first parts
+  pressed_warp:
+    needs: pressed
+    failure_mode: Pressing pulls the panel out of flat
+    failure_cause: Metal drawn in unevenly around the shape
+    prevention_control: Distance rules, and the panel held flat while it is pressed
+    detection_control: First-article measurement of the mounting and loaded faces

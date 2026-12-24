@@ -1,0 +1,91 @@
+{
+  "scores": [
+    {
+      "concept_id": "C7b_sloped_L_3p2_m10_16",
+      "mass_g": 245.49,
+      "dfm_pass": false,
+      "dfm_violations": [
+        "SRB-MFG-003: Hole-to-bend 9.53 mm < 2.5*t+R (11.17 mm)"
+      ],
+      "coarse_max_von_mises_MPa": null,
+      "coarse_first_mode_Hz": null,
+      "coarse_vertical_stiffness_kN_mm": null,
+      "coarse_fore_aft_stiffness_kN_mm": null,
+      "coarse_analysis_method": "skipped_preliminary_gate",
+      "coarse_stress_statistic": "99.5th percentile von Mises",
+      "weighted_score": null,
+      "gate_status": "FLAGGED",
+      "gate_checks": [
+        {
+          "name": "DFM",
+          "status": "FAIL",
+          "value": null,
+          "operator": null,
+          "limit": null,
+          "unit": "",
+          "margin": null
+        },
+        {
+          "name": "CAD mass",
+          "status": "PASS",
+          "value": 245.49,
+          "operator": "<=",
+          "limit": 300.0,
+          "unit": "g",
+          "margin": 54.50999999999999
+        },
+        {
+          "name": "Working stress",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": "<",
+          "limit": 355.0,
+          "unit": "MPa",
+          "margin": null
+        },
+        {
+          "name": "Vertical stiffness",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": ">=",
+          "limit": 5.0,
+          "unit": "kN/mm",
+          "margin": null
+        },
+        {
+          "name": "Fore-aft stiffness",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": ">=",
+          "limit": 2.0,
+          "unit": "kN/mm",
+          "margin": null
+        },
+        {
+          "name": "Single-foot first mode",
+          "status": "NOT_EVALUATED",
+          "value": null,
+          "operator": ">=",
+          "limit": 20.0,
+          "unit": "Hz",
+          "margin": null
+        }
+      ],
+      "gate_notes": [
+        "SRB-MFG-003: Hole-to-bend 9.53 mm < 2.5*t+R (11.17 mm)",
+        "Structural screening skipped because a preliminary gate did not clear."
+      ],
+      "mesh_sensitivity": null,
+      "ai_rationale": "DFM: fail; CAD mass: pass; Working stress: not evaluated; Vertical stiffness: not evaluated; Fore-aft stiffness: not evaluated; Single-foot first mode: not evaluated"
+    }
+  ],
+  "recommended_concept_id": null,
+  "selected_concept_id": null,
+  "selection_rationale": "No concept cleared every screening gate. Revise the designs or record an engineer override.",
+  "methodology_notes": [
+    "Screening weights are loaded from inputs\\srb_req_001.json.",
+    "Mandatory screening checks determine eligibility before weighted ranking. A missing analysis has no score.",
+    "Stress is a working-load estimate (PER_WORK). Stiffness and first mode are single-foot screens.",
+    "The comparison mesh reports sensitivity of near-limit structural checks. Baseline results determine the ranking."
+  ]
+}

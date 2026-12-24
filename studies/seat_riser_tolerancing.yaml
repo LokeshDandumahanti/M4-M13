@@ -1,0 +1,45 @@
+# M13 inputs for the seat riser. Paths are read from the requirements file; other values name their source.
+project: seat_riser
+datums:                                   # SRB-INT-009
+  A: {region: track_face_datum_A}
+  B: {feature: locating_hole_B}
+  C: {feature: locating_slot_C}
+tolerances:
+  hole_position_dia_mm: interfaces.tolerances.hole_position_dia_mm      # SRB-INT-010, to A|B|C
+  datum_a_flatness_mm: interfaces.tolerances.track_face_flatness_mm    # SRB-INT-010
+  weld_nut_perp_deg: interfaces.tolerances.weld_nut_perp_deg            # SRB-INT-010
+  coplanarity_mm: interfaces.tolerances.track_faces_coplanarity_mm      # SRB-INT-011, across four feet
+  general: interfaces.tolerances.general_iso                            # SRB-INT-009
+  bend_angle_deg: 1.0                     # SRB-MFG-005, production bend angles ±1° (assumed in the requirement)
+capability:
+  # SRB-QUA-004: ongoing Cpk >= 1.33, so a tolerance band is taken as ±4 standard deviations.
+  sigmas_per_half_tolerance: 4.0
+  source: SRB-QUA-004, Cpk 1.33
+sources: {datums: SRB-INT-009, tolerances: SRB-INT-010}
+positioned_holes: [floor_mount_hole, track_mount_hole]   # SRB-INT-010 bolt holes, to A|B|C
+feet: 4                                   # SRB-INT-001, one foot at each corner
+floor_fastener:
+  hole: floor_mount_hole
+  kind: fixed                             # the bolt threads into a nut fixed in the floor pan (SRB-ASM-001)
+  # ISO 273 medium series, H13: 11.00 to 11.27 mm. ISO 965-1 class 6g, M10x1.25 major diameter 9.760 to 9.972 mm.
+  hole_dia_mm: [11.0, 11.27]
+  bolt_dia_mm: [9.760, 9.972]
+  budget_note: Agree it with the body engineer (SRB-INT-012).
+  # Pins are taken at the size of their holes, so they do not let the foot float. A pin smaller than its hole helps.
+samples: 200000
+seed: 11
+special_characteristics: special_characteristics_seed   # requirements file, SRB-QUA-003
+requirements:
+  datum_scheme: [SRB-INT-009]
+  hole_position: [SRB-INT-010]
+  fastener_fit: [SRB-INT-007]
+  special_characteristics: [SRB-QUA-003]
+  model_definition: [SRB-QUA-012]
+  coplanarity: [SRB-INT-011]
+# Drawing notes; {material} and {thickness} are filled from the requirements and the concept.
+drawing_notes:
+  - "Material {material}, t = {thickness} mm (SRB-MAT-001, SRB-MAT-008)."
+  - "Cathodic e-coat after nut welding; threads free of coating (SRB-MFG-001, SRB-ENV-005)."
+  - "Weld nut M10x1.25 to IS 8856 / JIS B 1196 / DIN 929 (SRB-INT-003)."
+  - "Burr side away from occupant-reachable faces (SRB-MFG-009)."
+  - "Mark part number, revision, LH/RH, supplier and batch in a low-stress area (SRB-MFG-008)."

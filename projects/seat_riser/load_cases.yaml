@@ -1,0 +1,175 @@
+# CAE cases of the seat riser, in deck order. Forces and limits are paths into the requirements file.
+# A case is held at the fixed and contact interfaces and loaded at the loaded interface of project.yaml.
+# must_be_planned lists load cases that need a CAE case, a test or a planned activity.
+must_be_planned: [LC1, LC2, LC3, LC4, LC5, LC6, LC7]
+cases:
+- dvp_id: DVP-04-WORK
+  load_case_id: PER_WORK
+  name: Working load and unloading (SRB-PER-001)
+  analysis_type: linear_static
+  req_ids: load_cases.PER_WORK.req_ids
+  force: load_cases.PER_WORK.force_vector_N
+  unload_after_load: true
+  probes:
+  - {name: max_von_mises_MPa, kind: peak_von_mises, unit: MPa}
+  - {name: max_displacement_mm, kind: displacement, interface: track, direction: magnitude, unit: mm}
+  - {name: residual_displacement_mm, kind: residual_displacement, interface: track, direction: magnitude, unit: mm}
+  acceptance_criterion: Max von Mises < {material.min_yield_MPa:g} MPa (no yield); residual set <= {load_cases.PER_WORK.residual_set_max_mm}
+    mm
+  acceptance_status: DEFINED
+  modeling_limitations:
+  - Residual set is measured at the track reference after removing the working load. An elastic-only material model
+    cannot predict permanent set.
+  acceptance_checks:
+  - metric: max_von_mises_MPa
+    operator: <
+    limit: material.min_yield_MPa
+    unit: MPa
+  - metric: residual_displacement_mm
+    operator: <=
+    limit: load_cases.PER_WORK.residual_set_max_mm
+    unit: mm
+
+- dvp_id: DVP-04-STIFF-Z
+  load_case_id: PER_STIFF_Z
+  name: Vertical stiffness check (SRB-PER-005)
+  analysis_type: linear_static
+  req_ids: load_cases.PER_STIFF.req_ids
+  force: load_cases.PER_STIFF.vertical_force_vector_N
+  probes:
+  - {name: max_von_mises_MPa, kind: peak_von_mises, unit: MPa}
+  - {name: max_displacement_mm, kind: displacement, interface: track, direction: magnitude, unit: mm}
+  - {name: vertical_stiffness_kN_mm, kind: stiffness, interface: track, direction: z, unit: kN/mm}
+  acceptance_criterion: Vertical stiffness Fz / dz >= {load_cases.PER_STIFF.min_vertical_kN_mm} kN/mm
+  acceptance_status: DEFINED
+  acceptance_checks:
+  - metric: vertical_stiffness_kN_mm
+    operator: '>='
+    limit: load_cases.PER_STIFF.min_vertical_kN_mm
+    unit: kN/mm
+
+- dvp_id: DVP-04-STIFF-X
+  load_case_id: PER_STIFF_X
+  name: Fore-aft stiffness check (SRB-PER-005)
+  analysis_type: linear_static
+  req_ids: load_cases.PER_STIFF.req_ids
+  force: load_cases.PER_STIFF.fore_aft_force_vector_N
+  probes:
+  - {name: max_von_mises_MPa, kind: peak_von_mises, unit: MPa}
+  - {name: max_displacement_mm, kind: displacement, interface: track, direction: magnitude, unit: mm}
+  - {name: fore_aft_stiffness_kN_mm, kind: stiffness, interface: track, direction: x, unit: kN/mm}
+  acceptance_criterion: Fore-aft stiffness Fx / dx >= {load_cases.PER_STIFF.min_fore_aft_kN_mm} kN/mm
+  acceptance_status: DEFINED
+  acceptance_checks:
+  - metric: fore_aft_stiffness_kN_mm
+    operator: '>='
+    limit: load_cases.PER_STIFF.min_fore_aft_kN_mm
+    unit: kN/mm
+
+- dvp_id: DVP-05-LC1
+  load_case_id: LC1
+  name: LC1 frontal pulse equivalent — single-foot static sizing
+  analysis_type: nonlinear_static
+  req_ids: load_cases.LC1.req_ids
+  force:
+    mass_on_four_supports:
+      accel_g: load_cases.LC1.accel_g
+      direction: 1.0
+      mass_kg: assumptions.A5.seat_mass_kg
+      cg_height_mm: assumptions.A5.cg_height_mm
+      spacing_mm: assumptions.A5.foot_spacing_fore_aft_mm
+  probes:
+  - {name: max_von_mises_MPa, kind: peak_von_mises, unit: MPa}
+  - {name: max_displacement_mm, kind: displacement, interface: track, direction: magnitude, unit: mm}
+  - {name: max_plastic_strain, kind: plastic_strain, unit: mm/mm}
+  acceptance_criterion: No fracture; permanent track-face displacement <= {load_cases.LC1.perm_disp_limit_mm} mm
+  acceptance_status: INCOMPLETE
+  modeling_limitations:
+  - Rev B section 5 / A5 rigid-body foot reaction. No pulse, seat travel, track lock, unloading or fracture in this
+    model.
+
+- dvp_id: DVP-05-LC2
+  load_case_id: LC2
+  name: LC2 rear pulse equivalent — single-foot static sizing
+  analysis_type: nonlinear_static
+  req_ids: load_cases.LC2.req_ids
+  force:
+    mass_on_four_supports:
+      accel_g: load_cases.LC2.accel_g
+      direction: -1.0
+      mass_kg: assumptions.A5.seat_mass_kg
+      cg_height_mm: assumptions.A5.cg_height_mm
+      spacing_mm: assumptions.A5.foot_spacing_fore_aft_mm
+  probes:
+  - {name: max_von_mises_MPa, kind: peak_von_mises, unit: MPa}
+  - {name: max_displacement_mm, kind: displacement, interface: track, direction: magnitude, unit: mm}
+  - {name: max_plastic_strain, kind: plastic_strain, unit: mm/mm}
+  acceptance_criterion: No fracture; no anchorage separation
+  acceptance_status: INCOMPLETE
+  modeling_limitations:
+  - Reverse of the A5 rear-foot reaction. No pulse, front-foot response, seat travel, track lock or fracture in
+    this model.
+
+- dvp_id: DVP-05-LC4
+  load_case_id: LC4
+  name: LC4 belt share — single-foot static sizing
+  analysis_type: nonlinear_static
+  req_ids: load_cases.LC4.req_ids
+  force:                                # SRB-SAF-003: the belt share plus this foot's share of the seat inertia
+    vector: load_cases.LC4.force_vector_N
+    mass_on_four_supports:
+      accel_g: 20.0                     # 20 times the seat weight: AIS-015 clause 5.4 and UN R14 clause 6.4
+      direction: 1.0
+      mass_kg: assumptions.A5.seat_mass_kg
+      cg_height_mm: assumptions.A5.cg_height_mm
+      spacing_mm: assumptions.A5.foot_spacing_fore_aft_mm
+  probes:
+  - {name: max_von_mises_MPa, kind: peak_von_mises, unit: MPa}
+  - {name: max_displacement_mm, kind: displacement, interface: track, direction: magnitude, unit: mm}
+  - {name: max_plastic_strain, kind: plastic_strain, unit: mm/mm}
+  acceptance_criterion: Bracket capacity >= 1.2x specified load; no fracture or joint failure (requires validated
+    nonlinear material and joint model).
+  acceptance_status: INCOMPLETE
+  modeling_limitations:
+  - Rev B section 5 / A4 estimates a 13 kN belt share. Equal X/Z split is a demo assumption. The seat's share is the
+    A5 rigid-body reaction to 20 times the seat weight. The real split and belt-line angle still need seat-system data.
+  - Rigid coupling idealization does not assess bolt preload, weld failure, contact, or separation.
+
+- dvp_id: DVP-05-LC7
+  load_case_id: LC7
+  name: RFQ 30 g dynamic envelope (1.5x LC1 proxy)
+  analysis_type: nonlinear_static
+  req_ids: load_cases.LC7.req_ids
+  force:
+    mass_on_four_supports:
+      accel_g: load_cases.LC7.accel_g_range
+      direction: 1.0
+      mass_kg: assumptions.A5.seat_mass_kg
+      cg_height_mm: assumptions.A5.cg_height_mm
+      spacing_mm: assumptions.A5.foot_spacing_fore_aft_mm
+  probes:
+  - {name: max_von_mises_MPa, kind: peak_von_mises, unit: MPa}
+  - {name: max_displacement_mm, kind: displacement, interface: track, direction: magnitude, unit: mm}
+  - {name: max_plastic_strain, kind: plastic_strain, unit: mm/mm}
+  acceptance_criterion: Zero structural fracture
+  acceptance_status: INCOMPLETE
+  modeling_limitations:
+  - Dynamic pulse and fracture response are outside the current static deck checks.
+
+- dvp_id: DVP-06-MODAL
+  load_case_id: PER_MODAL
+  name: Single-foot lumped-mass modal screen (SRB-PER-006)
+  analysis_type: modal
+  req_ids: load_cases.PER_MODAL.req_ids
+  probes:
+  - {name: first_frequency_Hz, kind: first_frequency, unit: Hz}
+  acceptance_criterion: Screen the first single-foot mode against {load_cases.PER_MODAL.min_first_mode_Hz} Hz. Verify
+    both installed seat-system directional modes separately in DVP-06-SEAT.
+  acceptance_status: PARTIAL
+  modeling_limitations:
+  - Single-foot model with one-quarter of A5 seat mass. Both directional modes require the complete installed seat.
+  acceptance_checks:
+  - metric: first_frequency_Hz
+    operator: '>='
+    limit: load_cases.PER_MODAL.min_first_mode_Hz
+    unit: Hz

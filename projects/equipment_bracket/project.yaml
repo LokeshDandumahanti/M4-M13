@@ -1,0 +1,104 @@
+# Second bracket, used to test the software on a different part.
+# EVERY VALUE HERE AND IN requirements.json IS AN ASSUMPTION. None is a design value or an approved requirement.
+# The concept ID and document ID carry the word ASSUMPTION, so every output file shows it.
+id: equipment_bracket
+name: Control-unit bracket (ASSUMPTION)
+test_only: true      # the workbench does not offer it. It does not come from the received RFQ.
+family: formed_bolted_bracket
+family_version: 0.2.0
+requirements: projects/equipment_bracket/requirements.json
+cae_sop: projects/equipment_bracket/cae_sop.yaml
+concept_group: control-unit
+
+material:
+  source: material
+  deck_name: S355MC
+
+parameters:
+  base_width_mm: {control: {min: 40, max: 120, step: 0.5}}
+
+load_path:
+  case: SHOCK_Z
+  force: force_vector_N
+  envelope: envelope.limit_xyz_mm
+  load_at: [0.0, 0.43]
+  supports:
+    - {columns: [17, 23], label: "Fixed: two M8 bolts"}
+
+dfm:
+  thickness_requirement: EQB-MAT-001
+  envelope:
+    requirement: EQB-PKG-001
+    limit: envelope.limit_xyz_mm
+    place: assumed envelope
+  mass_requirement: EQB-MASS-001
+  rules:
+    bend_radius: {requirement: EQB-MFG-001}
+    hole_diameter: {requirement: EQB-MFG-001}
+    flange_flat: {requirement: EQB-MFG-001}
+    hole_to_edge: {requirement: EQB-MFG-001}
+    hole_to_bend: {requirement: EQB-MFG-001}
+    relief_width: {requirement: EQB-MFG-001}
+    relief_depth: {requirement: EQB-MFG-001}
+    weld_length: {requirement: EQB-MFG-001}
+    pressed_depth: {requirement: EQB-MFG-001}
+    pressed_to_edge: {requirement: EQB-MFG-001}
+    pressed_to_bend: {requirement: EQB-MFG-001}
+    pressed_to_hole: {requirement: EQB-MFG-001}
+    pressed_spacing: {requirement: EQB-MFG-001}
+    bend_rib_reach: {requirement: EQB-MFG-001}
+    bend_rib_to_hole: {requirement: EQB-MFG-001}
+    bend_rib_to_edge: {requirement: EQB-MFG-001}
+    bend_rib_spacing: {requirement: EQB-MFG-001}
+    bolt_edge_distance: {requirement: EQB-MFG-001}
+    bolt_spacing: {requirement: EQB-MFG-001}
+
+cad_review:
+  open_items:
+    - "ASSUMPTION: every dimension, load and limit of this bracket is assumed. None is approved."
+    - "Tool access is not checked, because no tool size is stated."
+
+interfaces:
+  - {id: bolt_left, role: fixed, region_tag: bolt_hole_left, joint: bolt, clamp_face: base_bottom, clamp_radius_mm: 8.0}
+  - {id: bolt_right, role: fixed, region_tag: bolt_hole_right, joint: bolt, clamp_face: base_bottom, clamp_radius_mm: 8.0}
+  # The whole outer face moves as one rigid surface. This makes the part look stiffer than it is.
+  - {id: unit_face, role: loaded, region_tag: upright_outer_face, joint: face}
+
+carried_mass:
+  id: unit
+  interface: unit_face
+  mass_kg: equipment.mass_kg
+  offset_mm: equipment.centre_from_face_mm
+
+deck:
+  coupling_note: Two washer-size bolt clamps and one rigid loaded face (ASSUMPTION)
+  material_note: Material (ASSUMPTION, EN 10149-2 S355MC producer data)
+  print_reactions: true
+
+screening:
+  model: screening_model
+  mass_limit: mass.limit_g
+  stress_case: SHOCK_Z
+  # Stiffness and first mode have no stated limit, so they are reported and not judged.
+  checks:
+    - {name: Shock stress, metric: stress, operator: "<", limit: material.min_yield_MPa, unit: MPa}
+  method_note: Stress is for the assumed vertical shock load (SHOCK_Z). Stiffness and first mode are reported without a limit.
+
+workbench:
+  mass_label: CAD mass / limit (ASSUMPTION)
+  cases_title: CAE cases (ASSUMPTION)
+  load_path_label: shock load (ASSUMPTION)
+  assistant_facts: [status, equipment, material, shock]
+
+reference_concept: E1_plain_L_3p0_ASSUMPTION
+concepts:
+  - concept_id: E1_plain_L_3p0_ASSUMPTION
+    template_name: plain_L
+    thickness_mm: 3.0
+    height_mm: 80.0
+    base_length_mm: 60.0
+    base_width_mm: 100.0
+    inside_bend_radius_mm: 3.0
+    bolt_hole_dia_mm: 9.0
+    bolt_spacing_mm: 60.0
+    bolt_from_upright_mm: 35.0

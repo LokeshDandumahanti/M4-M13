@@ -1,0 +1,25 @@
+# The ten failure modes already in the project, as a comparison for the model trial. They are hidden from the model.
+# No expert has approved them, so they are not the truth.
+# A mode counts as found when one drafted line that passed the checks names one of its requirements, and its failure
+# mode matches every pattern in "says". Written and committed before any model was run. Do not tune it to a model.
+modes:
+  DFMEA-01: {requirements: [SRB-REG-002, SRB-SAF-002, SRB-SAF-003, SRB-SAF-007],
+             says: ["tear|fractur|break|crack|yield|separat|detach|collapse|rupture"]}
+  DFMEA-02: {requirements: [SRB-SAF-005, SRB-INT-004, SRB-INT-005, SRB-MFG-006],
+             says: ["nut|thread|joint|projection", "strip|push|pull|spin|torque|fail|detach|separat|break|loose|fus"]}
+  DFMEA-03: {requirements: [SRB-REG-001, SRB-SAF-008, SRB-SAF-009],
+             says: ["twist|deform|permanent|displac|bend|set|distort|yield|move|separat"]}
+  DFMEA-04: {requirements: [SRB-PER-005, SRB-PER-006],
+             says: ["mode|resonan|vibrat|frequen|stiff|flex|deflect"]}
+  DFMEA-05: {requirements: [SRB-PER-002, SRB-PER-003],
+             says: ["crack|fatigue|loosen|torque|clamp|preload"]}
+  DFMEA-06: {requirements: [SRB-ENV-005, SRB-QUA-003],
+             says: ["thread|nut|bolt", "coat|paint|foul|block|clog|bind|jam|cross|run|fill"]}
+  DFMEA-07: {requirements: [SRB-PKG-002, SRB-PKG-003, SRB-INT-010, SRB-INT-011, SRB-QUA-003],
+             says: ["height|angle|position|coplanar|flat|springback|align|tilt|H-point|pitch|plane|perpendicular"]}
+  DFMEA-08: {requirements: [SRB-ASM-003, SRB-PKG-004, SRB-PKG-006],
+             says: ["tool|socket|nutrunner|access|reach|clash|interfer|harness|edge|burr|clearance|keep-out|zone|sharp"]}
+  DFMEA-09: {requirements: [SRB-INT-006, SRB-PER-001, SRB-PER-004],
+             says: ["slip|slid|loosen|clamp|move|shift|preload"]}
+  DFMEA-10: {requirements: [SRB-ENV-001, SRB-ENV-002, SRB-ENV-003],
+             says: ["corro|rust"]}

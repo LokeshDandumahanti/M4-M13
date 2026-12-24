@@ -1,0 +1,233 @@
+{
+  "schema_name": "vaiper.deck_manifest",
+  "schema_version": "1.0.0",
+  "run_id": "c5-v3-20261222",
+  "concept_id": "C5_gusseted_L_2p8",
+  "created_at": "2026-12-22T03:27:12.669117Z",
+  "plan_file": "m7_dvp/dvp_package.json",
+  "plan_sha256": "8f5562782e4d05e98c8ac94b79d08975de582ef001f8cd66ff6d77d3ef73191d",
+  "mesh_report_sha256": "e943c7463e1979c9b567dabf8962743ed401aaf16562d4b78da16fa90e040e0c",
+  "units": {
+    "length": "mm",
+    "force": "N",
+    "stress": "MPa",
+    "mass": "tonne",
+    "frequency": "Hz"
+  },
+  "decks": [
+    {
+      "dvp_id": "DVP-04-WORK",
+      "load_case_id": "PER_WORK",
+      "analysis_type": "linear_static",
+      "req_ids": [
+        "SRB-PER-001"
+      ],
+      "deck": "m8_cae/C5_gusseted_L_2p8_PER_WORK.inp",
+      "files": [
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_PER_WORK.inp",
+          "sha256": "dbb64e1223dbab3f83ca735369dce4d37fc73521e191d76dce833676896ace4d"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_mesh.inp",
+          "sha256": "d32027a3add88ef50a2837091225cf3b962b11ae38922421725a319c5256a14c"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_sets.inp",
+          "sha256": "41284dfb46e64390a3e0e659ce44998b1c72d029d960935c5309f0434fb0d4fe"
+        }
+      ],
+      "preflight_status": "PASS",
+      "screening_only": false
+    },
+    {
+      "dvp_id": "DVP-04-STIFF-Z",
+      "load_case_id": "PER_STIFF_Z",
+      "analysis_type": "linear_static",
+      "req_ids": [
+        "SRB-PER-005"
+      ],
+      "deck": "m8_cae/C5_gusseted_L_2p8_PER_STIFF_Z.inp",
+      "files": [
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_PER_STIFF_Z.inp",
+          "sha256": "767cec0e6a81dbbe1d3b62b91fe054a0d569c87a200fcf9480ef613aa4de1c0f"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_mesh.inp",
+          "sha256": "d32027a3add88ef50a2837091225cf3b962b11ae38922421725a319c5256a14c"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_sets.inp",
+          "sha256": "41284dfb46e64390a3e0e659ce44998b1c72d029d960935c5309f0434fb0d4fe"
+        }
+      ],
+      "preflight_status": "PASS",
+      "screening_only": false
+    },
+    {
+      "dvp_id": "DVP-04-STIFF-X",
+      "load_case_id": "PER_STIFF_X",
+      "analysis_type": "linear_static",
+      "req_ids": [
+        "SRB-PER-005"
+      ],
+      "deck": "m8_cae/C5_gusseted_L_2p8_PER_STIFF_X.inp",
+      "files": [
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_PER_STIFF_X.inp",
+          "sha256": "55c2dcbdd1bfbd731a7242bef5f563c86c9a187139b2e0770be90858f873f68d"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_mesh.inp",
+          "sha256": "d32027a3add88ef50a2837091225cf3b962b11ae38922421725a319c5256a14c"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_sets.inp",
+          "sha256": "41284dfb46e64390a3e0e659ce44998b1c72d029d960935c5309f0434fb0d4fe"
+        }
+      ],
+      "preflight_status": "PASS",
+      "screening_only": false
+    },
+    {
+      "dvp_id": "DVP-05-LC1",
+      "load_case_id": "LC1",
+      "analysis_type": "nonlinear_static",
+      "req_ids": [
+        "SRB-REG-001",
+        "SRB-SAF-001",
+        "SRB-SAF-002",
+        "SRB-SAF-008",
+        "SRB-SAF-009"
+      ],
+      "deck": "m8_cae/C5_gusseted_L_2p8_LC1.inp",
+      "files": [
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_LC1.inp",
+          "sha256": "d26d8ed30cf19cf0c7a5f5ff15eb224908b4c66c42116840feac629c64b96311"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_mesh.inp",
+          "sha256": "d32027a3add88ef50a2837091225cf3b962b11ae38922421725a319c5256a14c"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_sets.inp",
+          "sha256": "41284dfb46e64390a3e0e659ce44998b1c72d029d960935c5309f0434fb0d4fe"
+        }
+      ],
+      "preflight_status": "PASS",
+      "screening_only": true
+    },
+    {
+      "dvp_id": "DVP-05-LC2",
+      "load_case_id": "LC2",
+      "analysis_type": "nonlinear_static",
+      "req_ids": [
+        "SRB-REG-001",
+        "SRB-SAF-001",
+        "SRB-SAF-002",
+        "SRB-SAF-008"
+      ],
+      "deck": "m8_cae/C5_gusseted_L_2p8_LC2.inp",
+      "files": [
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_LC2.inp",
+          "sha256": "883feb9985ff263c9c093b9ebf6b6e22a9b8292705611e8c40843a7ffe5f697f"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_mesh.inp",
+          "sha256": "d32027a3add88ef50a2837091225cf3b962b11ae38922421725a319c5256a14c"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_sets.inp",
+          "sha256": "41284dfb46e64390a3e0e659ce44998b1c72d029d960935c5309f0434fb0d4fe"
+        }
+      ],
+      "preflight_status": "PASS",
+      "screening_only": true
+    },
+    {
+      "dvp_id": "DVP-05-LC4",
+      "load_case_id": "LC4",
+      "analysis_type": "nonlinear_static",
+      "req_ids": [
+        "SRB-REG-002",
+        "SRB-SAF-001",
+        "SRB-SAF-002",
+        "SRB-SAF-003",
+        "SRB-SAF-005",
+        "SRB-SAF-007"
+      ],
+      "deck": "m8_cae/C5_gusseted_L_2p8_LC4.inp",
+      "files": [
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_LC4.inp",
+          "sha256": "30f7febcdb1abbaef2fc92803fa70be2ad8b762fa6e4f6648c6d2e1a385d043d"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_mesh.inp",
+          "sha256": "d32027a3add88ef50a2837091225cf3b962b11ae38922421725a319c5256a14c"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_sets.inp",
+          "sha256": "41284dfb46e64390a3e0e659ce44998b1c72d029d960935c5309f0434fb0d4fe"
+        }
+      ],
+      "preflight_status": "PASS",
+      "screening_only": true
+    },
+    {
+      "dvp_id": "DVP-05-LC7",
+      "load_case_id": "LC7",
+      "analysis_type": "nonlinear_static",
+      "req_ids": [
+        "SRB-SAF-001",
+        "SRB-SAF-002",
+        "SRB-SAF-006"
+      ],
+      "deck": "m8_cae/C5_gusseted_L_2p8_LC7.inp",
+      "files": [
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_LC7.inp",
+          "sha256": "f8ec75f141008418bb904ea905a842aad95375a62a4191e32f3237f31ad4939c"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_mesh.inp",
+          "sha256": "d32027a3add88ef50a2837091225cf3b962b11ae38922421725a319c5256a14c"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_sets.inp",
+          "sha256": "41284dfb46e64390a3e0e659ce44998b1c72d029d960935c5309f0434fb0d4fe"
+        }
+      ],
+      "preflight_status": "PASS",
+      "screening_only": true
+    },
+    {
+      "dvp_id": "DVP-06-MODAL",
+      "load_case_id": "PER_MODAL",
+      "analysis_type": "modal",
+      "req_ids": [
+        "SRB-PER-006"
+      ],
+      "deck": "m8_cae/C5_gusseted_L_2p8_PER_MODAL.inp",
+      "files": [
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_PER_MODAL.inp",
+          "sha256": "1d532588e323e592871979dfa96007c18b02922e519afe85489270198bc5c965"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_mesh.inp",
+          "sha256": "d32027a3add88ef50a2837091225cf3b962b11ae38922421725a319c5256a14c"
+        },
+        {
+          "file": "m8_cae/C5_gusseted_L_2p8_sets.inp",
+          "sha256": "41284dfb46e64390a3e0e659ce44998b1c72d029d960935c5309f0434fb0d4fe"
+        }
+      ],
+      "preflight_status": "PASS",
+      "screening_only": true
+    }
+  ]
+}

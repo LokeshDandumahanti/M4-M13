@@ -1,0 +1,39 @@
+{
+  "status": "PROPOSED",
+  "pass_probability": 0.999935,
+  "confidence_95": [
+    0.9998887828981433,
+    0.9999620119677888
+  ],
+  "samples": 200000,
+  "limit_mm": 0.5,
+  "p95_mm": 0.27657884054109627,
+  "p9973_mm": 0.3875459067238451,
+  "maximum_sample_mm": 0.6336650131125089,
+  "tag": "track_mount_hole",
+  "position_diameter_mm": 0.5,
+  "analytic_pass_probability": 0.9999426091112605,
+  "combined_transverse_sigma_mm": 0.0565685424949238,
+  "p99_radial_error_mm": 0.17094832438186372,
+  "process_validated": false,
+  "process_reference": "Proposed datum-located drilling requirement, not measured",
+  "operation": "drill_from_solid_after_forming",
+  "assumed_fixture_sigma_mm": 0.04,
+  "route": [
+    "form",
+    "locate final A/B/C datums",
+    "drill final hole from solid",
+    "deburr and inspect",
+    "nut welding",
+    "coating"
+  ],
+  "assumed_machining_sigma_mm": 0.04,
+  "method": "Final hole drilled from solid after forming in a fixture locating on final A/B/C datums. Independent centred normal fixture and machining errors in two transverse directions.",
+  "limitations": [
+    "Proposed process capability, not measured capability.",
+    "Final hole position is generated after forming; original bend scatter is retained for part shape and coplanarity.",
+    "Actual A/B/C locating, access, hole-axis alignment, clamp distortion, size tolerance, burr control and capability trials require review.",
+    "Added fixture, drilling and inspection costs require a new costing review; prior optimization cost excludes this route change."
+  ],
+  "predicted_status": "PASS"
+}

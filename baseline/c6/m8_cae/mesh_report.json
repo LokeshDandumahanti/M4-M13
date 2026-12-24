@@ -1,0 +1,17 @@
+{
+  "concept_id": "C6_located_L_3p0",
+  "mesh_file": "runs\\c6-full\\m8_cae\\C6_located_L_3p0_mesh.inp",
+  "element_type": "C3D10",
+  "node_count": 216317,
+  "element_count": 127221,
+  "min_jacobian": 0.356,
+  "max_aspect_ratio": 3.93,
+  "sop_compliant": true,
+  "sop_deviations": [],
+  "local_refinement_evidence": {
+    "hole_perimeter_min_elements": 38.0,
+    "fillet_min_elements_across_arc": 5.0,
+    "estimated_elements_through_thickness": 2.0
+  },
+  "ai_deviation_explanation": "All mesh quality and node-set checks comply with cae_sop.yaml."
+}

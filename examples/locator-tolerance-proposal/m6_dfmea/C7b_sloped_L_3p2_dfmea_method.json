@@ -1,0 +1,5 @@
+{
+  "status": "DRAFT_FOR_CROSS_FUNCTIONAL_REVIEW",
+  "rating_policy": "Severity, occurrence, and detection ratings are not finalized by this generator.",
+  "action_priority_policy": "Suggested priorities follow the AIAG and VDA Action Priority table as printed in two published copies. Check them against the organization's licensed handbook before production use."
+}

@@ -1,0 +1,15 @@
+# What a bracket of this family can connect to, and how each connection is modelled.
+roles:
+  fixed: Held by the surrounding structure. Grounded in every deck.
+  loaded: Carries the applied load or the carried mass.
+  contact: Can bear on another part. Active only in the load cases that name it.
+  datum: Locates the part. Not modelled.
+  keep_out: Space another part needs. Not modelled.
+
+# clamp true: the hole wall and the ring under the bolt head or nut move as one rigid body.
+# clamp false: the whole region is used.
+joints:
+  bolt: {clamp: true}
+  weld_nut: {clamp: true}
+  face: {clamp: false}
+  hole: {clamp: false}

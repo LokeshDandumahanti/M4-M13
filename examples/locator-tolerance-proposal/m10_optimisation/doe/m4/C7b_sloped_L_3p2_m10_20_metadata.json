@@ -1,0 +1,160 @@
+{
+  "parameters": {
+    "concept_id": "C7b_sloped_L_3p2_m10_20",
+    "template_name": "gusseted_L_sloped",
+    "foot_position": "rear_inboard",
+    "thickness_mm": 3.03,
+    "height_mm": 55.0,
+    "base_length_mm": 104.0,
+    "base_width_mm": 38.6,
+    "top_flange_length_mm": 44.0,
+    "side_flange_height_mm": 36.152,
+    "side_flange_end_height_mm": 10.834,
+    "inside_bend_radius_mm": 3.2,
+    "bolt_from_web_mm": 21.505,
+    "locator_from_web_mm": 42.0,
+    "locator_offset_mm": 8.7,
+    "locator_slot_x_offset_mm": 0.0,
+    "floor_hole_dia_mm": 11.0,
+    "track_hole_dia_mm": 10.5
+  },
+  "step_path": "C:\\Users\\dumdu\\Desktop\\VAIPER-Project-Package\\outputs\\M4-M8-General\\runs\\c7b-locator-tolerance-proposal\\m10_optimisation\\doe\\m4\\C7b_sloped_L_3p2_m10_20.step",
+  "script_path": "C:\\Users\\dumdu\\Desktop\\VAIPER-Project-Package\\outputs\\M4-M8-General\\families\\formed_bolted_bracket\\templates.py",
+  "mass_g": 223.87,
+  "bbox_mm": [
+    104.0,
+    38.6,
+    55.0
+  ],
+  "tagged_regions": [
+    {
+      "tag": "floor_pad_bottom",
+      "entity_type": "face",
+      "centroid_mm": [
+        29.2425,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "bbox_min_mm": [
+        -3.03,
+        -19.8,
+        -0.2
+      ],
+      "bbox_max_mm": [
+        58.985,
+        19.8,
+        0.2
+      ]
+    },
+    {
+      "tag": "floor_mount_hole",
+      "entity_type": "face",
+      "centroid_mm": [
+        21.505,
+        0.0,
+        1.515
+      ],
+      "normal": null,
+      "bbox_min_mm": [
+        15.504999999999999,
+        -6.0,
+        -0.2
+      ],
+      "bbox_max_mm": [
+        27.505,
+        6.0,
+        3.23
+      ]
+    },
+    {
+      "tag": "track_face_datum_A",
+      "entity_type": "face",
+      "centroid_mm": [
+        -21.2425,
+        0.0,
+        55.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bbox_min_mm": [
+        -42.985,
+        -19.8,
+        54.8
+      ],
+      "bbox_max_mm": [
+        -3.2,
+        19.8,
+        55.2
+      ]
+    },
+    {
+      "tag": "track_mount_hole",
+      "entity_type": "face",
+      "centroid_mm": [
+        -21.505,
+        0.0,
+        53.485
+      ],
+      "normal": null,
+      "bbox_min_mm": [
+        -27.255,
+        -5.75,
+        51.769999999999996
+      ],
+      "bbox_max_mm": [
+        -15.754999999999999,
+        5.75,
+        55.2
+      ]
+    },
+    {
+      "tag": "locating_hole_B",
+      "entity_type": "face",
+      "centroid_mm": [
+        42.0,
+        -8.7,
+        1.515
+      ],
+      "normal": null,
+      "bbox_min_mm": [
+        37.5,
+        -13.2,
+        -0.2
+      ],
+      "bbox_max_mm": [
+        46.5,
+        -4.199999999999999,
+        3.23
+      ]
+    },
+    {
+      "tag": "locating_slot_C",
+      "entity_type": "face",
+      "centroid_mm": [
+        42.0,
+        8.7,
+        1.515
+      ],
+      "normal": null,
+      "bbox_min_mm": [
+        36.5,
+        4.199999999999999,
+        -0.2
+      ],
+      "bbox_max_mm": [
+        47.5,
+        13.2,
+        3.23
+      ]
+    }
+  ],
+  "load_path_image_path": null
+}

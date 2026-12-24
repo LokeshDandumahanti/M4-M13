@@ -1,0 +1,648 @@
+{
+  "run": "c7b-locator-tolerance-proposal",
+  "modules_found": {
+    "M9": false,
+    "M10": true,
+    "M11": true,
+    "M12": true,
+    "M13": true
+  },
+  "m10_variant": {
+    "optimum": "C7b_sloped_L_3p2_m10_opt0",
+    "requirements": [
+      {
+        "req_id": "SRB-CST-001",
+        "module": "M10",
+        "status": "SCREENED_PASS",
+        "evidence": "CAD mass 275.9 g <= 300 (nominal mass scaled to 3.54 mm)"
+      },
+      {
+        "req_id": "SRB-PER-001",
+        "module": "M10",
+        "status": "SCREENED_PASS",
+        "evidence": "Working stress 26.41 MPa < 355 (screened at 2.84 mm)"
+      },
+      {
+        "req_id": "SRB-PER-005",
+        "module": "M10",
+        "status": "SCREENED_PASS",
+        "evidence": "Vertical stiffness 7.326 kN/mm >= 5 (screened at 2.84 mm)"
+      },
+      {
+        "req_id": "SRB-PER-005",
+        "module": "M10",
+        "status": "SCREENED_PASS",
+        "evidence": "Fore-aft stiffness 4.812 kN/mm >= 2 (screened at 2.84 mm)"
+      },
+      {
+        "req_id": "SRB-PER-006",
+        "module": "M10",
+        "status": "SCREENED_PASS",
+        "evidence": "Single-foot first mode 20.11 Hz >= 20 (screened at 2.84 mm)"
+      },
+      {
+        "req_id": "SRB-MFG-003",
+        "module": "M10",
+        "status": "PASS",
+        "evidence": "M4 DFM rules at nominal and thinnest sheet"
+      }
+    ],
+    "current": true
+  },
+  "requirements": 94,
+  "counts": {
+    "NO_EVIDENCE": 78,
+    "PASS": 7,
+    "DRAFTED": 4,
+    "FAIL": 1,
+    "NOT_EVALUATED": 3,
+    "OPEN": 1
+  },
+  "rows": [
+    {
+      "req_id": "SRB-REG-001",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-REG-002",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-REG-003",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-REG-004",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-REG-005",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-REG-006",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-REG-007",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-REG-008",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-SAF-001",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-SAF-002",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-SAF-003",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-SAF-004",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-SAF-005",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-SAF-006",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-SAF-007",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-SAF-008",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-SAF-009",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PER-001",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PER-002",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PER-003",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PER-004",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PER-005",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PER-006",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PER-007",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PER-008",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-MAT-001",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-MAT-002",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-MAT-003",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-MAT-004",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-MAT-005",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-MAT-006",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-MAT-007",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-MAT-008",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-MAT-009",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-ENV-001",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-ENV-002",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-ENV-003",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-ENV-004",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-ENV-005",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-ENV-006",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-ENV-007",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-ENV-008",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PKG-001",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PKG-002",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PKG-003",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PKG-004",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PKG-005",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PKG-006",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PKG-007",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-PKG-008",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-INT-001",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-INT-002",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-INT-003",
+      "status": "PASS",
+      "lines": [
+        {
+          "req_id": "SRB-INT-003",
+          "module": "M12",
+          "status": "PASS",
+          "evidence": "M4 weld-nut rules"
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-INT-004",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-INT-005",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-INT-006",
+      "status": "DRAFTED",
+      "lines": [
+        {
+          "req_id": "SRB-INT-006",
+          "module": "M12",
+          "status": "DRAFTED",
+          "evidence": "m12_assembly_instructions.md"
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-INT-007",
+      "status": "PASS",
+      "lines": [
+        {
+          "req_id": "SRB-INT-007",
+          "module": "M13",
+          "status": "PASS",
+          "evidence": "Bolt assembles in 100.000% of samples; Mating nut position \u00d80.528 mm is derived, not given. Agree it with the body engineer (SRB-INT-012)."
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-INT-008",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-INT-009",
+      "status": "DRAFTED",
+      "lines": [
+        {
+          "req_id": "SRB-INT-009",
+          "module": "M13",
+          "status": "DRAFTED",
+          "evidence": "Datums A, B, C and general tolerance on the draft drawing."
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-INT-010",
+      "status": "FAIL",
+      "lines": [
+        {
+          "req_id": "SRB-INT-010",
+          "module": "M13",
+          "status": "FAIL",
+          "evidence": "floor_mount_hole: 100.0% within \u00d80.5; track_mount_hole: 69.7% within \u00d80.5 (bends floor_bend, top_bend)"
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-INT-011",
+      "status": "PASS",
+      "lines": [
+        {
+          "req_id": "SRB-INT-011",
+          "module": "M13",
+          "status": "PASS",
+          "evidence": "Datum A height spread over 4 feet within 1 mm in 100.00% of samples (bend scatter only; floor pan and thickness variation not included)."
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-INT-012",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-MFG-001",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-MFG-002",
+      "status": "NOT_EVALUATED",
+      "lines": [
+        {
+          "req_id": "SRB-MFG-002",
+          "module": "M11",
+          "status": "NOT_EVALUATED",
+          "evidence": "No shop capability profile (M0) was given. Pass --shop <file>."
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-MFG-003",
+      "status": "PASS",
+      "lines": [
+        {
+          "req_id": "SRB-MFG-003",
+          "module": "M11",
+          "status": "PASS",
+          "evidence": "16 rule checks, 0 failed"
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-MFG-004",
+      "status": "NOT_EVALUATED",
+      "lines": [
+        {
+          "req_id": "SRB-MFG-004",
+          "module": "M11",
+          "status": "NOT_EVALUATED",
+          "evidence": "Template 'gusseted_L_sloped' is coded, not described as a sheet, so it cannot be unfolded. A one-blank stamping is not shown (HANDOFF section 16)."
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-MFG-005",
+      "status": "NOT_EVALUATED",
+      "lines": [
+        {
+          "req_id": "SRB-MFG-005",
+          "module": "M11",
+          "status": "NOT_EVALUATED",
+          "evidence": "No bend angles: the template is not described as a sheet."
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-MFG-006",
+      "status": "PASS",
+      "lines": [
+        {
+          "req_id": "SRB-MFG-006",
+          "module": "M11",
+          "status": "PASS",
+          "evidence": "1 rule checks, 0 failed"
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-MFG-007",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-MFG-008",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-MFG-009",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-QUA-001",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-QUA-002",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-QUA-003",
+      "status": "DRAFTED",
+      "lines": [
+        {
+          "req_id": "SRB-QUA-003",
+          "module": "M13",
+          "status": "DRAFTED",
+          "evidence": "6 special characteristics in the drawing notes."
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-QUA-004",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-QUA-005",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-QUA-006",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-QUA-007",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-QUA-008",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-QUA-009",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-QUA-010",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-QUA-011",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-QUA-012",
+      "status": "OPEN",
+      "lines": [
+        {
+          "req_id": "SRB-QUA-012",
+          "module": "M13",
+          "status": "OPEN",
+          "evidence": "STEP is written without product manufacturing information (PMI)."
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-ASM-001",
+      "status": "DRAFTED",
+      "lines": [
+        {
+          "req_id": "SRB-ASM-001",
+          "module": "M12",
+          "status": "DRAFTED",
+          "evidence": "m12_assembly_instructions.md"
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-ASM-002",
+      "status": "PASS",
+      "lines": [
+        {
+          "req_id": "SRB-ASM-002",
+          "module": "M12",
+          "status": "PASS",
+          "evidence": "Locating pattern does not fit turned or mirrored."
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-ASM-003",
+      "status": "PASS",
+      "lines": [
+        {
+          "req_id": "SRB-ASM-003",
+          "module": "M12",
+          "status": "PASS",
+          "evidence": "track_mount_hole: \u00d832 tool PASS; floor_mount_hole: \u00d832 tool PASS"
+        }
+      ]
+    },
+    {
+      "req_id": "SRB-ASM-004",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-ASM-005",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-ASM-006",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-CST-001",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-CST-004",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-SUS-001",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-SUS-002",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    },
+    {
+      "req_id": "SRB-SUS-003",
+      "status": "NO_EVIDENCE",
+      "lines": []
+    }
+  ],
+  "ids_not_in_requirements": [
+    "KOZ-07 / SRB-ASM-003"
+  ]
+}

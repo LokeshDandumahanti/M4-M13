@@ -1,0 +1,114 @@
+{
+  "optimisation": {
+    "variables": {},
+    "samples": 40,
+    "validation_folds": 5,
+    "sheet_thickness_tolerance_mm": 0.35,
+    "robust_endpoints": true,
+    "study_profile": "custom",
+    "seed": 42,
+    "objective": "mass",
+    "material_cost_per_kg": null,
+    "conversion_cost_per_part": null,
+    "cost_reference": "",
+    "structural": true,
+    "confirm_full_fea": false,
+    "thickness_sigma_mm": null,
+    "yield_sigma_MPa": null,
+    "robustness_samples": 2000
+  },
+  "shop": {
+    "reference": "",
+    "k_factor": null,
+    "stock_sheet_mm": null,
+    "springback_deg": null,
+    "formability_reference": "",
+    "process_deviation_reference": "",
+    "springback_method": "report_gardiner",
+    "springback_reference": "",
+    "fix_search_enabled": true,
+    "fix_search_budget": 24
+  },
+  "assembly": {
+    "reference": "",
+    "mating_parts": [],
+    "fasteners": {},
+    "mistake_proofing_reference": "",
+    "orientation_checks": true,
+    "locating_pin_diameter_mm": 7.8,
+    "locating_pin_reference": "PROPOSED synthetic 7.8 mm nominal mating pins; customer interface and pin tolerance unvalidated",
+    "slot_lengths_mm": {
+      "locating_slot_C": 10.0
+    },
+    "slot_axes": {
+      "locating_slot_C": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "same_part_left_right": false,
+    "interchangeability_reference": ""
+  },
+  "drawing": {
+    "number": "VAIPER-DRAFT",
+    "revision": "A",
+    "material": "",
+    "coating": "",
+    "interface_reference": "",
+    "capability_reference": "",
+    "datum_reference": "",
+    "datums": {},
+    "stacks": [],
+    "samples": 10000,
+    "seed": 42,
+    "minimum_assembly_probability": 0.9973,
+    "general_tolerance_mm": null,
+    "position_tolerance_mm": null,
+    "tolerance_reference": "",
+    "bracket_datum_sigma_mm": 0.0,
+    "mate_datum_sigma_mm": 0.0,
+    "relative_rotation_sigma_deg": 0.0,
+    "bend_model": {
+      "post_forming_holes": [
+        {
+          "tag": "track_mount_hole",
+          "operation": "drill_from_solid_after_forming",
+          "fixture_sigma_mm": 0.04,
+          "machining_sigma_mm": 0.04,
+          "process_reference": "Proposed datum-located drilling requirement; no measured capability evidence"
+        }
+      ],
+      "enabled": true,
+      "method": "report_c7b",
+      "source_reference": "",
+      "approved_by": "",
+      "cpk": 1.33,
+      "samples": 200000,
+      "seed": 11,
+      "position_diameter_mm": 0.5,
+      "bend_angle_half_tolerance_deg": 1.0,
+      "feature_position_half_tolerance_mm": 0.0,
+      "bends": [],
+      "feature_chains": {},
+      "datum_a": "",
+      "datum_b": "locating_hole_B",
+      "datum_c": "locating_slot_C",
+      "derive_from_sheet": true,
+      "allow_legacy_feature_chain": false,
+      "datum_alignment": "abc",
+      "coplanarity_limit_mm": 1.0,
+      "four_foot_centres_mm": [],
+      "mating_nut_position_diameter_mm": null,
+      "minimum_fit_probability": 0.99966
+    }
+  },
+  "narration": {
+    "enabled": false,
+    "model": "deepseek-r1:7b",
+    "timeout_s": 20.0
+  },
+  "approved_parameter_changes": {},
+  "change_engineer": "",
+  "change_reference": ""
+}

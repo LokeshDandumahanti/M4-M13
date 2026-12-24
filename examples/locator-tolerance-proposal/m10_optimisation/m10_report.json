@@ -1,0 +1,909 @@
+{
+  "schema_name": "vaiper.m10_report",
+  "schema_version": "0.1.0",
+  "project": "seat_riser",
+  "base_concept": "C7b_sloped_L_3p2",
+  "objective": "lowest_mass",
+  "study_file": "C:/Users/dumdu/Desktop/VAIPER-Project-Package/outputs/M4-M8-General/studies/seat_riser_m10.yaml",
+  "variables": {
+    "thickness_mm": {
+      "low": 2.1,
+      "high": 3.2
+    },
+    "side_flange_height_mm": {
+      "low": 35.0,
+      "high": 50.0
+    },
+    "side_flange_end_height_mm": {
+      "low": 8.0,
+      "high": 20.0
+    },
+    "bolt_from_web_mm": {
+      "low": 19.5,
+      "high": 24.0
+    }
+  },
+  "robustness": {
+    "thickness_tolerance_mm": 0.35,
+    "yield_MPa": null,
+    "samples": 4000
+  },
+  "doe": {
+    "points": 40,
+    "built": 40,
+    "file": "doe.json",
+    "method": "Latin hypercube; each point built by M4 and screened by M5 (coarse C3D10)"
+  },
+  "surrogate": {
+    "kind": "Gaussian process per gate (Matern 5/2 plus noise)",
+    "error_estimate": {
+      "CAD mass": {
+        "points": 40,
+        "rmse": 0.3217764828645985,
+        "max_abs_error": 1.75466468706054,
+        "rmse_percent_of_range": 0.332242109307794,
+        "r2": 0.9998590009465135,
+        "share_inside_95_interval": 0.85,
+        "unit": "g",
+        "method": "5-fold cross-validation"
+      },
+      "Working stress": {
+        "points": 38,
+        "rmse": 1.4637116382107678,
+        "max_abs_error": 3.645838126531981,
+        "rmse_percent_of_range": 6.479049468281025,
+        "r2": 0.943568282436149,
+        "share_inside_95_interval": 0.7894736842105263,
+        "unit": "MPa",
+        "method": "5-fold cross-validation"
+      },
+      "Vertical stiffness": {
+        "points": 38,
+        "rmse": 0.20872400916733289,
+        "max_abs_error": 0.44981896606231775,
+        "rmse_percent_of_range": 3.6140975472342753,
+        "r2": 0.9856705020758131,
+        "share_inside_95_interval": 0.8157894736842105,
+        "unit": "kN/mm",
+        "method": "5-fold cross-validation"
+      },
+      "Fore-aft stiffness": {
+        "points": 38,
+        "rmse": 0.15685800456762894,
+        "max_abs_error": 0.32529582625437214,
+        "rmse_percent_of_range": 3.521829530183269,
+        "r2": 0.9842934463468674,
+        "share_inside_95_interval": 0.6842105263157895,
+        "unit": "kN/mm",
+        "method": "5-fold cross-validation"
+      },
+      "Single-foot first mode": {
+        "points": 38,
+        "rmse": 0.18617446288844344,
+        "max_abs_error": 0.46355163659636034,
+        "rmse_percent_of_range": 1.8908798420393211,
+        "r2": 0.9958093204918179,
+        "share_inside_95_interval": 0.9473684210526315,
+        "unit": "Hz",
+        "method": "5-fold cross-validation"
+      }
+    }
+  },
+  "search": {
+    "candidates_meeting_worst_case": 698,
+    "lighter_candidates_failing_forming_rules": 232,
+    "rule": "every gate passes at the worse side of \u00b10.35 mm, predicted value moved 2 standard deviations towards the limit"
+  },
+  "checked_candidates": [
+    {
+      "name": "C7b_sloped_L_3p2_m10_opt0",
+      "values": {
+        "thickness_mm": 3.19,
+        "side_flange_height_mm": 45.41,
+        "side_flange_end_height_mm": 8.2,
+        "bolt_from_web_mm": 21.68
+      },
+      "nominal": {
+        "name": "C7b_sloped_L_3p2_m10_opt0",
+        "values": {
+          "thickness_mm": 3.19,
+          "side_flange_height_mm": 45.41,
+          "side_flange_end_height_mm": 8.2,
+          "bolt_from_web_mm": 21.68
+        },
+        "built": true,
+        "mass_g": 248.58,
+        "dfm_pass": true,
+        "dfm_violations": [],
+        "gate_status": "ELIGIBLE",
+        "gates": {
+          "DFM": {
+            "value": null,
+            "operator": null,
+            "limit": null,
+            "unit": "",
+            "status": "PASS"
+          },
+          "CAD mass": {
+            "value": 248.58,
+            "operator": "<=",
+            "limit": 300.0,
+            "unit": "g",
+            "status": "PASS"
+          },
+          "Working stress": {
+            "value": 22.303207527952953,
+            "operator": "<",
+            "limit": 355.0,
+            "unit": "MPa",
+            "status": "PASS"
+          },
+          "Vertical stiffness": {
+            "value": 10.093982512496327,
+            "operator": ">=",
+            "limit": 5.0,
+            "unit": "kN/mm",
+            "status": "PASS"
+          },
+          "Fore-aft stiffness": {
+            "value": 6.681053006489198,
+            "operator": ">=",
+            "limit": 2.0,
+            "unit": "kN/mm",
+            "status": "PASS"
+          },
+          "Single-foot first mode": {
+            "value": 23.543871648048075,
+            "operator": ">=",
+            "limit": 20.0,
+            "unit": "Hz",
+            "status": "PASS"
+          }
+        }
+      },
+      "thinnest_sheet": {
+        "name": "C7b_sloped_L_3p2_m10_opt0_thin",
+        "values": {
+          "thickness_mm": 2.84,
+          "side_flange_height_mm": 45.41,
+          "side_flange_end_height_mm": 8.2,
+          "bolt_from_web_mm": 21.68
+        },
+        "built": true,
+        "mass_g": 223.57,
+        "dfm_pass": true,
+        "dfm_violations": [],
+        "gate_status": "ELIGIBLE",
+        "gates": {
+          "DFM": {
+            "value": null,
+            "operator": null,
+            "limit": null,
+            "unit": "",
+            "status": "PASS"
+          },
+          "CAD mass": {
+            "value": 223.57,
+            "operator": "<=",
+            "limit": 300.0,
+            "unit": "g",
+            "status": "PASS"
+          },
+          "Working stress": {
+            "value": 26.413349059522833,
+            "operator": "<",
+            "limit": 355.0,
+            "unit": "MPa",
+            "status": "PASS"
+          },
+          "Vertical stiffness": {
+            "value": 7.3257899249421925,
+            "operator": ">=",
+            "limit": 5.0,
+            "unit": "kN/mm",
+            "status": "PASS"
+          },
+          "Fore-aft stiffness": {
+            "value": 4.811501468008894,
+            "operator": ">=",
+            "limit": 2.0,
+            "unit": "kN/mm",
+            "status": "PASS"
+          },
+          "Single-foot first mode": {
+            "value": 20.10585286169394,
+            "operator": ">=",
+            "limit": 20.0,
+            "unit": "Hz",
+            "status": "PASS"
+          }
+        }
+      },
+      "checks": [
+        {
+          "gate": "CAD mass",
+          "value": 275.85366771159875,
+          "operator": "<=",
+          "limit": 300.0,
+          "unit": "g",
+          "basis": "nominal mass scaled to 3.54 mm",
+          "status": "PASS",
+          "margin": 0.08048777429467084
+        },
+        {
+          "gate": "Working stress",
+          "value": 26.413349059522833,
+          "operator": "<",
+          "limit": 355.0,
+          "unit": "MPa",
+          "basis": "screened at 2.84 mm",
+          "status": "PASS",
+          "margin": 0.9255961998323301
+        },
+        {
+          "gate": "Vertical stiffness",
+          "value": 7.3257899249421925,
+          "operator": ">=",
+          "limit": 5.0,
+          "unit": "kN/mm",
+          "basis": "screened at 2.84 mm",
+          "status": "PASS",
+          "margin": 0.4651579849884385
+        },
+        {
+          "gate": "Fore-aft stiffness",
+          "value": 4.811501468008894,
+          "operator": ">=",
+          "limit": 2.0,
+          "unit": "kN/mm",
+          "basis": "screened at 2.84 mm",
+          "status": "PASS",
+          "margin": 1.4057507340044468
+        },
+        {
+          "gate": "Single-foot first mode",
+          "value": 20.10585286169394,
+          "operator": ">=",
+          "limit": 20.0,
+          "unit": "Hz",
+          "basis": "screened at 2.84 mm",
+          "status": "PASS",
+          "margin": 0.00529264308469699
+        }
+      ],
+      "passed": true,
+      "predicted": {
+        "values": {
+          "thickness_mm": 3.19,
+          "side_flange_height_mm": 45.41,
+          "side_flange_end_height_mm": 8.2,
+          "bolt_from_web_mm": 21.68
+        },
+        "predicted_mass_g": 248.77093343520283,
+        "worst_case": {
+          "CAD mass": 276.3680818639407,
+          "Working stress": 27.97826758367205,
+          "Vertical stiffness": 7.108549175849569,
+          "Fore-aft stiffness": 4.660744734249534,
+          "Single-foot first mode": 20.13146727064225
+        }
+      }
+    }
+  ],
+  "optimum": {
+    "name": "C7b_sloped_L_3p2_m10_opt0",
+    "values": {
+      "thickness_mm": 3.19,
+      "side_flange_height_mm": 45.41,
+      "side_flange_end_height_mm": 8.2,
+      "bolt_from_web_mm": 21.68
+    },
+    "mass_g": 248.58,
+    "predicted_mass_g": 248.77093343520283,
+    "checks": [
+      {
+        "gate": "CAD mass",
+        "value": 275.85366771159875,
+        "operator": "<=",
+        "limit": 300.0,
+        "unit": "g",
+        "basis": "nominal mass scaled to 3.54 mm",
+        "status": "PASS",
+        "margin": 0.08048777429467084
+      },
+      {
+        "gate": "Working stress",
+        "value": 26.413349059522833,
+        "operator": "<",
+        "limit": 355.0,
+        "unit": "MPa",
+        "basis": "screened at 2.84 mm",
+        "status": "PASS",
+        "margin": 0.9255961998323301
+      },
+      {
+        "gate": "Vertical stiffness",
+        "value": 7.3257899249421925,
+        "operator": ">=",
+        "limit": 5.0,
+        "unit": "kN/mm",
+        "basis": "screened at 2.84 mm",
+        "status": "PASS",
+        "margin": 0.4651579849884385
+      },
+      {
+        "gate": "Fore-aft stiffness",
+        "value": 4.811501468008894,
+        "operator": ">=",
+        "limit": 2.0,
+        "unit": "kN/mm",
+        "basis": "screened at 2.84 mm",
+        "status": "PASS",
+        "margin": 1.4057507340044468
+      },
+      {
+        "gate": "Single-foot first mode",
+        "value": 20.10585286169394,
+        "operator": ">=",
+        "limit": 20.0,
+        "unit": "Hz",
+        "basis": "screened at 2.84 mm",
+        "status": "PASS",
+        "margin": 0.00529264308469699
+      }
+    ],
+    "yield": {
+      "status": "PASS",
+      "stress_MPa": 26.413349059522833,
+      "yield_MPa": 355.0,
+      "basis": "Specified minimum yield, the worst case. No yield scatter was supplied."
+    }
+  },
+  "tradeoff": {
+    "chart": "tradeoff.png",
+    "rows": [
+      {
+        "name": "C7b_sloped_L_3p2_m10_00",
+        "mass_g": 265.22,
+        "smallest_margin": 0.0983166603498951,
+        "feasible_at_nominal": true,
+        "values": {
+          "thickness_mm": 3.073,
+          "side_flange_height_mm": 45.914,
+          "side_flange_end_height_mm": 18.867,
+          "bolt_from_web_mm": 22.737
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_01",
+        "mass_g": 239.66,
+        "smallest_margin": null,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.889,
+          "side_flange_height_mm": 41.422,
+          "side_flange_end_height_mm": 17.898,
+          "bolt_from_web_mm": 19.52
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_02",
+        "mass_g": 200.61,
+        "smallest_margin": -0.1395266950729436,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.518,
+          "side_flange_height_mm": 45.7,
+          "side_flange_end_height_mm": 8.209,
+          "bolt_from_web_mm": 21.831
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_03",
+        "mass_g": 221.66,
+        "smallest_margin": -0.0945398547907148,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.505,
+          "side_flange_height_mm": 47.958,
+          "side_flange_end_height_mm": 18.049,
+          "bolt_from_web_mm": 20.113
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_04",
+        "mass_g": 193.98,
+        "smallest_margin": -0.33826308834974894,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.32,
+          "side_flange_height_mm": 48.578,
+          "side_flange_end_height_mm": 10.213,
+          "bolt_from_web_mm": 23.776
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_05",
+        "mass_g": 233.99,
+        "smallest_margin": -0.021838003062840273,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.672,
+          "side_flange_height_mm": 46.94,
+          "side_flange_end_height_mm": 18.316,
+          "bolt_from_web_mm": 20.395
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_06",
+        "mass_g": 191.5,
+        "smallest_margin": -0.14866358771524463,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.457,
+          "side_flange_height_mm": 37.057,
+          "side_flange_end_height_mm": 13.86,
+          "bolt_from_web_mm": 19.847
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_07",
+        "mass_g": 169.21,
+        "smallest_margin": -0.4392361141260889,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.138,
+          "side_flange_height_mm": 39.682,
+          "side_flange_end_height_mm": 12.051,
+          "bolt_from_web_mm": 23.297
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_08",
+        "mass_g": 205.51,
+        "smallest_margin": -0.1514725256857016,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.622,
+          "side_flange_height_mm": 36.053,
+          "side_flange_end_height_mm": 15.892,
+          "bolt_from_web_mm": 23.077
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_09",
+        "mass_g": 233.22,
+        "smallest_margin": 0.03199712489029629,
+        "feasible_at_nominal": true,
+        "values": {
+          "thickness_mm": 2.942,
+          "side_flange_height_mm": 42.874,
+          "side_flange_end_height_mm": 11.651,
+          "bolt_from_web_mm": 22.52
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_10",
+        "mass_g": 244.97,
+        "smallest_margin": 0.03866702860090356,
+        "feasible_at_nominal": true,
+        "values": {
+          "thickness_mm": 2.753,
+          "side_flange_height_mm": 48.92,
+          "side_flange_end_height_mm": 18.647,
+          "bolt_from_web_mm": 20.192
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_11",
+        "mass_g": 199.38,
+        "smallest_margin": -0.22853776692461397,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.302,
+          "side_flange_height_mm": 48.222,
+          "side_flange_end_height_mm": 14.573,
+          "bolt_from_web_mm": 21.239
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_12",
+        "mass_g": 192.76,
+        "smallest_margin": -0.1378193450008535,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.581,
+          "side_flange_height_mm": 38.423,
+          "side_flange_end_height_mm": 8.492,
+          "bolt_from_web_mm": 22.133
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_13",
+        "mass_g": 250.6,
+        "smallest_margin": -0.013729659316105902,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.786,
+          "side_flange_height_mm": 49.855,
+          "side_flange_end_height_mm": 19.603,
+          "bolt_from_web_mm": 22.633
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_14",
+        "mass_g": 204.86,
+        "smallest_margin": -0.15139295076181175,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.628,
+          "side_flange_height_mm": 39.358,
+          "side_flange_end_height_mm": 12.206,
+          "bolt_from_web_mm": 23.934
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_15",
+        "mass_g": 185.44,
+        "smallest_margin": -0.2865629755900823,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.166,
+          "side_flange_height_mm": 45.261,
+          "side_flange_end_height_mm": 15.597,
+          "bolt_from_web_mm": 20.833
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_16",
+        "mass_g": 245.49,
+        "smallest_margin": null,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 3.188,
+          "side_flange_height_mm": 40.535,
+          "side_flange_end_height_mm": 11.479,
+          "bolt_from_web_mm": 19.827
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_17",
+        "mass_g": 183.62,
+        "smallest_margin": -0.1653135328566419,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.376,
+          "side_flange_height_mm": 41.294,
+          "side_flange_end_height_mm": 8.698,
+          "bolt_from_web_mm": 19.691
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_18",
+        "mass_g": 180.98,
+        "smallest_margin": -0.3696415308122731,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.103,
+          "side_flange_height_mm": 44.877,
+          "side_flange_end_height_mm": 16.361,
+          "bolt_from_web_mm": 21.88
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_19",
+        "mass_g": 214.8,
+        "smallest_margin": -0.016307323518394413,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.844,
+          "side_flange_height_mm": 37.661,
+          "side_flange_end_height_mm": 11.129,
+          "bolt_from_web_mm": 21.621
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_20",
+        "mass_g": 223.87,
+        "smallest_margin": 0.06992498160938343,
+        "feasible_at_nominal": true,
+        "values": {
+          "thickness_mm": 3.03,
+          "side_flange_height_mm": 36.152,
+          "side_flange_end_height_mm": 10.834,
+          "bolt_from_web_mm": 21.505
+        },
+        "in_tradeoff_set": true
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_21",
+        "mass_g": 256.51,
+        "smallest_margin": 0.12171368412323957,
+        "feasible_at_nominal": true,
+        "values": {
+          "thickness_mm": 3.121,
+          "side_flange_height_mm": 46.384,
+          "side_flange_end_height_mm": 12.929,
+          "bolt_from_web_mm": 23.17
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_22",
+        "mass_g": 241.13,
+        "smallest_margin": 0.08332077529386712,
+        "feasible_at_nominal": true,
+        "values": {
+          "thickness_mm": 3.051,
+          "side_flange_height_mm": 43.91,
+          "side_flange_end_height_mm": 10.689,
+          "bolt_from_web_mm": 22.776
+        },
+        "in_tradeoff_set": true
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_23",
+        "mass_g": 192.78,
+        "smallest_margin": -0.1758923427740619,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.472,
+          "side_flange_height_mm": 35.545,
+          "side_flange_end_height_mm": 15.403,
+          "bolt_from_web_mm": 20.878
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_24",
+        "mass_g": 176.9,
+        "smallest_margin": -0.2892028981677443,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.209,
+          "side_flange_height_mm": 44.235,
+          "side_flange_end_height_mm": 9.191,
+          "bolt_from_web_mm": 22.074
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_25",
+        "mass_g": 213.02,
+        "smallest_margin": -0.022986824355292514,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.678,
+          "side_flange_height_mm": 44.503,
+          "side_flange_end_height_mm": 9.672,
+          "bolt_from_web_mm": 20.679
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_26",
+        "mass_g": 250.49,
+        "smallest_margin": 0.05090263757461031,
+        "feasible_at_nominal": true,
+        "values": {
+          "thickness_mm": 2.983,
+          "side_flange_height_mm": 47.246,
+          "side_flange_end_height_mm": 14.123,
+          "bolt_from_web_mm": 23.361
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_27",
+        "mass_g": 191.71,
+        "smallest_margin": -0.27516347925859214,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.365,
+          "side_flange_height_mm": 38.18,
+          "side_flange_end_height_mm": 16.77,
+          "bolt_from_web_mm": 22.885
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_28",
+        "mass_g": 261.6,
+        "smallest_margin": 0.12988997265157226,
+        "feasible_at_nominal": true,
+        "values": {
+          "thickness_mm": 3.113,
+          "side_flange_height_mm": 42.15,
+          "side_flange_end_height_mm": 19.398,
+          "bolt_from_web_mm": 22.34
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_29",
+        "mass_g": 178.15,
+        "smallest_margin": -0.3083717255853469,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.408,
+          "side_flange_height_mm": 35.324,
+          "side_flange_end_height_mm": 9.974,
+          "bolt_from_web_mm": 23.458
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_30",
+        "mass_g": 222.98,
+        "smallest_margin": -0.15519474235825328,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.567,
+          "side_flange_height_mm": 47.514,
+          "side_flange_end_height_mm": 16.462,
+          "bolt_from_web_mm": 23.605
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_31",
+        "mass_g": 225.17,
+        "smallest_margin": 0.04993970174241671,
+        "feasible_at_nominal": true,
+        "values": {
+          "thickness_mm": 2.823,
+          "side_flange_height_mm": 42.04,
+          "side_flange_end_height_mm": 12.74,
+          "bolt_from_web_mm": 20.584
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_32",
+        "mass_g": 266.06,
+        "smallest_margin": 0.1333860777196282,
+        "feasible_at_nominal": true,
+        "values": {
+          "thickness_mm": 3.168,
+          "side_flange_height_mm": 49.495,
+          "side_flange_end_height_mm": 13.416,
+          "bolt_from_web_mm": 23.711
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_33",
+        "mass_g": 219.65,
+        "smallest_margin": -0.028220114724629753,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.806,
+          "side_flange_height_mm": 37.523,
+          "side_flange_end_height_mm": 14.914,
+          "bolt_from_web_mm": 22.262
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_34",
+        "mass_g": 213.84,
+        "smallest_margin": -0.06690187221117885,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.706,
+          "side_flange_height_mm": 40.057,
+          "side_flange_end_height_mm": 13.244,
+          "bolt_from_web_mm": 21.649
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_35",
+        "mass_g": 221.56,
+        "smallest_margin": 0.05269956399720943,
+        "feasible_at_nominal": true,
+        "values": {
+          "thickness_mm": 2.96,
+          "side_flange_height_mm": 38.907,
+          "side_flange_end_height_mm": 9.372,
+          "bolt_from_web_mm": 21.314
+        },
+        "in_tradeoff_set": true
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_36",
+        "mass_g": 181.89,
+        "smallest_margin": -0.25044542449239204,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.226,
+          "side_flange_height_mm": 40.654,
+          "side_flange_end_height_mm": 14.879,
+          "bolt_from_web_mm": 20.014
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_37",
+        "mass_g": 191.23,
+        "smallest_margin": -0.22134946619905146,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.251,
+          "side_flange_height_mm": 42.893,
+          "side_flange_end_height_mm": 17.225,
+          "bolt_from_web_mm": 20.422
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_38",
+        "mass_g": 194.11,
+        "smallest_margin": -0.2481111315171125,
+        "feasible_at_nominal": false,
+        "values": {
+          "thickness_mm": 2.274,
+          "side_flange_height_mm": 43.356,
+          "side_flange_end_height_mm": 17.411,
+          "bolt_from_web_mm": 21.078
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_39",
+        "mass_g": 236.67,
+        "smallest_margin": 0.04199252018454498,
+        "feasible_at_nominal": true,
+        "values": {
+          "thickness_mm": 2.916,
+          "side_flange_height_mm": 36.726,
+          "side_flange_end_height_mm": 19.939,
+          "bolt_from_web_mm": 21.069
+        }
+      },
+      {
+        "name": "C7b_sloped_L_3p2_m10_opt0",
+        "mass_g": 248.58,
+        "smallest_margin": 0.17719358240240374,
+        "feasible_at_nominal": true,
+        "values": {
+          "thickness_mm": 3.19,
+          "side_flange_height_mm": 45.41,
+          "side_flange_end_height_mm": 8.2,
+          "bolt_from_web_mm": 21.68
+        },
+        "in_tradeoff_set": true
+      }
+    ]
+  },
+  "requirements": [
+    {
+      "req_id": "SRB-CST-001",
+      "module": "M10",
+      "status": "SCREENED_PASS",
+      "evidence": "CAD mass 275.9 g <= 300 (nominal mass scaled to 3.54 mm)"
+    },
+    {
+      "req_id": "SRB-PER-001",
+      "module": "M10",
+      "status": "SCREENED_PASS",
+      "evidence": "Working stress 26.41 MPa < 355 (screened at 2.84 mm)"
+    },
+    {
+      "req_id": "SRB-PER-005",
+      "module": "M10",
+      "status": "SCREENED_PASS",
+      "evidence": "Vertical stiffness 7.326 kN/mm >= 5 (screened at 2.84 mm)"
+    },
+    {
+      "req_id": "SRB-PER-005",
+      "module": "M10",
+      "status": "SCREENED_PASS",
+      "evidence": "Fore-aft stiffness 4.812 kN/mm >= 2 (screened at 2.84 mm)"
+    },
+    {
+      "req_id": "SRB-PER-006",
+      "module": "M10",
+      "status": "SCREENED_PASS",
+      "evidence": "Single-foot first mode 20.11 Hz >= 20 (screened at 2.84 mm)"
+    },
+    {
+      "req_id": "SRB-MFG-003",
+      "module": "M10",
+      "status": "PASS",
+      "evidence": "M4 DFM rules at nominal and thinnest sheet"
+    }
+  ],
+  "confirmation": {
+    "status": "PENDING",
+    "reason": "Full CalculiX cases need approval. Run `python -m modules.m10_optimisation confirm`."
+  },
+  "engineer_gate": {
+    "status": "PENDING",
+    "decision": "Pick from the trade-off set."
+  }
+}

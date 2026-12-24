@@ -1,0 +1,127 @@
+# Where each rule, failure mode, test and method of the pack comes from. Read by core/basis.py.
+# kind and read describe the source. fit says whether it covers this very item or only a similar one.
+# The software works out the level from them: Backed, Partly backed or No source. Nobody types a level here.
+# differs is for an item where the pipeline does not do what the source says. It is shown first, as work to do.
+# Search extracts were seen in search results only, so they never count as more than partly backed.
+sources:
+  ssab_355mc: {title: SSAB Domex 355MC data sheet, kind: producer_data, read: full, link: "https://www.ssab.com/en/brands-and-products/ssab-domex/product-offer/355mc"}
+  ssab_edges: {title: SSAB bending advice on edges and surfaces, kind: producer_data, read: full, link: "https://www.ssab.com/en/support/how-to-process/how-to-bend/how-to-press-brake/how-to-set-up-the-work-piece/edge-and-surface-conditions-of-the-bended-specimens"}
+  en10051: {title: "EN 10051:2024, thickness tolerances of hot-rolled strip (posted copy)", kind: standard, read: part}
+  is1852: {title: "IS 1852:1985, thickness tolerances of hot-rolled strip and sheet, clause 8.2.2", kind: standard, read: part, link: "https://law.resource.org/pub/in/bis/S03/is.1852.1985.pdf"}
+  hlh_bending: {title: HLH sheet-metal bending guide, kind: guide, read: full, link: "https://hlhrapid.com/knowledge/design-guide-sheet-metal-bending/"}
+  fabricator: {title: "The Fabricator, bend relief, hole distortion and minimum flanges", kind: guide, read: full, link: "https://www.thefabricator.com/article/bending/design-tips-for-sheet-metal-bend-relief-small-holes-hole-distortion-near-bends-and-minimum-flange-widths"}
+  protolabs: {title: Protolabs sheet-metal design guidelines, kind: guide, read: full, link: "https://protolabs.com/services/sheet-metal-fabrication/design-guidelines"}
+  xometry: {title: Xometry stamping design tips, kind: guide, read: full, link: "https://www.xometry.com/resources/industry-design-tips/stamping-design-tips/"}
+  creo_rules: {title: PTC Creo default sheet-metal design rules, kind: guide, read: full, link: "https://support.ptc.com/help/creo/creo_pma/r9.0/usascii/sheetmetal/sheetmetaldesign/About_Design_Rules.html"}
+  epocrafter: {title: Epocrafter sheet-metal features guide, kind: guide, read: full, link: "https://www.epocrafter.com/sheet-metal-tolerances-and-features/"}
+  atlas_holes: {title: "Atlas, hole-to-edge and hole-to-bend minimums", kind: guide, read: full, link: "https://atlasmfg.com/blog/hole-to-edge-and-hole-to-bend-distance-sheet-metal-dfm-minimums/"}
+  relief_guides: {title: "SendCutSend, Protocase and handbook advice on bend relief", kind: guide, read: extract}
+  rib_guides: {title: "Shop guides on ribs, embosses and bend gussets (DFMPro, Justway, SMLease, sheetmetal.me)", kind: guide, read: extract}
+  dfmpro_weld: {title: "DFMPro welding design guidelines, issue XVII, 2016", kind: guide, read: full, link: "https://cdn.dfmpro.com/wp-content/uploads/2016/02/DFM-Guidebook-Welding-Design-Guidelines-Issue-XVII.pdf"}
+  ec3_joints: {title: "EN 1993-1-8, bolt distances and fillet welds, from a summary page", kind: standard, read: extract, link: "https://eurocodeapplied.com/design/en1993/bolt-design-properties"}
+  kth_fatigue: {title: "KTH 2020, fatigue design guideline for welds and cut edges", kind: handbook, read: part, link: "https://kth.diva-portal.org/smash/get/diva2:1512235/FULLTEXT01.pdf"}
+  iso5817: {title: "ISO 5817:2023, weld quality levels", kind: standard, read: extract}
+  nasa_se: {title: "NASA Systems Engineering Handbook Rev 2, section 6.8", kind: handbook, read: part, link: "https://www.nasa.gov/wp-content/uploads/2018/09/nasa_systems_engineering_handbook_0.pdf"}
+  seat_thesis: {title: "Steinwall and Viippola 2014, Chalmers, lightweight seat structure", kind: design_study, read: part, link: "https://publications.lib.chalmers.se/records/fulltext/202376/202376.pdf"}
+  frame_thesis: {title: "Lindqvist and Oscarsson 2014, Chalmers, replacement for a sheet-metal frame", kind: design_study, read: part, link: "https://odr.chalmers.se/server/api/core/bitstreams/4768e69c-610d-4645-bed7-b87ff8c3854d/content"}
+  recliner_thesis: {title: "Mora Fontelles 2016, KTH, seat recliner", kind: design_study, read: part, link: "https://kth.diva-portal.org/smash/get/diva2:972462/FULLTEXT01.pdf"}
+  mcdm_review: {title: "Triantaphyllou and others 1998, multi-criteria decisions", kind: handbook, read: part, link: "https://bit.csc.lsu.edu/trianta/EditedBook_CHAPTERS/EEEE1.pdf"}
+  song_2021: {title: "Song 2021, reliability of a vehicle seat frame, Applied Sciences 11(3) 1023", kind: design_study, read: full, link: "https://www.mdpi.com/2076-3417/11/3/1023"}
+  relyence_fmea: {title: "Relyence 2020, FMEA risk assessment, printing the AIAG and VDA scales", kind: handbook, read: full, link: "https://relyence.com/wp-content/uploads/2020/09/FMEA-Risk-Assessment-White-Paper.pdf"}
+  ap_paper: {title: "Action Priority in new FMEA, IJSER 12(4) 2021, printing the same table", kind: handbook, read: part, link: "https://eprints.uklo.edu.mk/id/eprint/6566/"}
+  ford_fmea: {title: "FMEA Handbook v4.2 with robustness linkages (posted copy)", kind: oem_document, read: part}
+  seat_bracket_study: {title: Seat bracket strength study, kind: design_study, read: full, link: "https://pdfs.semanticscholar.org/7de0/8d57ec1234d8ea4fc09ad4b0008bb1d93474.pdf"}
+  engine_bracket: {title: "Engine bracket fatigue failure, 2022", kind: field_record, read: extract, link: "https://www.sciencedirect.com/science/article/abs/pii/S1350630722001649"}
+  monitor_bracket: {title: "Monitor bracket failure, 2020", kind: field_record, read: part, link: "https://link.springer.com/content/pdf/10.1007/s11668-020-00804-1.pdf"}
+  recall_18v192: {title: "Recall 18V-192, cracked seat wall-mount brackets", kind: field_record, read: full, link: "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V192-2724.PDF"}
+  recall_25v289: {title: "Recall 25V-289, seats not secured to the floor", kind: field_record, read: full, link: "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V289-3975.PDF"}
+  recall_16v250: {title: "Recall 16V-250, riser badly welded to its rail", kind: field_record, read: full, link: "https://static.nhtsa.gov/odi/rcl/2016/RCAK-16V250-2610.pdf"}
+  recall_17v599: {title: "Recall 17V-599, too little weld penetration at a belt buckle", kind: field_record, read: full, link: "https://static.nhtsa.gov/odi/rcl/2017/RCMN-17V599-8844.pdf"}
+  junker: {title: Junker test for bolt loosening, kind: guide, read: full, link: "https://en.wikipedia.org/wiki/Junker_test"}
+  weldnut_procedure: {title: Weld-nut push-out and torque test procedure, kind: guide, read: full, link: "https://compraco.com.br/en/blogs/industria/verificacoes-de-aperto-de-porca-de-solda-e-pino-de-solda-teste-e-inspecao"}
+  seat_frame_fmea: {title: "Teoh and Chi Adam 2024, FMEA of a car seat frame", kind: design_study, read: full, link: "https://iieta.org/journals/ijtdi/paper/10.18280/ijtdi.080402"}
+  jfe_corrosion: {title: "Mizuno 2018, JFE Steel, corrosion tests against real vehicles, ISIJ International 58(9)", kind: measured_study, read: part, link: "https://www.jstage.jst.go.jp/article/isijinternational/58/9/58_ISIJINT-2018-159/_pdf"}
+  iso16750_3: {title: "ISO 16750-3, 2007 and 2012 text (posted copies)", kind: standard, read: part}
+  vw80000: {title: "VW 80000, December 2022 (posted copy)", kind: oem_document, read: part}
+  success_run: {title: "Quality Digest 2023, success-run theorem", kind: guide, read: part, link: "https://www.qualitydigest.com/node/35963"}
+  ccx_manual: {title: "CalculiX manual, C3D10 and C3D4 element pages, version 2.7", kind: handbook, read: full, link: "https://web.mit.edu/calculix_v2.7/CalculiX/ccx_2.7/doc/ccx/node33.html"}
+  comsol_mesh: {title: "COMSOL, meshing for linear static problems", kind: guide, read: full, link: "https://www.comsol.com/blogs/meshing-considerations-linear-static-problems"}
+  thin_wall_compare: {title: "Engineering.com, shell or solid elements for thin parts", kind: guide, read: full, link: "https://www.engineering.com/shell-or-solid-elements-for-thin-walled-parts/"}
+  jtam_bolts: {title: "Hammami 2022, simple bolt models against a full one, JTAM", kind: design_study, read: full, link: "https://jtam.pl/pdf-150487-76342"}
+  rit_bolts: {title: "Ibrahim 2020, RIT, simple bolt models", kind: design_study, read: part, link: "https://repository.rit.edu/theses/10732"}
+  engine_bolts: {title: "Giannella and others 2021, bolt models against a hammer test, Applied Sciences 11(10) 4343", kind: measured_study, read: full, link: "https://www.mdpi.com/2076-3417/11/10/4343"}
+  enterfea_bolts: {title: "Enterfea, simple bolt model and clamp size", kind: guide, read: full, link: "https://enterfea.com/bolts-in-fea-4-simple-bolt-model/"}
+  s355mc_study: {title: "Measured S355MC, 3.5 mm sheet, PMC9694675", kind: measured_study, read: full, link: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9694675/"}
+
+items:
+  # M4: forming rules
+  rule.bend_radius: {fit: direct, sources: [ssab_355mc, hlh_bending], says: "The steel maker allows 0.2t to 0.3t for S355MC. Shop guides ask for 1t, so 1t is the safer value.", gap: "Holds for S355MC. Another steel needs its own data sheet."}
+  rule.hole_diameter: {fit: direct, differs: "Our limit is 1t. The guide asks for 1.2t.", sources: [xometry], says: "Stamping advice asks for 1.2t.", gap: "Every hole in the present parts is well above both."}
+  rule.flange_flat: {fit: direct, sources: [fabricator, protolabs], says: "Both guides give 4t."}
+  rule.hole_to_edge: {fit: direct, sources: [creo_rules, xometry], says: "Both guides give 2t.", gap: "No standard sets 2t."}
+  rule.hole_to_bend: {fit: direct, sources: [epocrafter, atlas_holes, hlh_bending], says: "Guides give 2t + R as the minimum and 2.5t + R as preferred.", gap: "Most guides measure from the bend tangent line. The owner of the rule must confirm where ours is measured from."}
+  rule.relief_width: {fit: direct, sources: [relief_guides], says: "Advice runs from 0.5t to 1.5t. Ours is the largest."}
+  rule.relief_depth: {fit: direct, sources: [relief_guides, fabricator], says: "Guides give t + R."}
+  rule.weld_length: {fit: direct, sources: [ec3_joints, kth_fatigue], says: "The KTH guideline states at least 30 mm of effective fillet weld for throats under 5 mm. The Eurocode summary gives 30 mm or 6 throats."}
+  rule.pressed_depth: {fit: similar, sources: [rib_guides], says: "Shop advice for embosses in general.", gap: "Not for one steel grade."}
+  rule.pressed_to_edge: {fit: similar, sources: [rib_guides], says: "Advice runs from 2t to 3t, with a few larger values."}
+  rule.pressed_to_bend: {fit: similar, sources: [rib_guides], says: "Shop advice gives 3t + R."}
+  rule.pressed_to_hole: {fit: similar, sources: [rib_guides], says: "Shop advice gives 3t."}
+  rule.pressed_spacing: {gap: "Engineering judgement. It uses the same distance as a hole."}
+  rule.bend_rib_reach: {fit: similar, sources: [rib_guides], says: "Shop advice for a 45 degree gusset gives 4t.", gap: "How the 4t is measured is our reading of the advice."}
+  rule.bend_rib_to_hole: {fit: similar, sources: [rib_guides], says: "Shop advice gives 8t."}
+  rule.bend_rib_to_edge: {fit: similar, sources: [rib_guides], says: "Shop advice gives 8t + R."}
+  rule.bend_rib_spacing: {gap: "Engineering judgement. It uses the same distance as a hole."}
+  rule.tool_access: {gap: "The tool size comes from the project. No general value exists."}
+  rule.weld_nut_to_edge: {fit: direct, sources: [dfmpro_weld], says: "The guide asks for more than 3 mm between a weld nut and the nearest edge.", gap: "One guide. The vehicle maker's weld standard must confirm it. We measure from a nut corner, which is the strict reading."}
+  rule.bolt_edge_distance: {fit: similar, sources: [ec3_joints], says: "1.2 hole diameters in a building-steel standard.", gap: "Read in a summary. Used as screening advice."}
+  rule.bolt_spacing: {fit: similar, sources: [ec3_joints], says: "2.2 hole diameters along the load and 2.4 across it.", gap: "Read in a summary. Used as screening advice."}
+  # M5: screening and selection
+  screen.gates_first: {fit: direct, sources: [nasa_se, seat_thesis], says: "NASA drops options that fail a must-have before any scoring. A seat thesis rejected its top scorer because it was unfit for the seat."}
+  screen.weights: {fit: similar, differs: "The weights were typed in. Nobody recorded a comparison behind them.", sources: [seat_thesis, recliner_thesis], says: "Both theses set weights by comparing criteria in pairs, one with an industry expert.", gap: "An engineer should set them by comparing the criteria in pairs."}
+  screen.structural_weights: {gap: "No recorded reason for the split between stress, stiffness and first mode."}
+  screen.mass_headroom: {gap: "No recorded reason for full mass points at 150 g under the limit."}
+  screen.stress_points: {gap: "No recorded reason for full stress points at one fifth of the limit."}
+  screen.ranking_check: {fit: direct, sources: [nasa_se, mcdm_review, frame_thesis], says: "NASA asks how firm the ranking is and to put forward every close option. A thesis kept concepts within 4% of each other.", gap: "The 4% band is one study's choice. An engineer may set another."}
+  screen.mesh_sensitivity: {fit: direct, sources: [comsol_mesh], says: "A mesh refinement study should always be made.", gap: "The 5% trigger and the 3.6 mm mesh are our choice."}
+  screen.coarse_model: {fit: direct, sources: [ccx_manual, comsol_mesh], says: "Ten-node tetrahedra suit bending. Coarse meshes give stiffness and frequency sooner than peak stress.", gap: "The 99.5th percentile stress is our choice. It is for ranking only."}
+  # M6: failure modes and ratings
+  dfmea.action_priority: {fit: direct, sources: [relyence_fmea, ap_paper], says: "The suggested priority follows the AIAG and VDA table. Two published copies agree wherever severity is 4 or more.", gap: "Check the table against a licensed handbook."}
+  dfmea.rating_scales: {fit: direct, sources: [relyence_fmea], says: "The published scale gives detection 9 to an analysis not proven against real conditions, and 2 to one that is.", gap: "The review screen does not show the scale. The ratings belong to the engineer."}
+  dfmea.failure_mode_search: {fit: direct, sources: [ford_fmea], says: "The handbook builds failure modes from a boundary diagram and five noise factors: part variation, wear, use, environment and neighbouring parts.", gap: "No boundary diagram is recorded for this part."}
+  mode.yield: {fit: similar, sources: [seat_bracket_study, seat_frame_fmea], says: "A seat frame FMEA lists bending or breaking of the frame."}
+  mode.bend_fatigue: {fit: similar, sources: [recall_18v192, engine_bracket, monitor_bracket], says: "Real brackets have cracked in service, one from a fold defect near the bend."}
+  mode.resonance: {fit: similar, sources: [iso16750_3], says: "The vibration tests in the standard cover the range where a bracket resonates."}
+  mode.bolt_loosening: {fit: similar, sources: [recall_25v289, junker], says: "Seats were recalled because damaged threads gave a false torque reading."}
+  mode.edge_tear: {fit: similar, sources: [ec3_joints], says: "The edge distance in the standard exists to prevent this."}
+  mode.hole_distortion: {fit: direct, sources: [fabricator], says: "The guide shows holes near a bend being pulled out of shape."}
+  mode.bend_crack: {fit: direct, sources: [ssab_edges], says: "The steel maker links bend cracks to burrs and rough edges on the outside of the bend."}
+  mode.springback: {gap: "Engineering judgement. No published case was found."}
+  mode.edge_corrosion: {fit: similar, sources: [seat_frame_fmea, jfe_corrosion], says: "A seat frame FMEA lists corrosion, and real vehicles show it where steel sheets overlap."}
+  mode.wrong_part: {gap: "Two seat recalls show it for seats. No case was looked up for this kind of bracket."}
+  mode.weld_nut: {fit: similar, sources: [weldnut_procedure, recall_17v599, dfmpro_weld], says: "Seat tracks were recalled for too little weld penetration.", gap: "A welding guide asks for more than 3 mm from the nut to an edge. A project that gives its nut size gets this check."}
+  mode.weld_crack: {fit: direct, sources: [kth_fatigue], says: "The guideline treats weld ends and toes as the usual start of fatigue cracks."}
+  mode.weld_fusion: {fit: direct, sources: [recall_16v250, recall_17v599], says: "Two seat recalls were for a bad weld and for too little penetration."}
+  mode.weld_distortion: {gap: "Engineering judgement. No published case was found."}
+  mode.pressed_split: {gap: "Engineering judgement. No published case was found."}
+  mode.pressed_shallow: {gap: "Engineering judgement. No published case was found."}
+  mode.pressed_warp: {gap: "Engineering judgement. No published case was found."}
+  # M7: common tests and sample sizes
+  test.random_vibration: {fit: direct, sources: [iso16750_3], says: "Test IV, 8 hours per axis.", gap: "The 2023 edition was not available."}
+  test.mechanical_shock: {fit: direct, sources: [vw80000, iso16750_3], says: "Both give 500 m/s2 for 6 ms, 10 times in each direction."}
+  test.load_unload: {gap: "Common practice. No published method was found for this part."}
+  test.first_article: {gap: "Common practice. The drawing sets the tolerances."}
+  test.steel_coupons: {fit: direct, sources: [ssab_355mc], says: "The data sheet gives the yield, tensile and elongation values to check against."}
+  test.weld_inspection: {fit: direct, sources: [iso5817], says: "The standard sets quality levels B, C and D.", gap: "Only the scope was read. No level is chosen."}
+  test.pressed_inspection: {gap: "Engineering judgement. No thinning limit is chosen."}
+  test.sample_sizes: {fit: direct, sources: [success_run], says: "With no failures, 22 parts show 90% reliability at 90% confidence.", gap: "Our samples of 3 and 5 show much less. See the sample check."}
+  # M8: simulation set-up
+  cae.element: {fit: direct, sources: [ccx_manual, thin_wall_compare], says: "The CalculiX manual recommends the ten-node element and warns that the four-node one is too stiff."}
+  cae.mesh_size: {fit: direct, sources: [comsol_mesh], says: "No fixed size is right for every part. The size must be proven with a finer mesh.", gap: "No finer-mesh repeat of the 2.0 mm mesh is recorded."}
+  cae.hole_elements: {fit: direct, sources: [comsol_mesh], says: "Two second-order elements per quarter circle keep the shape error under 0.1%, which is 8 around a hole. Ours is 16."}
+  cae.bend_elements: {fit: direct, sources: [comsol_mesh, thin_wall_compare], says: "Three across the bend is enough for its shape.", gap: "It is coarse for the peak stress. Repeat a finer bend before quoting a peak."}
+  cae.thickness_elements: {fit: direct, sources: [thin_wall_compare], says: "One second-order element through the thickness was enough in plate bending. Ours is two."}
+  cae.quality: {gap: "The 0.2 Jacobian and aspect ratio of 10 are common defaults. No source is recorded."}
+  cae.bolt_clamp: {fit: direct, sources: [engine_bolts, jtam_bolts, rit_bolts, enterfea_bolts], says: "Simple bolt models matched a tested full model below 2000 Hz. They are wrong near the hole, and one rigid model put a mode 63% out.", gap: "The clamp should be the washer size. Preload and slip are not modelled."}
+  cae.material: {fit: similar, sources: [ssab_355mc, s355mc_study], says: "Measured 3.5 mm sheet gave 380 MPa yield and 470 MPa tensile.", gap: "No approved stress-strain curve, so crash cases stay screening only."}
+  cae.thickness: {fit: direct, differs: "Decks use the nominal thickness unless a run says otherwise.", sources: [is1852, en10051, song_2021], says: "IS 1852 allows 3.2 mm sheet to vary by 0.25 mm in coils up to 1250 mm wide, 0.30 mm up to 1550 mm and 0.35 mm above that. EN 10051 allows 0.25 to 0.31 mm. A seat frame study found 10% to 26% failure probability when thickness scatter was ignored.", gap: "The ordered thickness tolerance is not known."}

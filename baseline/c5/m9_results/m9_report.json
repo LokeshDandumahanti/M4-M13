@@ -1,0 +1,291 @@
+{
+  "schema_name": "vaiper.m9_case_report",
+  "schema_version": "1.0.0",
+  "run_id": "c5-v3-20261222",
+  "concept_id": "C5_gusseted_L_2p8",
+  "created_at": "2026-12-22T05:56:58.340322Z",
+  "plan_sha256": "8f5562782e4d05e98c8ac94b79d08975de582ef001f8cd66ff6d77d3ef73191d",
+  "deck_manifest_sha256": "6a23909c676df5b44cc7b5d3dc12c8158178d46f6247454b7355449e25a70891",
+  "summary": {
+    "cases": 8,
+    "solver_completed": 8,
+    "acceptance_incomplete": 1,
+    "acceptance_pass": 3,
+    "acceptance_not_configured": 4
+  },
+  "cases": [
+    {
+      "dvp_id": "DVP-04-WORK",
+      "load_case_id": "PER_WORK",
+      "analysis_type": "linear_static",
+      "req_ids": [
+        "SRB-PER-001"
+      ],
+      "screening_only": false,
+      "evidence_id": "3ba4c0ceb76943f19bec444df46112f2",
+      "solver_status": "COMPLETED",
+      "model_currency": "CURRENT",
+      "numeric_results": {
+        "max_von_mises_MPa": 59.16534798060846,
+        "max_displacement_mm": 0.006104,
+        "residual_displacement_mm": 0.0
+      },
+      "numeric_units": {
+        "max_von_mises_MPa": "MPa",
+        "max_displacement_mm": "mm",
+        "residual_displacement_mm": "mm"
+      },
+      "criteria": [
+        {
+          "metric": "max_von_mises_MPa",
+          "operator": "<",
+          "limit": 355.0,
+          "unit": "MPa",
+          "value": 59.16534798060846,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "metric": "residual_displacement_mm",
+          "operator": "<=",
+          "limit": 0.1,
+          "unit": "mm",
+          "value": 0.0,
+          "status": "NOT_EVALUATED",
+          "reason": "The elastic material model cannot predict permanent deformation."
+        }
+      ],
+      "acceptance_outcome": "INCOMPLETE",
+      "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+      "notes": []
+    },
+    {
+      "dvp_id": "DVP-04-STIFF-Z",
+      "load_case_id": "PER_STIFF_Z",
+      "analysis_type": "linear_static",
+      "req_ids": [
+        "SRB-PER-005"
+      ],
+      "screening_only": false,
+      "evidence_id": "7484bbfa83d74c22bce7be5a41b99aff",
+      "solver_status": "COMPLETED",
+      "model_currency": "CURRENT",
+      "numeric_results": {
+        "max_von_mises_MPa": 557.63,
+        "max_displacement_mm": 0.160205,
+        "vertical_stiffness_kN_mm": 10.604598938840203
+      },
+      "numeric_units": {
+        "max_von_mises_MPa": "MPa",
+        "max_displacement_mm": "mm",
+        "vertical_stiffness_kN_mm": "kN/mm"
+      },
+      "criteria": [
+        {
+          "metric": "vertical_stiffness_kN_mm",
+          "operator": ">=",
+          "limit": 5.0,
+          "unit": "kN/mm",
+          "value": 10.604598938840203,
+          "status": "PASS",
+          "reason": ""
+        }
+      ],
+      "acceptance_outcome": "PASS",
+      "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+      "notes": []
+    },
+    {
+      "dvp_id": "DVP-04-STIFF-X",
+      "load_case_id": "PER_STIFF_X",
+      "analysis_type": "linear_static",
+      "req_ids": [
+        "SRB-PER-005"
+      ],
+      "screening_only": false,
+      "evidence_id": "a68674dc559946cf884d4ab0c5ace004",
+      "solver_status": "COMPLETED",
+      "model_currency": "CURRENT",
+      "numeric_results": {
+        "max_von_mises_MPa": 964.057,
+        "max_displacement_mm": 0.270741,
+        "fore_aft_stiffness_kN_mm": 4.206035155724246
+      },
+      "numeric_units": {
+        "max_von_mises_MPa": "MPa",
+        "max_displacement_mm": "mm",
+        "fore_aft_stiffness_kN_mm": "kN/mm"
+      },
+      "criteria": [
+        {
+          "metric": "fore_aft_stiffness_kN_mm",
+          "operator": ">=",
+          "limit": 2.0,
+          "unit": "kN/mm",
+          "value": 4.206035155724246,
+          "status": "PASS",
+          "reason": ""
+        }
+      ],
+      "acceptance_outcome": "PASS",
+      "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+      "notes": []
+    },
+    {
+      "dvp_id": "DVP-05-LC1",
+      "load_case_id": "LC1",
+      "analysis_type": "nonlinear_static",
+      "req_ids": [
+        "SRB-REG-001",
+        "SRB-SAF-001",
+        "SRB-SAF-002",
+        "SRB-SAF-008",
+        "SRB-SAF-009"
+      ],
+      "screening_only": true,
+      "evidence_id": "425fe0e645634a76813f13918dce0cc6",
+      "solver_status": "COMPLETED",
+      "model_currency": "CURRENT",
+      "numeric_results": {
+        "max_von_mises_MPa": 1173.044,
+        "max_displacement_mm": 0.374824
+      },
+      "numeric_units": {
+        "max_von_mises_MPa": "MPa",
+        "max_displacement_mm": "mm"
+      },
+      "criteria": [],
+      "acceptance_outcome": "NOT_CONFIGURED",
+      "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+      "notes": [
+        "No numeric acceptance checks are configured for this case.",
+        "Screening evidence only. Use the linked installed-system or physical activity for sign-off."
+      ]
+    },
+    {
+      "dvp_id": "DVP-05-LC2",
+      "load_case_id": "LC2",
+      "analysis_type": "nonlinear_static",
+      "req_ids": [
+        "SRB-REG-001",
+        "SRB-SAF-001",
+        "SRB-SAF-002",
+        "SRB-SAF-008"
+      ],
+      "screening_only": true,
+      "evidence_id": "19ae6039f3864da08948b981df28b403",
+      "solver_status": "COMPLETED",
+      "model_currency": "CURRENT",
+      "numeric_results": {
+        "max_von_mises_MPa": 1204.98,
+        "max_displacement_mm": 0.375572
+      },
+      "numeric_units": {
+        "max_von_mises_MPa": "MPa",
+        "max_displacement_mm": "mm"
+      },
+      "criteria": [],
+      "acceptance_outcome": "NOT_CONFIGURED",
+      "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+      "notes": [
+        "No numeric acceptance checks are configured for this case.",
+        "Screening evidence only. Use the linked installed-system or physical activity for sign-off."
+      ]
+    },
+    {
+      "dvp_id": "DVP-05-LC4",
+      "load_case_id": "LC4",
+      "analysis_type": "nonlinear_static",
+      "req_ids": [
+        "SRB-REG-002",
+        "SRB-SAF-001",
+        "SRB-SAF-002",
+        "SRB-SAF-003",
+        "SRB-SAF-005",
+        "SRB-SAF-007"
+      ],
+      "screening_only": true,
+      "evidence_id": "4a6099385eb84d80b5653af56fb80af3",
+      "solver_status": "COMPLETED",
+      "model_currency": "CURRENT",
+      "numeric_results": {
+        "max_von_mises_MPa": 13048.684,
+        "max_displacement_mm": 3.965569
+      },
+      "numeric_units": {
+        "max_von_mises_MPa": "MPa",
+        "max_displacement_mm": "mm"
+      },
+      "criteria": [],
+      "acceptance_outcome": "NOT_CONFIGURED",
+      "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+      "notes": [
+        "No numeric acceptance checks are configured for this case.",
+        "Screening evidence only. Use the linked installed-system or physical activity for sign-off."
+      ]
+    },
+    {
+      "dvp_id": "DVP-05-LC7",
+      "load_case_id": "LC7",
+      "analysis_type": "nonlinear_static",
+      "req_ids": [
+        "SRB-SAF-001",
+        "SRB-SAF-002",
+        "SRB-SAF-006"
+      ],
+      "screening_only": true,
+      "evidence_id": "5859d20db03f4709ac4a95387428469d",
+      "solver_status": "COMPLETED",
+      "model_currency": "CURRENT",
+      "numeric_results": {
+        "max_von_mises_MPa": 1761.495,
+        "max_displacement_mm": 0.561936
+      },
+      "numeric_units": {
+        "max_von_mises_MPa": "MPa",
+        "max_displacement_mm": "mm"
+      },
+      "criteria": [],
+      "acceptance_outcome": "NOT_CONFIGURED",
+      "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+      "notes": [
+        "No numeric acceptance checks are configured for this case.",
+        "Screening evidence only. Use the linked installed-system or physical activity for sign-off."
+      ]
+    },
+    {
+      "dvp_id": "DVP-06-MODAL",
+      "load_case_id": "PER_MODAL",
+      "analysis_type": "modal",
+      "req_ids": [
+        "SRB-PER-006"
+      ],
+      "screening_only": true,
+      "evidence_id": "b7fbe6cf5d264be1af9fd708607d8d74",
+      "solver_status": "COMPLETED",
+      "model_currency": "CURRENT",
+      "numeric_results": {
+        "first_frequency_Hz": 22.426
+      },
+      "numeric_units": {
+        "first_frequency_Hz": "Hz"
+      },
+      "criteria": [
+        {
+          "metric": "first_frequency_Hz",
+          "operator": ">=",
+          "limit": 20.0,
+          "unit": "Hz",
+          "value": 22.426,
+          "status": "PASS",
+          "reason": ""
+        }
+      ],
+      "acceptance_outcome": "PASS",
+      "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+      "notes": [
+        "Screening evidence only. Use the linked installed-system or physical activity for sign-off."
+      ]
+    }
+  ]
+}

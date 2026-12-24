@@ -1,0 +1,845 @@
+{
+  "source_run": "c7b-full",
+  "case_id": "PER_STIFF_Z",
+  "status": "NOT_CONVERGED",
+  "started_at": "2026-12-24T07:50:34.112935+00:00",
+  "levels": [
+    {
+      "index": 1,
+      "run_id": "c7b-full-fea-122834-l1",
+      "mesh_size_mm": 4.8,
+      "node_count": 24512,
+      "element_count": 12866,
+      "mesh_sha256": "492914d52fde1d956129132723e7cb2c258dc9412221c5adf89dfa2f0112505b",
+      "metrics": {
+        "max_displacement_mm": 0.17574115155447742,
+        "von_mises_p99_MPa": 141.34840434226626,
+        "max_von_mises_MPa": 367.0354083615912
+      },
+      "solver_peak_rss_mb": 191.11328125,
+      "record_file": "verification_evidence/850ec03a5b1d4b00848a359ec3231f2e.json",
+      "field_provenance": {
+        "deck": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+        "source_files": [
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+            "modified_ns": 1798095525235698500,
+            "bytes": 1601
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_mesh.inp",
+            "modified_ns": 1798095525193836700,
+            "bytes": 1889638
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_sets.inp",
+            "modified_ns": 1798095525221689100,
+            "bytes": 30116
+          }
+        ],
+        "result_file": {
+          "path": "verification_evidence/850ec03a5b1d4b00848a359ec3231f2e.frd",
+          "modified_ns": 1798095573731828800,
+          "bytes": 6909523
+        },
+        "evidence": {
+          "path": "verification_evidence/850ec03a5b1d4b00848a359ec3231f2e.json",
+          "id": "850ec03a5b1d4b00848a359ec3231f2e",
+          "recorded_at": "2026-12-24T06:58:45.716468+00:00",
+          "solver_result": {
+            "job_name": "C7b_sloped_L_3p2_PER_STIFF_Z",
+            "ccx_available": true,
+            "return_code": 0,
+            "completed": true,
+            "execution_status": "COMPLETED",
+            "material_status": "UNVALIDATED",
+            "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+            "eigenvalues_hz": [],
+            "max_displacement_mm": 0.137196,
+            "displacement_vector_mm": [
+              0.1033757,
+              -0.0003855304,
+              0.09019937
+            ],
+            "residual_displacement_mm": null,
+            "max_von_mises_MPa": 324.197,
+            "max_plastic_strain": null,
+            "acceptance_status": "EXPLORATORY_ONLY",
+            "acceptance_results": [
+              {
+                "metric": "vertical_stiffness_kN_mm",
+                "value": 11.086551934897107,
+                "operator": ">=",
+                "limit": 5.0,
+                "unit": "kN/mm",
+                "status": "PASS"
+              }
+            ],
+            "message": "       0\r\n   concentrated loads:            6\r\n   single point constraints:         2229\r\n   multiple point constraints:         2224\r\n   terms in all multiple point constraints:        13339\r\n   tie constraints:            0\r\n   dependent nodes tied by cyclic constraints:            0\r\n   dependent nodes in pre-tension constraints:            0\r\n\r\n   sets:           12\r\n   terms in all sets:        66667\r\n\r\n   materials:            1\r\n   constants per material and temperature:            2\r\n   temperature points per material:            1\r\n   plastic data points per material:            0\r\n\r\n   orientations:            0\r\n   amplitudes:            2\r\n   data points in all amplitudes:            2\r\n   print requests:            2\r\n   transformations:            0\r\n   property cards:            0\r\n\r\n\r\n STEP            1\r\n\r\n Static analysis was selected\r\n\r\n\r\n Job finished\r\n\r\n________________________________________\n\nTotal CalculiX Time: 47.641138\n________________________________________\n"
+          },
+          "verified_input_hashes": {
+            "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp": "93d3f9c2459007eae340e3ca74673dec20cf79a8da7281a003bd712290d1e103",
+            "m8_cae/C7b_sloped_L_3p2_mesh.inp": "492914d52fde1d956129132723e7cb2c258dc9412221c5adf89dfa2f0112505b",
+            "m8_cae/C7b_sloped_L_3p2_sets.inp": "a4eac306263815e58da7b3432f8c13245453ab30da1f14fda287b69a20c609dc"
+          },
+          "plan_sha256": "66632d6a7843effd71b3dbe79871e137baf46743c37c3348a2db93c588aae59b",
+          "execution": {
+            "static_solver": "ITERATIVE CHOLESKY",
+            "deck_file": "verification_evidence/850ec03a5b1d4b00848a359ec3231f2e.inp",
+            "deck_sha256": "da7dc23c4c2d0919086e352f6e8faf186d4cdc50809fa0c23e4053ed2182f2bc"
+          }
+        }
+      },
+      "sop_deviations": [
+        "SOP hole perimeter elements 15 < required 16",
+        "SOP estimated elements through thickness 0.666667 < required 2"
+      ],
+      "status": "COMPLETED"
+    },
+    {
+      "index": 2,
+      "run_id": "c7b-full-fea-122834-l2",
+      "mesh_size_mm": 4,
+      "node_count": 31596,
+      "element_count": 16811,
+      "mesh_sha256": "2b27f67b60c594c862b0b4102bb29f7867990ec9be0ba4cb763ddc0503fe09eb",
+      "metrics": {
+        "max_displacement_mm": 0.17738760096315287,
+        "von_mises_p99_MPa": 148.6280486993671,
+        "max_von_mises_MPa": 375.46705050141213
+      },
+      "solver_peak_rss_mb": 201.671875,
+      "record_file": "verification_evidence/684706c42da847499da2d48b5198178a.json",
+      "field_provenance": {
+        "deck": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+        "source_files": [
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+            "modified_ns": 1798095579323866700,
+            "bytes": 1601
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_mesh.inp",
+            "modified_ns": 1798095579247181400,
+            "bytes": 2478955
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_sets.inp",
+            "modified_ns": 1798095579261974300,
+            "bytes": 39040
+          }
+        ],
+        "result_file": {
+          "path": "verification_evidence/684706c42da847499da2d48b5198178a.frd",
+          "modified_ns": 1798095621361022600,
+          "bytes": 8936016
+        },
+        "evidence": {
+          "path": "verification_evidence/684706c42da847499da2d48b5198178a.json",
+          "id": "684706c42da847499da2d48b5198178a",
+          "recorded_at": "2026-12-24T06:59:39.595374+00:00",
+          "solver_result": {
+            "job_name": "C7b_sloped_L_3p2_PER_STIFF_Z",
+            "ccx_available": true,
+            "return_code": 0,
+            "completed": true,
+            "execution_status": "COMPLETED",
+            "material_status": "UNVALIDATED",
+            "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+            "eigenvalues_hz": [],
+            "max_displacement_mm": 0.1388,
+            "displacement_vector_mm": [
+              0.1047126,
+              -0.0001569234,
+              0.09110823
+            ],
+            "residual_displacement_mm": null,
+            "max_von_mises_MPa": 356.254,
+            "max_plastic_strain": null,
+            "acceptance_status": "EXPLORATORY_ONLY",
+            "acceptance_results": [
+              {
+                "metric": "vertical_stiffness_kN_mm",
+                "value": 10.975956837269257,
+                "operator": ">=",
+                "limit": 5.0,
+                "unit": "kN/mm",
+                "status": "PASS"
+              }
+            ],
+            "message": "       0\r\n   concentrated loads:            6\r\n   single point constraints:         2958\r\n   multiple point constraints:         2953\r\n   terms in all multiple point constraints:        17713\r\n   tie constraints:            0\r\n   dependent nodes tied by cyclic constraints:            0\r\n   dependent nodes in pre-tension constraints:            0\r\n\r\n   sets:           12\r\n   terms in all sets:        85991\r\n\r\n   materials:            1\r\n   constants per material and temperature:            2\r\n   temperature points per material:            1\r\n   plastic data points per material:            0\r\n\r\n   orientations:            0\r\n   amplitudes:            2\r\n   data points in all amplitudes:            2\r\n   print requests:            2\r\n   transformations:            0\r\n   property cards:            0\r\n\r\n\r\n STEP            1\r\n\r\n Static analysis was selected\r\n\r\n\r\n Job finished\r\n\r\n________________________________________\n\nTotal CalculiX Time: 41.582542\n________________________________________\n"
+          },
+          "verified_input_hashes": {
+            "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp": "93d3f9c2459007eae340e3ca74673dec20cf79a8da7281a003bd712290d1e103",
+            "m8_cae/C7b_sloped_L_3p2_mesh.inp": "2b27f67b60c594c862b0b4102bb29f7867990ec9be0ba4cb763ddc0503fe09eb",
+            "m8_cae/C7b_sloped_L_3p2_sets.inp": "2beb2f60b739ad284807aef516567f30b79cb178fbe5e043153ab9373c6d9a79"
+          },
+          "plan_sha256": "66632d6a7843effd71b3dbe79871e137baf46743c37c3348a2db93c588aae59b",
+          "execution": {
+            "static_solver": "ITERATIVE CHOLESKY",
+            "deck_file": "verification_evidence/684706c42da847499da2d48b5198178a.inp",
+            "deck_sha256": "da7dc23c4c2d0919086e352f6e8faf186d4cdc50809fa0c23e4053ed2182f2bc"
+          }
+        }
+      },
+      "sop_deviations": [
+        "SOP estimated elements through thickness 0.8 < required 2"
+      ],
+      "status": "COMPLETED"
+    },
+    {
+      "index": 3,
+      "run_id": "c7b-full-fea-122834-l3",
+      "mesh_size_mm": 3.2,
+      "node_count": 44346,
+      "element_count": 23809,
+      "mesh_sha256": "32e92d101eee67f3e9e81331ea99c96ed32a96b72ba94923cd3fbe48d6bc7f6f",
+      "metrics": {
+        "max_displacement_mm": 0.18146892734020512,
+        "von_mises_p99_MPa": 146.60966839262275,
+        "max_von_mises_MPa": 437.5627850034552
+      },
+      "solver_peak_rss_mb": 261.71875,
+      "record_file": "verification_evidence/a871d7ccc1594ea2b5c119c52ff99d00.json",
+      "field_provenance": {
+        "deck": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+        "source_files": [
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+            "modified_ns": 1798095629574402500,
+            "bytes": 1601
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_mesh.inp",
+            "modified_ns": 1798095629515846000,
+            "bytes": 3522736
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_sets.inp",
+            "modified_ns": 1798095629547894100,
+            "bytes": 54875
+          }
+        ],
+        "result_file": {
+          "path": "verification_evidence/a871d7ccc1594ea2b5c119c52ff99d00.frd",
+          "modified_ns": 1798095695646678800,
+          "bytes": 12569750
+        },
+        "evidence": {
+          "path": "verification_evidence/a871d7ccc1594ea2b5c119c52ff99d00.json",
+          "id": "a871d7ccc1594ea2b5c119c52ff99d00",
+          "recorded_at": "2026-12-24T07:00:29.900381+00:00",
+          "solver_result": {
+            "job_name": "C7b_sloped_L_3p2_PER_STIFF_Z",
+            "ccx_available": true,
+            "return_code": 0,
+            "completed": true,
+            "execution_status": "COMPLETED",
+            "material_status": "UNVALIDATED",
+            "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+            "eigenvalues_hz": [],
+            "max_displacement_mm": 0.141874,
+            "displacement_vector_mm": [
+              0.1069662,
+              0.0002341748,
+              0.0932007
+            ],
+            "residual_displacement_mm": null,
+            "max_von_mises_MPa": 434.461,
+            "max_plastic_strain": null,
+            "acceptance_status": "EXPLORATORY_ONLY",
+            "acceptance_results": [
+              {
+                "metric": "vertical_stiffness_kN_mm",
+                "value": 10.72953314728323,
+                "operator": ">=",
+                "limit": 5.0,
+                "unit": "kN/mm",
+                "status": "PASS"
+              }
+            ],
+            "message": "       0\r\n   concentrated loads:            6\r\n   single point constraints:         4437\r\n   multiple point constraints:         4432\r\n   terms in all multiple point constraints:        26587\r\n   tie constraints:            0\r\n   dependent nodes tied by cyclic constraints:            0\r\n   dependent nodes in pre-tension constraints:            0\r\n\r\n   sets:           12\r\n   terms in all sets:       120730\r\n\r\n   materials:            1\r\n   constants per material and temperature:            2\r\n   temperature points per material:            1\r\n   plastic data points per material:            0\r\n\r\n   orientations:            0\r\n   amplitudes:            2\r\n   data points in all amplitudes:            2\r\n   print requests:            2\r\n   transformations:            0\r\n   property cards:            0\r\n\r\n\r\n STEP            1\r\n\r\n Static analysis was selected\r\n\r\n\r\n Job finished\r\n\r\n________________________________________\n\nTotal CalculiX Time: 65.461610\n________________________________________\n"
+          },
+          "verified_input_hashes": {
+            "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp": "93d3f9c2459007eae340e3ca74673dec20cf79a8da7281a003bd712290d1e103",
+            "m8_cae/C7b_sloped_L_3p2_mesh.inp": "32e92d101eee67f3e9e81331ea99c96ed32a96b72ba94923cd3fbe48d6bc7f6f",
+            "m8_cae/C7b_sloped_L_3p2_sets.inp": "aa7411ad9779eee9ad610508f6551bdcbde5f673d9299d42ea563b36de61f718"
+          },
+          "plan_sha256": "66632d6a7843effd71b3dbe79871e137baf46743c37c3348a2db93c588aae59b",
+          "execution": {
+            "static_solver": "ITERATIVE CHOLESKY",
+            "deck_file": "verification_evidence/a871d7ccc1594ea2b5c119c52ff99d00.inp",
+            "deck_sha256": "da7dc23c4c2d0919086e352f6e8faf186d4cdc50809fa0c23e4053ed2182f2bc"
+          }
+        }
+      },
+      "sop_deviations": [
+        "SOP estimated elements through thickness 1 < required 2"
+      ],
+      "status": "COMPLETED"
+    },
+    {
+      "index": 4,
+      "run_id": "c7b-full-fea-122834-l4",
+      "mesh_size_mm": 2.8,
+      "node_count": 56112,
+      "element_count": 30639,
+      "mesh_sha256": "789522362a361d0ce622d160d262def19f94c90b5d07edf0a71644d875baaa3b",
+      "metrics": {
+        "max_displacement_mm": 0.1785249611111365,
+        "von_mises_p99_MPa": 146.5278457351747,
+        "max_von_mises_MPa": 346.7980386509993
+      },
+      "solver_peak_rss_mb": 305.1171875,
+      "record_file": "verification_evidence/59f9295086184daeb2acfe9d4914cd01.json",
+      "field_provenance": {
+        "deck": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+        "source_files": [
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+            "modified_ns": 1798095707898849600,
+            "bytes": 1601
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_mesh.inp",
+            "modified_ns": 1798095707841978400,
+            "bytes": 4518170
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_sets.inp",
+            "modified_ns": 1798095707868423200,
+            "bytes": 69750
+          }
+        ],
+        "result_file": {
+          "path": "verification_evidence/59f9295086184daeb2acfe9d4914cd01.frd",
+          "modified_ns": 1798095803990573700,
+          "bytes": 15972532
+        },
+        "evidence": {
+          "path": "verification_evidence/59f9295086184daeb2acfe9d4914cd01.json",
+          "id": "59f9295086184daeb2acfe9d4914cd01",
+          "recorded_at": "2026-12-24T07:01:48.269814+00:00",
+          "solver_result": {
+            "job_name": "C7b_sloped_L_3p2_PER_STIFF_Z",
+            "ccx_available": true,
+            "return_code": 0,
+            "completed": true,
+            "execution_status": "COMPLETED",
+            "material_status": "UNVALIDATED",
+            "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+            "eigenvalues_hz": [],
+            "max_displacement_mm": 0.139515,
+            "displacement_vector_mm": [
+              0.1051661,
+              -0.0001744254,
+              0.09167643
+            ],
+            "residual_displacement_mm": null,
+            "max_von_mises_MPa": 378.697,
+            "max_plastic_strain": null,
+            "acceptance_status": "EXPLORATORY_ONLY",
+            "acceptance_results": [
+              {
+                "metric": "vertical_stiffness_kN_mm",
+                "value": 10.907929115477119,
+                "operator": ">=",
+                "limit": 5.0,
+                "unit": "kN/mm",
+                "status": "PASS"
+              }
+            ],
+            "message": "       0\r\n   concentrated loads:            6\r\n   single point constraints:         5619\r\n   multiple point constraints:         5614\r\n   terms in all multiple point constraints:        33679\r\n   tie constraints:            0\r\n   dependent nodes tied by cyclic constraints:            0\r\n   dependent nodes in pre-tension constraints:            0\r\n\r\n   sets:           12\r\n   terms in all sets:       153024\r\n\r\n   materials:            1\r\n   constants per material and temperature:            2\r\n   temperature points per material:            1\r\n   plastic data points per material:            0\r\n\r\n   orientations:            0\r\n   amplitudes:            2\r\n   data points in all amplitudes:            2\r\n   print requests:            2\r\n   transformations:            0\r\n   property cards:            0\r\n\r\n\r\n STEP            1\r\n\r\n Static analysis was selected\r\n\r\n\r\n Job finished\r\n\r\n________________________________________\n\nTotal CalculiX Time: 95.446335\n________________________________________\n"
+          },
+          "verified_input_hashes": {
+            "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp": "93d3f9c2459007eae340e3ca74673dec20cf79a8da7281a003bd712290d1e103",
+            "m8_cae/C7b_sloped_L_3p2_mesh.inp": "789522362a361d0ce622d160d262def19f94c90b5d07edf0a71644d875baaa3b",
+            "m8_cae/C7b_sloped_L_3p2_sets.inp": "e26c8342dcadc5b3a33f7f643531895346f38c5e19910e05233402f22499415c"
+          },
+          "plan_sha256": "66632d6a7843effd71b3dbe79871e137baf46743c37c3348a2db93c588aae59b",
+          "execution": {
+            "static_solver": "ITERATIVE CHOLESKY",
+            "deck_file": "verification_evidence/59f9295086184daeb2acfe9d4914cd01.inp",
+            "deck_sha256": "da7dc23c4c2d0919086e352f6e8faf186d4cdc50809fa0c23e4053ed2182f2bc"
+          }
+        }
+      },
+      "sop_deviations": [
+        "SOP estimated elements through thickness 1.14286 < required 2"
+      ],
+      "status": "COMPLETED"
+    },
+    {
+      "index": 5,
+      "run_id": "c7b-full-fea-122834-l5",
+      "mesh_size_mm": 2.4,
+      "node_count": 73444,
+      "element_count": 40706,
+      "mesh_sha256": "4392fe2ef906ac9890c28c0725065bde6b1042522dcd56e5c354e06b2fbd0137",
+      "metrics": {
+        "max_displacement_mm": 0.17981395054149052,
+        "von_mises_p99_MPa": 143.7441093385408,
+        "max_von_mises_MPa": 374.38319765415486
+      },
+      "solver_peak_rss_mb": 314.125,
+      "record_file": "verification_evidence/0bb9a10fefd740acb4853388ce68c636.json",
+      "field_provenance": {
+        "deck": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+        "source_files": [
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+            "modified_ns": 1798095823332603800,
+            "bytes": 1601
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_mesh.inp",
+            "modified_ns": 1798095823280605400,
+            "bytes": 5979807
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_sets.inp",
+            "modified_ns": 1798095823312960500,
+            "bytes": 92288
+          }
+        ],
+        "result_file": {
+          "path": "verification_evidence/0bb9a10fefd740acb4853388ce68c636.frd",
+          "modified_ns": 1798095947427150700,
+          "bytes": 20985827
+        },
+        "evidence": {
+          "path": "verification_evidence/0bb9a10fefd740acb4853388ce68c636.json",
+          "id": "0bb9a10fefd740acb4853388ce68c636",
+          "recorded_at": "2026-12-24T07:03:43.682794+00:00",
+          "solver_result": {
+            "job_name": "C7b_sloped_L_3p2_PER_STIFF_Z",
+            "ccx_available": true,
+            "return_code": 0,
+            "completed": true,
+            "execution_status": "COMPLETED",
+            "material_status": "UNVALIDATED",
+            "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+            "eigenvalues_hz": [],
+            "max_displacement_mm": 0.140596,
+            "displacement_vector_mm": [
+              0.1060024,
+              -0.0001315118,
+              0.09236194
+            ],
+            "residual_displacement_mm": null,
+            "max_von_mises_MPa": 415.655,
+            "max_plastic_strain": null,
+            "acceptance_status": "EXPLORATORY_ONLY",
+            "acceptance_results": [
+              {
+                "metric": "vertical_stiffness_kN_mm",
+                "value": 10.826970503218101,
+                "operator": ">=",
+                "limit": 5.0,
+                "unit": "kN/mm",
+                "status": "PASS"
+              }
+            ],
+            "message": "      0\r\n   concentrated loads:            6\r\n   single point constraints:         7593\r\n   multiple point constraints:         7588\r\n   terms in all multiple point constraints:        45523\r\n   tie constraints:            0\r\n   dependent nodes tied by cyclic constraints:            0\r\n   dependent nodes in pre-tension constraints:            0\r\n\r\n   sets:           12\r\n   terms in all sets:       201005\r\n\r\n   materials:            1\r\n   constants per material and temperature:            2\r\n   temperature points per material:            1\r\n   plastic data points per material:            0\r\n\r\n   orientations:            0\r\n   amplitudes:            2\r\n   data points in all amplitudes:            2\r\n   print requests:            2\r\n   transformations:            0\r\n   property cards:            0\r\n\r\n\r\n STEP            1\r\n\r\n Static analysis was selected\r\n\r\n\r\n Job finished\r\n\r\n________________________________________\n\nTotal CalculiX Time: 123.488211\n________________________________________\n"
+          },
+          "verified_input_hashes": {
+            "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp": "93d3f9c2459007eae340e3ca74673dec20cf79a8da7281a003bd712290d1e103",
+            "m8_cae/C7b_sloped_L_3p2_mesh.inp": "4392fe2ef906ac9890c28c0725065bde6b1042522dcd56e5c354e06b2fbd0137",
+            "m8_cae/C7b_sloped_L_3p2_sets.inp": "d8b9df0286a91f06f1d26f11c7c4d6e60eb3c95f381b308a842d020f87d8c877"
+          },
+          "plan_sha256": "66632d6a7843effd71b3dbe79871e137baf46743c37c3348a2db93c588aae59b",
+          "execution": {
+            "static_solver": "ITERATIVE CHOLESKY",
+            "deck_file": "verification_evidence/0bb9a10fefd740acb4853388ce68c636.inp",
+            "deck_sha256": "da7dc23c4c2d0919086e352f6e8faf186d4cdc50809fa0c23e4053ed2182f2bc"
+          }
+        }
+      },
+      "sop_deviations": [
+        "SOP estimated elements through thickness 1.33333 < required 2"
+      ],
+      "status": "COMPLETED"
+    },
+    {
+      "index": 6,
+      "run_id": "c7b-full-fea-122834-l6",
+      "mesh_size_mm": 2,
+      "node_count": 107079,
+      "element_count": 60634,
+      "mesh_sha256": "e95234fd97540dded673ae6cd16ceacfb12b80574446007b7c2ec5fdb2775582",
+      "metrics": {
+        "max_displacement_mm": 0.17940265056599988,
+        "von_mises_p99_MPa": 142.72893774521427,
+        "max_von_mises_MPa": 464.29960404543743
+      },
+      "solver_peak_rss_mb": 435.3515625,
+      "record_file": "verification_evidence/380faf08e7dc4001a1fad9af3f2e86e0.json",
+      "field_provenance": {
+        "deck": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+        "source_files": [
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+            "modified_ns": 1798095971124360800,
+            "bytes": 1601
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_mesh.inp",
+            "modified_ns": 1798095971041287300,
+            "bytes": 8884733
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_sets.inp",
+            "modified_ns": 1798095971089432500,
+            "bytes": 127311
+          }
+        ],
+        "result_file": {
+          "path": "verification_evidence/380faf08e7dc4001a1fad9af3f2e86e0.frd",
+          "modified_ns": 1798096184406077100,
+          "bytes": 30766871
+        },
+        "evidence": {
+          "path": "verification_evidence/380faf08e7dc4001a1fad9af3f2e86e0.json",
+          "id": "380faf08e7dc4001a1fad9af3f2e86e0",
+          "recorded_at": "2026-12-24T07:06:11.629573+00:00",
+          "solver_result": {
+            "job_name": "C7b_sloped_L_3p2_PER_STIFF_Z",
+            "ccx_available": true,
+            "return_code": 0,
+            "completed": true,
+            "execution_status": "COMPLETED",
+            "material_status": "UNVALIDATED",
+            "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+            "eigenvalues_hz": [],
+            "max_displacement_mm": 0.140241,
+            "displacement_vector_mm": [
+              0.1057435,
+              -0.0002580294,
+              0.09211882
+            ],
+            "residual_displacement_mm": null,
+            "max_von_mises_MPa": 480.913,
+            "max_plastic_strain": null,
+            "acceptance_status": "EXPLORATORY_ONLY",
+            "acceptance_results": [
+              {
+                "metric": "vertical_stiffness_kN_mm",
+                "value": 10.855545044975608,
+                "operator": ">=",
+                "limit": 5.0,
+                "unit": "kN/mm",
+                "status": "PASS"
+              }
+            ],
+            "message": "      0\r\n   concentrated loads:            6\r\n   single point constraints:        10281\r\n   multiple point constraints:        10276\r\n   terms in all multiple point constraints:        61651\r\n   tie constraints:            0\r\n   dependent nodes tied by cyclic constraints:            0\r\n   dependent nodes in pre-tension constraints:            0\r\n\r\n   sets:           12\r\n   terms in all sets:       293260\r\n\r\n   materials:            1\r\n   constants per material and temperature:            2\r\n   temperature points per material:            1\r\n   plastic data points per material:            0\r\n\r\n   orientations:            0\r\n   amplitudes:            2\r\n   data points in all amplitudes:            2\r\n   print requests:            2\r\n   transformations:            0\r\n   property cards:            0\r\n\r\n\r\n STEP            1\r\n\r\n Static analysis was selected\r\n\r\n\r\n Job finished\r\n\r\n________________________________________\n\nTotal CalculiX Time: 212.310533\n________________________________________\n"
+          },
+          "verified_input_hashes": {
+            "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp": "93d3f9c2459007eae340e3ca74673dec20cf79a8da7281a003bd712290d1e103",
+            "m8_cae/C7b_sloped_L_3p2_mesh.inp": "e95234fd97540dded673ae6cd16ceacfb12b80574446007b7c2ec5fdb2775582",
+            "m8_cae/C7b_sloped_L_3p2_sets.inp": "36d2250a0d14d7e808b0d8c5c31bb7bb3f100ccb21666e82e7013ba5019dd236"
+          },
+          "plan_sha256": "66632d6a7843effd71b3dbe79871e137baf46743c37c3348a2db93c588aae59b",
+          "execution": {
+            "static_solver": "ITERATIVE CHOLESKY",
+            "deck_file": "verification_evidence/380faf08e7dc4001a1fad9af3f2e86e0.inp",
+            "deck_sha256": "da7dc23c4c2d0919086e352f6e8faf186d4cdc50809fa0c23e4053ed2182f2bc"
+          }
+        }
+      },
+      "sop_deviations": [
+        "SOP estimated elements through thickness 1.6 < required 2"
+      ],
+      "status": "COMPLETED"
+    },
+    {
+      "index": 7,
+      "run_id": "c7b-full-fea-130934-l7",
+      "mesh_size_mm": 1.8,
+      "node_count": 142646,
+      "element_count": 83115,
+      "mesh_sha256": "f333db2ea2e41e2d86ef64e1837508a43b7aaff07e776a3ee728cc6964060b12",
+      "metrics": {
+        "max_displacement_mm": 0.18147546533281367,
+        "von_mises_p99_MPa": 143.48257145974156,
+        "max_von_mises_MPa": 435.9281404233271
+      },
+      "solver_peak_rss_mb": 714.04296875,
+      "record_file": "verification_evidence/0f98f5cddc76400a920d35e5bf07351d.json",
+      "field_provenance": {
+        "deck": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+        "source_files": [
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+            "modified_ns": 1798098030393095500,
+            "bytes": 1601
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_mesh.inp",
+            "modified_ns": 1798098030173281900,
+            "bytes": 12273710
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_sets.inp",
+            "modified_ns": 1798098030299317800,
+            "bytes": 160545
+          }
+        ],
+        "result_file": {
+          "path": "verification_evidence/0f98f5cddc76400a920d35e5bf07351d.frd",
+          "modified_ns": 1798098535961565600,
+          "bytes": 41297048
+        },
+        "evidence": {
+          "path": "verification_evidence/0f98f5cddc76400a920d35e5bf07351d.json",
+          "id": "0f98f5cddc76400a920d35e5bf07351d",
+          "recorded_at": "2026-12-24T07:40:31.618857+00:00",
+          "solver_result": {
+            "job_name": "C7b_sloped_L_3p2_PER_STIFF_Z",
+            "ccx_available": true,
+            "return_code": 0,
+            "completed": true,
+            "execution_status": "COMPLETED",
+            "material_status": "UNVALIDATED",
+            "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+            "eigenvalues_hz": [],
+            "max_displacement_mm": 0.142004,
+            "displacement_vector_mm": [
+              0.1070323,
+              9.279701e-05,
+              0.09332304
+            ],
+            "residual_displacement_mm": null,
+            "max_von_mises_MPa": 472.928,
+            "max_plastic_strain": null,
+            "acceptance_status": "EXPLORATORY_ONLY",
+            "acceptance_results": [
+              {
+                "metric": "vertical_stiffness_kN_mm",
+                "value": 10.715467477270352,
+                "operator": ">=",
+                "limit": 5.0,
+                "unit": "kN/mm",
+                "status": "PASS"
+              }
+            ],
+            "message": "      0\r\n   concentrated loads:            6\r\n   single point constraints:        13095\r\n   multiple point constraints:        13090\r\n   terms in all multiple point constraints:        78535\r\n   tie constraints:            0\r\n   dependent nodes tied by cyclic constraints:            0\r\n   dependent nodes in pre-tension constraints:            0\r\n\r\n   sets:           12\r\n   terms in all sets:       391645\r\n\r\n   materials:            1\r\n   constants per material and temperature:            2\r\n   temperature points per material:            1\r\n   plastic data points per material:            0\r\n\r\n   orientations:            0\r\n   amplitudes:            2\r\n   data points in all amplitudes:            2\r\n   print requests:            2\r\n   transformations:            0\r\n   property cards:            0\r\n\r\n\r\n STEP            1\r\n\r\n Static analysis was selected\r\n\r\n\r\n Job finished\r\n\r\n________________________________________\n\nTotal CalculiX Time: 501.361578\n________________________________________\n"
+          },
+          "verified_input_hashes": {
+            "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp": "93d3f9c2459007eae340e3ca74673dec20cf79a8da7281a003bd712290d1e103",
+            "m8_cae/C7b_sloped_L_3p2_mesh.inp": "f333db2ea2e41e2d86ef64e1837508a43b7aaff07e776a3ee728cc6964060b12",
+            "m8_cae/C7b_sloped_L_3p2_sets.inp": "2babdefc7388d6095c7eb0f604b8efbb64caf8cd3c4409615d58ff1a8dfd8106"
+          },
+          "plan_sha256": "66632d6a7843effd71b3dbe79871e137baf46743c37c3348a2db93c588aae59b",
+          "execution": {
+            "static_solver": "ITERATIVE CHOLESKY",
+            "deck_file": "verification_evidence/0f98f5cddc76400a920d35e5bf07351d.inp",
+            "deck_sha256": "da7dc23c4c2d0919086e352f6e8faf186d4cdc50809fa0c23e4053ed2182f2bc"
+          }
+        }
+      },
+      "sop_deviations": [
+        "SOP estimated elements through thickness 1.77778 < required 2"
+      ],
+      "status": "COMPLETED"
+    },
+    {
+      "index": 8,
+      "run_id": "c7b-full-fea-132034-l8",
+      "mesh_size_mm": 1.6,
+      "node_count": 173550,
+      "element_count": 101994,
+      "mesh_sha256": "c44280ee4989499f8f5f9c11dd84b795af8ff2b0675624ec8651fe98b676d40a",
+      "metrics": {
+        "max_displacement_mm": 0.18090525123296505,
+        "von_mises_p99_MPa": 144.76564268809045,
+        "max_von_mises_MPa": 611.4222929776881
+      },
+      "record_file": "verification_evidence/de7e87c037514e0694d497595e8f34c9.json",
+      "field_provenance": {
+        "deck": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+        "source_files": [
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp",
+            "modified_ns": 1798098693240504300,
+            "bytes": 1601
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_mesh.inp",
+            "modified_ns": 1798098692962965500,
+            "bytes": 15168874
+          },
+          {
+            "path": "m8_cae/C7b_sloped_L_3p2_sets.inp",
+            "modified_ns": 1798098693093489900,
+            "bytes": 190218
+          }
+        ],
+        "result_file": {
+          "path": "verification_evidence/de7e87c037514e0694d497595e8f34c9.frd",
+          "modified_ns": 1798100058364021800,
+          "bytes": 50359603
+        },
+        "evidence": {
+          "path": "verification_evidence/de7e87c037514e0694d497595e8f34c9.json",
+          "id": "de7e87c037514e0694d497595e8f34c9",
+          "recorded_at": "2026-12-24T08:00:29.352633+00:00",
+          "solver_result": {
+            "job_name": "C7b_sloped_L_3p2_PER_STIFF_Z",
+            "ccx_available": true,
+            "return_code": 0,
+            "completed": true,
+            "execution_status": "COMPLETED",
+            "material_status": "UNVALIDATED",
+            "engineering_validity": "EXPLORATORY_UNVALIDATED_MATERIAL",
+            "eigenvalues_hz": [],
+            "max_displacement_mm": 0.141553,
+            "displacement_vector_mm": [
+              0.106673,
+              -0.0002443333,
+              0.09304882
+            ],
+            "residual_displacement_mm": null,
+            "max_von_mises_MPa": 589.955,
+            "max_plastic_strain": null,
+            "acceptance_status": "EXPLORATORY_ONLY",
+            "acceptance_results": [
+              {
+                "metric": "vertical_stiffness_kN_mm",
+                "value": 10.747046550402251,
+                "operator": ">=",
+                "limit": 5.0,
+                "unit": "kN/mm",
+                "status": "PASS"
+              }
+            ],
+            "message": "      0\r\n   concentrated loads:            6\r\n   single point constraints:        15969\r\n   multiple point constraints:        15964\r\n   terms in all multiple point constraints:        95779\r\n   tie constraints:            0\r\n   dependent nodes tied by cyclic constraints:            0\r\n   dependent nodes in pre-tension constraints:            0\r\n\r\n   sets:           12\r\n   terms in all sets:       476594\r\n\r\n   materials:            1\r\n   constants per material and temperature:            2\r\n   temperature points per material:            1\r\n   plastic data points per material:            0\r\n\r\n   orientations:            0\r\n   amplitudes:            2\r\n   data points in all amplitudes:            2\r\n   print requests:            2\r\n   transformations:            0\r\n   property cards:            0\r\n\r\n\r\n STEP            1\r\n\r\n Static analysis was selected\r\n\r\n\r\n Job finished\r\n\r\n________________________________________\n\nTotal CalculiX Time: 825.280798\n________________________________________\n"
+          },
+          "verified_input_hashes": {
+            "m8_cae/C7b_sloped_L_3p2_PER_STIFF_Z.inp": "93d3f9c2459007eae340e3ca74673dec20cf79a8da7281a003bd712290d1e103",
+            "m8_cae/C7b_sloped_L_3p2_mesh.inp": "c44280ee4989499f8f5f9c11dd84b795af8ff2b0675624ec8651fe98b676d40a",
+            "m8_cae/C7b_sloped_L_3p2_sets.inp": "0545250d0956e0c50ee2f816ad17c8a24729b999323e0b4e0c061b166f550a8c"
+          },
+          "plan_sha256": "66632d6a7843effd71b3dbe79871e137baf46743c37c3348a2db93c588aae59b",
+          "execution": {
+            "static_solver": "ITERATIVE CHOLESKY",
+            "deck_file": "verification_evidence/de7e87c037514e0694d497595e8f34c9.inp",
+            "deck_sha256": "da7dc23c4c2d0919086e352f6e8faf186d4cdc50809fa0c23e4053ed2182f2bc"
+          }
+        }
+      },
+      "sop_deviations": [],
+      "status": "COMPLETED"
+    }
+  ],
+  "comparisons": [
+    {
+      "from_level": 1,
+      "to_level": 2,
+      "effective_refinement": true,
+      "relative_changes": {
+        "max_displacement_mm": 0.009281648772156578,
+        "von_mises_p99_MPa": 0.048978940521687914,
+        "max_von_mises_MPa": 0.02245641029901568
+      },
+      "within_tolerance": true,
+      "reason": "Distinct finer mesh."
+    },
+    {
+      "from_level": 2,
+      "to_level": 3,
+      "effective_refinement": true,
+      "relative_changes": {
+        "max_displacement_mm": 0.022490497061245448,
+        "von_mises_p99_MPa": 0.01376703411768927,
+        "max_von_mises_MPa": 0.14191274173728627
+      },
+      "within_tolerance": false,
+      "reason": "Distinct finer mesh."
+    },
+    {
+      "from_level": 3,
+      "to_level": 4,
+      "effective_refinement": true,
+      "relative_changes": {
+        "max_displacement_mm": 0.016490502004567982,
+        "von_mises_p99_MPa": 0.0005584102942175549,
+        "max_von_mises_MPa": 0.26172220207911023
+      },
+      "within_tolerance": false,
+      "reason": "Distinct finer mesh."
+    },
+    {
+      "from_level": 4,
+      "to_level": 5,
+      "effective_refinement": true,
+      "relative_changes": {
+        "max_displacement_mm": 0.007168461771027034,
+        "von_mises_p99_MPa": 0.01936591634567619,
+        "max_von_mises_MPa": 0.07368161599131917
+      },
+      "within_tolerance": false,
+      "reason": "Distinct finer mesh."
+    },
+    {
+      "from_level": 5,
+      "to_level": 6,
+      "effective_refinement": true,
+      "relative_changes": {
+        "max_displacement_mm": 0.002292608131446334,
+        "von_mises_p99_MPa": 0.007112584240896635,
+        "max_von_mises_MPa": 0.19366031245308396
+      },
+      "within_tolerance": false,
+      "reason": "Distinct finer mesh."
+    },
+    {
+      "from_level": 6,
+      "to_level": 7,
+      "effective_refinement": true,
+      "relative_changes": {
+        "max_displacement_mm": 0.011422011030595149,
+        "von_mises_p99_MPa": 0.005252440814658467,
+        "max_von_mises_MPa": 0.06508289094289486
+      },
+      "within_tolerance": false,
+      "reason": "Distinct finer mesh."
+    },
+    {
+      "from_level": 7,
+      "to_level": 8,
+      "effective_refinement": true,
+      "relative_changes": {
+        "max_displacement_mm": 0.003152004134552778,
+        "von_mises_p99_MPa": 0.008863092129624783,
+        "max_von_mises_MPa": 0.2870260940269071
+      },
+      "within_tolerance": false,
+      "reason": "Distinct finer mesh."
+    }
+  ],
+  "tolerance_relative": 0.05,
+  "required_successive_comparisons": 2,
+  "converged": false,
+  "pid": 11296,
+  "metrics": [
+    "max_displacement_mm",
+    "von_mises_p99_MPa",
+    "max_von_mises_MPa"
+  ],
+  "reason": "Finer levels completed; evaluate each response and original mesh SOP separately.",
+  "limits": {
+    "solver_rss_mb": null,
+    "timeout_per_case_s": null,
+    "max_nodes": null
+  },
+  "engineering_approval": false,
+  "phase": "Eight completed levels retained",
+  "finished_at": "2026-12-24T08:14:37.434945+00:00",
+  "metric_convergence": {
+    "max_displacement_mm": true,
+    "von_mises_p99_MPa": true,
+    "max_von_mises_MPa": false
+  },
+  "response_converged": false,
+  "sop_compliant": true
+}

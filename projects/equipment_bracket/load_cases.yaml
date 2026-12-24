@@ -1,0 +1,42 @@
+# ASSUMPTION project. A shock is applied as a static load at the centre of the control unit.
+must_be_planned: [SHOCK_Z, SHOCK_X, MODAL]
+cases:
+  - from: static_strength
+    dvp_id: EQB-DVP-02-SHOCK-Z
+    load_case_id: SHOCK_Z
+    name: Vertical shock (ASSUMPTION)
+    req_ids: load_cases.SHOCK_Z.req_ids
+    force: load_cases.SHOCK_Z.force_vector_N
+    applied_at: carried_mass
+    acceptance_criterion: "ASSUMPTION: peak von Mises stress < {material.min_yield_MPa:g} MPa under {shock.force_N:g} N"
+    acceptance_status: PARTIAL
+    probes:
+      - {name: peak_stress, kind: peak_von_mises, unit: MPa}
+      - {name: unit_drop, kind: displacement, interface: unit_face, direction: z, unit: mm}
+      - {name: unit_movement, kind: displacement, interface: unit_face, direction: magnitude, unit: mm}
+    acceptance_checks:
+      - {metric: peak_stress, operator: "<", limit: material.min_yield_MPa, unit: MPa}
+  - from: static_strength
+    dvp_id: EQB-DVP-03-SHOCK-X
+    load_case_id: SHOCK_X
+    name: Shock normal to the loaded face, with stiffness (ASSUMPTION)
+    req_ids: load_cases.SHOCK_X.req_ids
+    force: load_cases.SHOCK_X.force_vector_N
+    applied_at: carried_mass
+    acceptance_criterion: "ASSUMPTION: peak von Mises stress < {material.min_yield_MPa:g} MPa under {shock.force_N:g} N. Stiffness is reported without a limit."
+    acceptance_status: PARTIAL
+    probes:
+      - {name: peak_stress, kind: peak_von_mises, unit: MPa}
+      - {name: normal_stiffness, kind: stiffness, interface: unit_face, direction: x, unit: kN/mm}
+      - {name: unit_movement, kind: displacement, interface: unit_face, direction: magnitude, unit: mm}
+    acceptance_checks:
+      - {metric: peak_stress, operator: "<", limit: material.min_yield_MPa, unit: MPa}
+  - from: first_mode
+    dvp_id: EQB-DVP-04-MODAL
+    load_case_id: MODAL
+    name: First mode with the unit fitted (ASSUMPTION)
+    req_ids: load_cases.MODAL.req_ids
+    acceptance_criterion: "ASSUMPTION: report the first mode with {equipment.mass_kg:g} kg fitted. No limit is stated."
+    acceptance_status: INCOMPLETE
+    probes:
+      - {name: first_mode, kind: first_frequency, unit: Hz}

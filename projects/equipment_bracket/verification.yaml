@@ -1,0 +1,48 @@
+# ASSUMPTION project. Test methods come from the family pack. Sample counts and missing limits need an owner.
+planned: planned_verification
+tests:
+  - from: random_vibration
+    dvp_id: EQB-DVP-05-VIB
+    load_case_id: PHYS_VIB
+    req_ids: [EQB-VIB-001, EQB-DYN-001]
+    fixture_tags: [bolt_hole_left, bolt_hole_right]
+    load_target_tag: upright_outer_face
+    acceptance_criterion: "ASSUMPTION: {vibration.rms_m_s2:g} m/s2 r.m.s., {vibration.band_Hz} Hz, {vibration.hours_per_axis} h per axis with the unit fitted. No crack. The torque-loss limit is not yet agreed."
+  - from: mechanical_shock
+    dvp_id: EQB-DVP-06-SHOCK
+    load_case_id: PHYS_SHOCK
+    req_ids: [EQB-STR-001]
+    fixture_tags: [bolt_hole_left, bolt_hole_right]
+    load_target_tag: upright_outer_face
+    acceptance_criterion: "ASSUMPTION: {shock.acceleration_m_s2:g} m/s2 for {shock.duration_ms:g} ms, 10 times in each of 6 directions. No crack. The permanent-set limit is not yet agreed."
+  - from: load_unload
+    dvp_id: EQB-DVP-07-STATIC
+    load_case_id: PHYS_STATIC
+    req_ids: [EQB-STR-001]
+    fixture_tags: [bolt_hole_left, bolt_hole_right]
+    load_target_tag: upright_outer_face
+    acceptance_criterion: "ASSUMPTION: apply {shock.force_N:g} N at the centre of the unit, then remove it. The permanent-set limit is not yet agreed."
+  - from: first_article
+    dvp_id: EQB-DVP-08-FAI
+    load_case_id: PHYS_DIM
+    req_ids: [EQB-DIM-001, EQB-MFG-001]
+    load_target_tag: upright_outer_face
+    acceptance_criterion: "ASSUMPTION: measure holes, bend angle, loaded-face position and thickness. The drawing tolerances are not yet stated."
+  - from: steel_coupons
+    dvp_id: EQB-DVP-09-COUPON
+    load_case_id: PHYS_COUPON
+    req_ids: [EQB-MAT-001]
+    load_target_tag: base_bottom
+    acceptance_criterion: "ASSUMPTION: yield strength at least {material.min_yield_MPa:g} MPa in both rolling directions."
+  - from: weld_inspection      # used only when the selected concept has welds
+    dvp_id: EQB-DVP-10-WELD
+    load_case_id: PHYS_WELD
+    req_ids: [EQB-STR-001, EQB-MFG-001]
+    load_target_tag: upright_outer_face
+    acceptance_criterion: "ASSUMPTION: check every weld by eye and cut sample welds to measure length, size and fusion. The weld size, the ISO 5817 quality level and the sample count are not yet agreed."
+  - from: pressed_inspection   # used only when the selected concept has a rib or emboss
+    dvp_id: EQB-DVP-11-PRESSED
+    load_case_id: PHYS_PRESSED
+    req_ids: [EQB-STR-001, EQB-MFG-001]
+    load_target_tag: base_bottom
+    acceptance_criterion: "ASSUMPTION: check every rib for cracks, and measure its depth and its thinnest point on cut sections. The depth tolerance, the least thickness and the sample count are not yet agreed."

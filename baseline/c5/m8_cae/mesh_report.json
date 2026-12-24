@@ -1,0 +1,17 @@
+{
+  "concept_id": "C5_gusseted_L_2p8",
+  "mesh_file": "runs\\c5-v3-20261222\\m8_cae\\C5_gusseted_L_2p8_mesh.inp",
+  "element_type": "C3D10",
+  "node_count": 228272,
+  "element_count": 133772,
+  "min_jacobian": 0.2892,
+  "max_aspect_ratio": 4.7,
+  "sop_compliant": true,
+  "sop_deviations": [],
+  "local_refinement_evidence": {
+    "hole_perimeter_min_elements": 53.0,
+    "fillet_min_elements_across_arc": 4.0,
+    "estimated_elements_through_thickness": 2.0
+  },
+  "ai_deviation_explanation": "All mesh quality and node-set checks comply with cae_sop.yaml."
+}
