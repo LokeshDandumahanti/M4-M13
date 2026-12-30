@@ -21,6 +21,9 @@ requirements:
   Fore-aft stiffness: [SRB-PER-005]
   Single-foot first mode: [SRB-PER-006]
   DFM: [SRB-MFG-003]
+# Stocked sheet gauges in mm. The M0 shop profile that lists them is missing, so none is given and the optimum keeps a
+# continuous thickness. With a list, each candidate is rounded up to the next stocked gauge before it is checked.
+stock_gauges_mm: null
 robustness:
   # ASSUMPTION, as in HANDOFF section 16: IS 1852:1985 clause 8.2.2, coil width unknown, so 0.35 mm either way.
   thickness_tolerance_mm: 0.35

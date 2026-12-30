@@ -7,7 +7,8 @@ from types import SimpleNamespace
 import numpy as np
 
 from core.features import Feature
-from modules.m10_optimisation.study import _margin, _passes, design_points
+from modules.m10_optimisation.study import (_margin, _passes, combine, confirmation_thickness, design_points,
+                                           snap_to_gauges)
 from modules.m12_dfa.check import mistake_proofing
 from modules.m13_tolerancing.stack import _rotate, floor_fastener_fit, hole_position_stack
 from scripts.requirement_status import ORDER
@@ -87,6 +88,31 @@ class Optimisation(unittest.TestCase):
         self.assertGreater(_margin(8.0, ">=", 5.0), 0)
         self.assertLess(_margin(320.0, "<=", 300.0), 0)
         self.assertTrue(bool(_passes(np.array(299.0), "<=", 300.0)))
+
+    def test_candidates_round_up_to_a_stocked_gauge(self):
+        candidates = [{"values": {"thickness_mm": 2.81, "bolt_from_web_mm": 21.0}, "predicted_mass_g": 220.0},
+                      {"values": {"thickness_mm": 2.95, "bolt_from_web_mm": 21.0}, "predicted_mass_g": 225.0},
+                      {"values": {"thickness_mm": 3.3, "bolt_from_web_mm": 20.0}, "predicted_mass_g": 260.0}]
+        snapped = snap_to_gauges(candidates, [2.5, 3.0, 3.2])
+        self.assertEqual([c["values"]["thickness_mm"] for c in snapped], [3.0])  # same design twice, one too thick
+        self.assertAlmostEqual(snapped[0]["predicted_mass_g"], 220.0 * 3.0 / 2.81)
+        self.assertEqual(snapped[0]["snapped_from_mm"], 2.81)
+        self.assertIs(snap_to_gauges(candidates, None), candidates)
+
+    def test_confirmation_thickness(self):
+        report = {"optimum": {"values": {"thickness_mm": 3.2}}, "robustness": {"thickness_tolerance_mm": 0.35}}
+        self.assertEqual(confirmation_thickness(report, "nominal"), ("nominal", 3.2))
+        self.assertEqual(confirmation_thickness(report, "thinnest"), ("thinnest", 2.85))
+        self.assertEqual(confirmation_thickness(report, 3.0), ("3 mm", 3.0))
+
+    def test_confirmation_needs_the_thinnest_sheet_and_takes_the_worst_status(self):
+        nominal = combine({}, "nominal", {"status": "CONFIRMED", "note": "", "run": "a"})
+        self.assertEqual(nominal["status"], "INCOMPLETE")
+        both = combine(nominal["by_thickness"], "thinnest", {"status": "CONFIRMED", "note": "", "run": "b"})
+        self.assertEqual(both["status"], "CONFIRMED")
+        failed = combine(both["by_thickness"], "thinnest", {"status": "NOT_CONFIRMED", "note": "", "run": "c"})
+        self.assertEqual(failed["status"], "NOT_CONFIRMED")
+        self.assertEqual(set(failed["by_thickness"]), {"nominal", "thinnest"})
 
 
 class WorkbenchJobs(unittest.TestCase):

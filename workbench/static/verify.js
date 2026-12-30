@@ -96,7 +96,11 @@ function m10() {
     if (r.confirmation.m9_cases) body += table("Confirmation cases", ["Case", "Requirements", "Solver", "Acceptance"], r.confirmation.m9_cases.map(c =>
       '<tr><th scope="row">' + esc(c.dvp_id) + "</th><td>" + esc(c.req_ids.join(", ")) + "</td><td>" + pill(c.solver_status) + "</td><td>" + pill(c.acceptance === "NOT_CONFIGURED" ? "NOT_EVALUATED" : c.acceptance) +
       (c.screening_only ? ' <span class="draft-note">screening</span>' : "") + "</td></tr>"));
-    if (opt) body += '<div class="draft-decide"><label><input type="checkbox" id="approve-solves"> CalculiX may run every case on the optimum (one at a time, about 15 minutes, 6 to 7 GB of memory)</label>' +
+    if (r.confirmation.by_thickness) body += table("Confirmation by sheet thickness", ["Sheet", "Thickness", "Run", "Status"], Object.entries(r.confirmation.by_thickness).map(([label, c]) =>
+      '<tr><th scope="row">' + esc(label) + '</th><td class="num">' + esc(c.thickness_mm) + " mm</td><td>" + esc(c.run) + "</td><td>" + pill(c.status) + "</td></tr>"));
+    if (opt) body += '<div class="draft-decide"><label>Sheet <select id="confirm-thickness"><option value="nominal">Nominal</option><option value="thinnest">Thinnest (nominal minus tolerance)</option></select></label>' +
+      '<label><input type="checkbox" id="confirm-low-memory"> Low-memory solver for static cases (iterative, slower)</label>' +
+      '<label><input type="checkbox" id="approve-solves"> CalculiX may run every case on the optimum (one at a time, about 15 minutes, 6 to 7 GB of memory, less with the low-memory solver)</label>' +
       '<button data-run="M10_CONFIRM"' + (data.busy || submitting || !data.modules.M10.current ? " disabled" : "") + ">Confirm with CalculiX</button></div>" +
       (confirmJob ? "<p>" + pill(confirmJob.status) + " " + esc(confirmJob.summary || confirmJob.error || "") + (confirmJob.run ? " · run " + esc(confirmJob.run) : "") + "</p>" : "");
   }
@@ -269,7 +273,8 @@ async function click(event) {
   if (!data || submitting || button.disabled) return;
   const requestedRun = run, requestedGeneration = generation;
   const module = button.dataset.run, body = {module};
-  if (module === "M10_CONFIRM") body.approve_solves = Boolean($("approve-solves")?.checked);
+  if (module === "M10_CONFIRM") Object.assign(body, {approve_solves: Boolean($("approve-solves")?.checked),
+    thickness: $("confirm-thickness")?.value || "nominal", low_memory: Boolean($("confirm-low-memory")?.checked)});
   if (module === "M11_APPLY") {
     body.approver = $("approver")?.value || "";
     body.approved = [...container.querySelectorAll("[data-fix]:checked")].map(box => {

@@ -2,6 +2,7 @@
 
     python -m modules.m10_optimisation study studies/<project>_m10.yaml --out runs/<name>/m10_optimisation
     python -m modules.m10_optimisation confirm runs/<name>/m10_optimisation --out runs/<new run>   # solves: ask first
+    python -m modules.m10_optimisation confirm runs/<name>/m10_optimisation --out runs/<run 2> --thickness thinnest --low-memory
 """
 
 import argparse
@@ -23,6 +24,10 @@ def main() -> int:
     check.add_argument("--out", type=Path, required=True, help="Run folder for the confirmation")
     check.add_argument("--resume", action="store_true", help="Keep the run and solve only the cases not completed")
     check.add_argument("--cases", nargs="*", help="Solve only these activity IDs")
+    check.add_argument("--thickness", default="nominal",
+                       help="nominal, thinnest (nominal minus the study's tolerance) or a value in mm")
+    check.add_argument("--low-memory", action="store_true",
+                       help="Solve static cases with CalculiX's iterative solver instead of PARDISO")
     args = parser.parse_args()
 
     if args.command == "study":
@@ -34,7 +39,8 @@ def main() -> int:
     else:
         if args.out.exists() != args.resume:
             parser.error(f"{args.out} already exists; add --resume." if args.out.exists() else f"{args.out} does not exist to resume.")
-        report = confirm(args.study_out, args.out, resume=args.resume, cases=args.cases)
+        report = confirm(args.study_out, args.out, resume=args.resume, cases=args.cases,
+                         thickness=args.thickness, low_memory=args.low_memory)
         print(json.dumps(report["confirmation"], indent=2))
     print(f"Wrote {(args.out if args.command == 'study' else args.study_out) / REPORT}")
     return 0
