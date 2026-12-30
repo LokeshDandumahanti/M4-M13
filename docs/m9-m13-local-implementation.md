@@ -56,6 +56,23 @@ through `m13_downstream/`. Add `--solve` to M9 only when you intend to solve eve
 M10's `confirm_full_fea` similarly runs the entire proposed candidate through M4–M9; it may
 need considerably more memory/time/disk than viewing the supplied examples.
 
+The `/verify` M10 study and its confirmation also run from the command line. The confirmation solves
+every case, so ask first:
+
+```powershell
+.\.venv\Scripts\python.exe -m modules.m10_optimisation study studies/seat_riser_m10.yaml --out runs/c7b-full/m10_optimisation
+.\.venv\Scripts\python.exe -m modules.m10_optimisation confirm runs/c7b-full/m10_optimisation --out runs/c7b-m10-nominal
+.\.venv\Scripts\python.exe -m modules.m10_optimisation confirm runs/c7b-full/m10_optimisation --out runs/c7b-m10-thinnest --thickness thinnest --low-memory
+```
+
+`--thickness thinnest` builds the optimum at nominal minus the study's tolerance, where the search judged
+stiffness, stress and frequency. The report keeps one confirmation per thickness and stays `INCOMPLETE`
+until the thinnest sheet is confirmed; a failure at either thickness makes it `NOT_CONFIRMED`.
+`--low-memory` solves static decks with CalculiX's iterative solver instead of PARDISO, which ran out of
+memory on a 16 GB laptop. Both options are on the M10 card. If the shop's stocked gauges are known, list
+them as `stock_gauges_mm` in the study file and each candidate is rounded up to the next gauge before it
+is checked. With 3.2 mm as the only gauge the optimum is 249.29 g, every screened gate passing.
+
 Slot stack entries use `minimum_hole_diameter_mm` as the minimum slot width, plus
 `minimum_slot_length_mm` and an in-plane unit `slot_axis`. Length/orientation must be taken from
 the reviewed mating drawing; they are not inferred from a flat projection. One stack is required

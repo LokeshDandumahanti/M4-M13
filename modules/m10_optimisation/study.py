@@ -176,6 +176,31 @@ def search(surrogate: Surrogate, study: dict, candidates: int = 20000) -> list[d
              "worst_case": {g: float(worst[g]["value"][i]) for g in surrogate.gates}} for i in order]
 
 
+def snap_to_gauges(candidates: list[dict], gauges: list[float] | None) -> list[dict]:
+    """Move each candidate up to the nearest stocked sheet gauge, then sort again by predicted mass.
+
+    A thicker sheet only adds stiffness, strength and frequency, so rounding up keeps a passing candidate passing; mass
+    is scaled with thickness. Candidates thicker than every stocked gauge are dropped. Without gauges the list is
+    unchanged.
+    """
+    if not gauges:
+        return candidates
+    stocked, out, seen = sorted(float(g) for g in gauges), [], set()
+    for candidate in candidates:
+        t = candidate["values"]["thickness_mm"]
+        gauge = next((g for g in stocked if g >= t - 1e-9), None)
+        if gauge is None:
+            continue
+        values = {**candidate["values"], "thickness_mm": gauge}
+        key = tuple(sorted(values.items()))
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append({**candidate, "values": values, "predicted_mass_g": candidate["predicted_mass_g"] * gauge / t,
+                    "snapped_from_mm": t})
+    return sorted(out, key=lambda c: c["predicted_mass_g"])
+
+
 def forming_rules_pass(project: Project, study: dict, values: dict[str, float]) -> bool:
     """M4's forming rules at nominal and thinnest sheet. Geometry only, so it is exact and takes under a second."""
     base = {item.concept_id: item for item in project.concepts()}[study["base_concept"]]
@@ -303,7 +328,7 @@ def run_study(study_path: Path, out: Path, *, project: Project | None = None, ve
     (out / "doe.json").write_text(json.dumps(points, indent=2), encoding="utf-8")
 
     surrogate = Surrogate(study, points)
-    candidates = search(surrogate, study)
+    candidates = snap_to_gauges(search(surrogate, study), study.get("stock_gauges_mm"))
     # The forming rules are exact geometry checks, so they filter the list before anything is screened again.
     passing, rule_failures = [], 0
     for candidate in candidates:
@@ -335,6 +360,10 @@ def run_study(study_path: Path, out: Path, *, project: Project | None = None, ve
                 "file": "doe.json", "method": "Latin hypercube; each point built by M4 and screened by M5 (coarse C3D10)"},
         "surrogate": {"kind": "Gaussian process per gate (Matern 5/2 plus noise)", "error_estimate": surrogate.errors},
         "search": {"candidates_meeting_worst_case": len(candidates),
+                   "stock_gauges_mm": study.get("stock_gauges_mm"),
+                   "gauge_note": (None if study.get("stock_gauges_mm") else
+                                  "No stocked gauges given, so the thickness is continuous. Round up to a stocked gauge "
+                                  "and confirm at that thickness."),
                    "lighter_candidates_failing_forming_rules": rule_failures,
                    "rule": f"every gate passes at the worse side of ±{study['robustness']['thickness_tolerance_mm']} mm, "
                            f"predicted value moved {SIGMAS:g} standard deviations towards the limit"},
@@ -373,33 +402,77 @@ def requirement_status(study: dict, optimum: dict | None) -> list[dict]:
     return rows
 
 
-def confirm(study_out: Path, run_dir: Path, *, resume: bool = False, cases: list[str] | None = None) -> dict:
+STATUS_ORDER = ["NOT_CONFIRMED", "INCOMPLETE", "CONFIRMED"]
+
+
+def confirmation_thickness(report: dict, thickness: str | float) -> tuple[str, float]:
+    """Label and sheet thickness for a confirmation: the optimum's nominal sheet, its thinnest sheet, or a value."""
+    nominal = float(report["optimum"]["values"]["thickness_mm"])
+    if thickness == "nominal":
+        return "nominal", nominal
+    if thickness == "thinnest":
+        return "thinnest", round(nominal - float(report["robustness"]["thickness_tolerance_mm"]), 3)
+    value = float(thickness)
+    return f"{value:g} mm", value
+
+
+def combined_status(statuses: list[str]) -> str:
+    """The worst of the confirmation statuses; a failed case anywhere means not confirmed."""
+    return min(statuses, key=STATUS_ORDER.index) if statuses else "PENDING"
+
+
+def _solve(run_dir: Path, dvp_id: str, low_memory: bool) -> dict:
+    """One case. With ``low_memory`` static decks use CalculiX's iterative solver instead of PARDISO, which ran out of
+    memory on a 16 GB laptop and returned all-zero results; other decks keep the default solver."""
+    from modules.m7_dvp.evidence import solve_and_record
+
+    if low_memory:
+        try:
+            return solve_and_record(run_dir, dvp_id, allow_exploratory=True, timeout_s=3600,
+                                    static_solver="ITERATIVE CHOLESKY")
+        except ValueError as error:
+            if "*STATIC" not in str(error):
+                raise
+        return solve_and_record(run_dir, dvp_id, allow_exploratory=True, timeout_s=3600)
+    return solve_and_record(run_dir, dvp_id, allow_exploratory=True, timeout_s=3600, fast=True)
+
+
+def confirm(study_out: Path, run_dir: Path, *, resume: bool = False, cases: list[str] | None = None,
+            thickness: str | float = "nominal", low_memory: bool = False) -> dict:
     """Confirm the optimum with M4 to M8 and the CalculiX cases, then read the results with M9. Solves need approval.
 
-    With ``resume`` the existing run is kept and only cases without a completed solve are run again, for example after
-    one ran out of memory. ``cases`` limits the solves to those activity IDs.
+    ``thickness`` is "nominal", "thinnest" (nominal minus the study's tolerance, where the robust search judged
+    stiffness, stress and frequency) or a value in mm. Each thickness keeps its own entry, and the overall status is
+    the worst of them; it stays INCOMPLETE until the thinnest sheet is confirmed. With ``resume`` the existing run is
+    kept and only cases without a completed solve are run again, for example after one ran out of memory. ``cases``
+    limits the solves to those activity IDs.
     """
-    from modules.m7_dvp.evidence import read_plan, solve_and_record
+    from modules.m7_dvp.evidence import read_plan
     from modules.m9_results.assess import assess_run
     from orchestrator import run_m4_to_m8_pipeline
 
     report = json.loads((study_out / REPORT).read_text(encoding="utf-8"))
     if not report.get("optimum"):
         raise ValueError("The study found no optimum to confirm.")
+    label, t = confirmation_thickness(report, thickness)
     if not resume:
         study = read_study(Path(report["study_file"]))
         study["base_concept"] = report["base_concept"]
         project = load_project(study["project"])
         base = {item.concept_id: item for item in project.concepts()}[study["base_concept"]]
-        params = project.concept({**base.model_dump(), **report["optimum"]["values"], "concept_id": report["optimum"]["name"]})
+        name = report["optimum"]["name"]
+        if label != "nominal":
+            name = f"{name}_at_{t:g}".replace(".", "p")
+        params = project.concept({**base.model_dump(), **report["optimum"]["values"], "thickness_mm": t,
+                                  "concept_id": name})
         run_m4_to_m8_pipeline(run_dir=run_dir, concept_parameters=[params], project=project)
     plan, _ = read_plan(run_dir)
     done = {c.dvp_id for c in assess_run(run_dir, write=False).cases if c.solver_status == "COMPLETED"} if resume else set()
     for case in plan["cae_load_cases"]:
         if case["dvp_id"] in done or (cases and case["dvp_id"] not in cases):
             continue
-        record = solve_and_record(run_dir, case["dvp_id"], allow_exploratory=True, timeout_s=3600, fast=True)
-        print(f"[M10] {case['dvp_id']}: {record['outcome']}", flush=True)
+        record = _solve(run_dir, case["dvp_id"], low_memory)
+        print(f"[M10] {case['dvp_id']} at {t:g} mm: {record['outcome']}", flush=True)
     m9 = assess_run(run_dir)
     rows = [{"dvp_id": c.dvp_id, "req_ids": c.req_ids, "screening_only": c.screening_only,
              "solver_status": c.solver_status, "acceptance": c.acceptance_outcome,
@@ -412,11 +485,23 @@ def confirm(study_out: Path, run_dir: Path, *, resume: bool = False, cases: list
     else:
         status = "INCOMPLETE"
     unsolved = [r["dvp_id"] for r in rows if r["solver_status"] != "COMPLETED"]
-    report["confirmation"] = {
-        "status": status, "run": run_dir.name, "m9_cases": rows,
-        "note": ("Cases with acceptance checks decide the status; the others are listed. "
-                 + (f"Not solved: {', '.join(unsolved)}. " if unsolved else "")
-                 + "Nominal thickness only; repeat at the thinnest sheet with run_project --assume-thickness."),
-    }
+    entry = {"status": status, "run": run_dir.name, "thickness_mm": t, "low_memory_solver": low_memory,
+             "m9_cases": rows,
+             "note": ("Cases with acceptance checks decide the status; the others are listed. "
+                      + (f"Not solved: {', '.join(unsolved)}. " if unsolved else "")
+                      + f"Solved at {t:g} mm ({label}).")}
+    report["confirmation"] = combine(report.get("confirmation", {}).get("by_thickness", {}), label, entry)
     (study_out / REPORT).write_text(json.dumps(report, indent=2), encoding="utf-8")
     return report
+
+
+def combine(by_thickness: dict, label: str, entry: dict) -> dict:
+    """The report's confirmation: the latest entry's details, the worst status over every thickness solved, and
+    INCOMPLETE while the thinnest sheet is missing, because the robust search judged the gates there."""
+    by_thickness = {**by_thickness, label: entry}
+    missing = [name for name in ("nominal", "thinnest") if name not in by_thickness]
+    overall = combined_status([item["status"] for item in by_thickness.values()])
+    if overall == "CONFIRMED" and "thinnest" in missing:
+        overall = "INCOMPLETE"
+    return {**entry, "status": overall, "by_thickness": by_thickness,
+            "note": entry["note"] + (f" Still to confirm: {', '.join(missing)} sheet." if missing else "")}

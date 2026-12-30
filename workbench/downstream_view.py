@@ -201,7 +201,10 @@ def _work(run: Path, module: str, body: dict) -> dict:
         target = run.parent / f"{run.name}-m10-confirm-{uuid.uuid4().hex[:8]}"
         if not target.resolve().is_relative_to(run.parent.resolve()):
             raise ValueError('Confirmation run must stay within the runs directory.')
-        report = confirm(run / FOLDERS["M10"], target)
+        thickness = body.get("thickness") or "nominal"
+        if thickness not in {"nominal", "thinnest"}:
+            raise ValueError("Confirm at the nominal or the thinnest sheet.")
+        report = confirm(run / FOLDERS["M10"], target, thickness=thickness, low_memory=body.get("low_memory") is True)
         return {"summary": report["confirmation"]["status"], "run": target.name}
     if module == "M11":
         from modules.m11_dfm.check import check_run
